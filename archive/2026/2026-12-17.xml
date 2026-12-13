@@ -2618,6 +2618,10 @@
     <display-name>Le Figaro TV</display-name>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/1102/canal-ouah/CHN43FB/CHN43FB_1102_20241115-fDKx?=.png"/>
   </channel>
+  <channel id="Vier.be">
+    <display-name>Vier</display-name>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~channel~9dd9f700e9e26fd0.png/480x480/quality/100/vier.png"/>
+  </channel>
   <channel id="VoirPlus.af">
     <display-name>Voir+</display-name>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180215/canal-ouah/CHN43FB/VOIR_PLUS_FB_myCANAL_640x480?=.png"/>
@@ -3262,6 +3266,10 @@
     <display-name>Desire TV</display-name>
     <icon src="https://img2.oqee.net/pictures/6581403/w256"/>
   </channel>
+  <channel id="oqee.1373">
+    <display-name>Rakuten TV Action</display-name>
+    <icon src="https://img2.oqee.net/pictures/6581407/w256"/>
+  </channel>
   <channel id="oqee.1375">
     <display-name>100% Comedy</display-name>
     <icon src="https://img2.oqee.net/pictures/6581411/w256"/>
@@ -3273,6 +3281,18 @@
   <channel id="oqee.1381">
     <display-name>Newsmax</display-name>
     <icon src="https://img1.oqee.net/pictures/6581420/w256"/>
+  </channel>
+  <channel id="oqee.1385">
+    <display-name>Rakuten TV Top Films</display-name>
+    <icon src="https://img1.oqee.net/pictures/6581426/w256"/>
+  </channel>
+  <channel id="oqee.1386">
+    <display-name>Rakuten TV Comédies</display-name>
+    <icon src="https://img1.oqee.net/pictures/6581428/w256"/>
+  </channel>
+  <channel id="oqee.1387">
+    <display-name>Rakuten TV Romance</display-name>
+    <icon src="https://img1.oqee.net/pictures/6581430/w256"/>
   </channel>
   <channel id="oqee.1388">
     <display-name>Rakuten TV Crime</display-name>
@@ -4010,6 +4030,10 @@
     <display-name>France 24 English</display-name>
     <icon src="https://img1.oqee.net/pictures/6580590/w256"/>
   </channel>
+  <channel id="oqee.612">
+    <display-name>France 24 Arab</display-name>
+    <icon src="https://img2.oqee.net/pictures/6580591/w256"/>
+  </channel>
   <channel id="oqee.613">
     <display-name>CANAL+Cinéma(s)</display-name>
     <icon src="https://img1.oqee.net/pictures/6580592/w256"/>
@@ -4165,6 +4189,10 @@
   <channel id="oqee.772">
     <display-name>360</display-name>
     <icon src="https://img1.oqee.net/pictures/6580756/w256"/>
+  </channel>
+  <channel id="oqee.773">
+    <display-name>Ulusal Kanal</display-name>
+    <icon src="https://img2.oqee.net/pictures/6580757/w256"/>
   </channel>
   <channel id="oqee.793">
     <display-name>Disney Channel</display-name>
@@ -33231,7 +33259,7 @@ Présentateur(s) : Antoine De Caunes
   </programme>
   <programme channel="CanalPlusGrandEcran.fr" start="20261217185700 +0100" stop="20261217191100 +0100">
     <title lang="fr">L'hebd'Hollywood</title>
-    <desc lang="fr">Le magazine trace la chronique de la vie à Hollywood, des grands studios aux indépendants, des stars aux étoiles montantes. Entre événements, indiscrétions et exclusivités, le journaliste Didier Allouch propose depuis Los Angeles un décryptage très personnel de l'actualité du cinéma américain. News sur les tournages, tendances, films en salles, stars : la cité des Anges livre tous ses secrets.</desc>
+    <desc lang="fr">L'émission couvre l'actualité hollywoodienne : les Avengers en tournée mondiale pour Doomsday, avec un enjeu de 2 milliards au box-office. Le Royaume d'Orisha fait son avant-première historique à Lagos. Wildwood, chef-d'œuvre d'animation Laïka, sort en salle. Denis Villeneuve se confie sur la conclusion de sa trilogie Dune, un troisième opus sombre et intime, fidèle à l'œuvre de Frank Herbert, avant de s'attaquer à James Bond.</desc>
     <category lang="fr">Magazine / Magazine du cinéma</category>
   </programme>
   <programme channel="CanalPlusGrandEcran.fr" start="20261217185900 +0100" stop="20261217191200 +0100">
@@ -39162,7 +39190,8 @@ Présentateur(s) : Antoine De Caunes
   <programme channel="Cherie25.fr" start="20261217010400 +0100" stop="20261217081500 +0100">
     <title lang="fr">Programmes de la nuit</title>
     <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
-    <category lang="fr">Divers / Programme indéterminé</category>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~ecdd9b764479b6a8.jpeg/640x360/quality/80/programmes-de-la-nuit.jpg"/>
   </programme>
   <programme channel="Cherie25.fr" start="20261217081500 +0100" stop="20261217094000 +0100">
     <title lang="fr">Faites entrer l'accusé - S22E06</title>
@@ -44801,13 +44830,9 @@ Acteurs : Mélanie Thierry (Hélène), Bastien Bouillon (Christophe), Jacques Ga
     <category lang="fr">Documentaire / Documentaire justice</category>
   </programme>
   <programme channel="DiscoveryInvestigation.fr" start="20261217051500 +0100" stop="20261217060000 +0100">
-    <title lang="fr">Séduction mortelle</title>
-    <desc lang="fr">Quand les pompiers trouvent un corps lardé de coups de couteau dans l'incendie d'une maison, la police remonte jusqu'à un couple meurtrier.
-
-Réalisateur(s) : Ricky Lewis
-</desc>
-    <category lang="fr">Documentaire</category>
-    <icon src="https://tv.cdnartwhere.eu/cache/i2/DczBDoMgDADQf-l5CrJWOr-FSwe4mUk0liVLjP8-ru_wTniKZpjgXeuuUzDBLEVeWfuS0yLdfmTVTnXt47p9UzA0RsviGNOAGJ1nlITiR0fs6XGf4QZF9NPGwTr8Edsms8S6Hc08wfUH.jpg"/>
+    <title lang="fr">Séduction mortelle - S01E07</title>
+    <desc lang="fr">Quand les pompiers trouvent un corps lardé de coups de couteau dans l'incendie d'une maison, la police remonte jusqu'à un couple meurtrier.</desc>
+    <category lang="fr">Documentaire / Documentaire justice</category>
   </programme>
   <programme channel="DiscoveryInvestigation.fr" start="20261217060000 +0100" stop="20261217064500 +0100">
     <title lang="fr">American Monster - S09E05</title>
@@ -50181,6 +50206,30 @@ Réalisateur(s) : Ricky Lewis
     <category lang="fr">Sport</category>
     <icon src="https://images.voomotion.be/Events/2026/06/11/37/2618861_A.jpg"/>
   </programme>
+  <programme channel="ElevenSports1FR.be" start="20261217000500 +0100" stop="20261217022000 +0100">
+    <title lang="fr">Lazio Rome / AS Roma</title>
+    <desc lang="fr">Retransmission d'un match du championnat d'Italie de football, appelé Serie A. Il s'agit de la plus prestigieuse compétition de football d'Italie. Placée sous la supervision de la Fédération italienne de football, elle a été fondée en 1898.</desc>
+    <category lang="fr">Football</category>
+    <icon src="https://images.voomotion.be/Events/2026/08/11/08/2654983_A.jpg"/>
+  </programme>
+  <programme channel="ElevenSports1FR.be" start="20261217022000 +0100" stop="20261217023000 +0100">
+    <title lang="fr">Eden Hazard</title>
+    <desc lang="fr">Il est devenu une légende du football belge. Dès ces débuts, Eden Hazard impressionnait tous ceux qui le voyaient jouer.</desc>
+    <category lang="fr">Football</category>
+    <icon src="https://images.voomotion.be/Events/2026/11/01/03/2621616_A.jpg"/>
+  </programme>
+  <programme channel="ElevenSports1FR.be" start="20261217023000 +0100" stop="20261217030000 +0100">
+    <title lang="fr">NBA Action</title>
+    <desc lang="fr">Retrouvez toute l'actualité de la NBA dans un magazine consacré aux moments forts de la semaine. Résumés, performances individuelles, statistiques et top 10 des plus belles actions du championnat.</desc>
+    <category lang="fr">Basket</category>
+    <icon src="https://images.voomotion.be/Events/2026/08/11/02/2730825_A.jpg"/>
+  </programme>
+  <programme channel="ElevenSports1FR.be" start="20261217030000 +0100" stop="20261217033000 +0100">
+    <title lang="fr">Ep. 6</title>
+    <desc lang="fr">Place aux joueurs les plus en forme de NBA ! Paniers spectaculaires, performances exceptionnelles et séquences offensives mémorables : un concentré du meilleur basket américain.</desc>
+    <category lang="fr">Basket</category>
+    <icon src="https://images.voomotion.be/Events/2026/08/11/01/2730823_A.jpg"/>
+  </programme>
   <programme channel="ElevenSports1FR.be" start="20261217033000 +0100" stop="20261217060000 +0100">
     <title lang="fr">Minnesota Timberwolves / Los Angeles Lakers</title>
     <desc lang="fr">Diffusion d'un match de NBA (National Basketball Association), la ligue américaine de basketball. Depuis 1946, les parquets américains et canadiens voient s'affronter des franchises de légende comme les Lakers, les Bulls, les Celtics ou bien encore les Spurs. Des joueurs NBA sont entrés au panthéon du basket mondial à l'image de Michael Jordan, LeBron James, Shaquille O'Neal ou plus récemment les Français Tony Parker et Victor Wembanyama.</desc>
@@ -50282,6 +50331,11 @@ Réalisateur(s) : Ricky Lewis
     <desc lang="fr">Diffusion d'un match de la NFL (National Football League), championnat de football américain se déroulant aux Etats-Unis et s'achevant par un événement majeur : le Super Bowl. La première saison de cette ligue a été jouée en 1920.</desc>
     <category lang="fr">Football US</category>
     <icon src="https://images.voomotion.be/Events/2026/09/13/13/2738573_A.jpg"/>
+  </programme>
+  <programme channel="ElevenSports2FR.be" start="20261217002000 +0100" stop="20261217010000 +0100">
+    <title lang="fr">Top 100 dunks of the 2022 Calendar Year</title>
+    <desc lang="fr">Revivez les 100 dunks les plus spectaculaires de cette sélection NBA.</desc>
+    <category lang="fr">Basket</category>
   </programme>
   <programme channel="ElevenSports2FR.be" start="20261217010000 +0100" stop="20261217013000 +0100">
     <title lang="fr">NBA Action</title>
@@ -62244,6 +62298,131 @@ Présentateur(s) : Thierry Bezer
     <desc lang="fr">Camila recherche sa mère biologique après avoir été abandonnée dans la rue il y a des années. Elle se retrouve alors au milieu de deux entreprises de mode qui se disputent et qui veulent se détruire par tous les moyens, y compris l'enlèvement et le meurtre.</desc>
     <category lang="fr">Série / Série dramatique</category>
   </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217053800 +0100" stop="20261217062600 +0100">
+    <title lang="fr">La vengeance de Veronica - S02E18</title>
+    <desc lang="fr">Après la disparition de sa jumelle, Verónica se fait passer pour Vitória afin de découvrir la fraude de Frederico contre leur famille. Elle se heurte à sa femme Diana, s'occupe de son neveu malade Jaime, et rivalise pour l'amour de Rodrigo.</desc>
+    <category lang="fr">Feuilleton / Feuilleton dramatique</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217062600 +0100" stop="20261217071300 +0100">
+    <title lang="fr">La vengeance de Veronica - S02E18</title>
+    <desc lang="fr">Après la disparition de sa jumelle, Verónica se fait passer pour Vitória afin de découvrir la fraude de Frederico contre leur famille. Elle se heurte à sa femme Diana, s'occupe de son neveu malade Jaime, et rivalise pour l'amour de Rodrigo.</desc>
+    <category lang="fr">Feuilleton / Feuilleton dramatique</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217071300 +0100" stop="20261217080000 +0100">
+    <title lang="fr">Peau sauvage</title>
+    <desc lang="fr">Camila recherche sa mère biologique après avoir été abandonnée dans la rue il y a des années. Elle se retrouve alors au milieu de deux entreprises de mode qui se disputent et qui veulent se détruire par tous les moyens, y compris l'enlèvement et le meurtre.</desc>
+    <category lang="fr">Série / Série dramatique</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217080000 +0100" stop="20261217085000 +0100">
+    <title lang="fr">La vengeance de Veronica - S02E18</title>
+    <desc lang="fr">Après la disparition de sa jumelle, Verónica se fait passer pour Vitória afin de découvrir la fraude de Frederico contre leur famille. Elle se heurte à sa femme Diana, s'occupe de son neveu malade Jaime, et rivalise pour l'amour de Rodrigo.</desc>
+    <category lang="fr">Feuilleton / Feuilleton dramatique</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217085000 +0100" stop="20261217093700 +0100">
+    <title lang="fr">Teresa - S01E08</title>
+    <desc lang="fr">Teresa, une jeune fille modeste, rêve d'ascension sociale. Manipulatrice, elle n'hésite pas à se servir des hommes pour arriver à ses fins et détruire ceux qui l'approchent.</desc>
+    <category lang="fr">Feuilleton / Feuilleton sentimental</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217093700 +0100" stop="20261217101900 +0100">
+    <title lang="fr">Sortilège - S01E71</title>
+    <desc lang="fr">Monsieur Emiliano indique à Elena que son neveu a confirmé sa venue, tout comme Alexandro Lombardo. Pendant ce temps, Hernan explique à Victoria, Fernando et Alex que Maria José est dans le coma et qu'elle atteindra bientôt un état végétatif. Alejandro est inconsolable lorsqu'on lui présente le corps de Sandra. Plus tard, Hernan remarque que la jeune femme ne présente pas la cicatrice que Maria José devrait avoir dans le dos depuis son agression...</desc>
+    <category lang="fr">Série / Série sentimentale</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217101900 +0100" stop="20261217110100 +0100">
+    <title lang="fr">Sortilège - S01E72</title>
+    <desc lang="fr">Alexandro comprend que la personne étendue devant eux est en réalité Sandra. Il explique par la suite à ses proches que la vraie Maria José a disparu et que tout indique qu'elle a perdu la mémoire. Bruno tente d'embrasser Maria José, qui le repousse malgré son amnésie, ajoutant qu'elle a rêvé qu'elle faisait l'amour avec un homme qui n'était pas lui...</desc>
+    <category lang="fr">Série / Série sentimentale</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217110100 +0100" stop="20261217114300 +0100">
+    <title lang="fr">Amours coupables - S01E71</title>
+    <desc lang="fr">Alina informe Miriam que Santiago reste sous enquête malgré l'absence de preuves suffisantes pour l'inculper. Juan profère des menaces de mort contre Lola. Le médecin annonce à Raquel que Damián ne sortira pas de son coma.</desc>
+    <category lang="fr">Feuilleton / Feuilleton sentimental</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217114300 +0100" stop="20261217122400 +0100">
+    <title lang="fr">Amours coupables - S01E72</title>
+    <desc lang="fr">Mia n'accepte pas la relation entre sa mère et Santiago, tout juste remis en liberté sous caution. La police arrête Juan au bon moment tandis et Damian a des réactions inattendues.</desc>
+    <category lang="fr">Feuilleton / Feuilleton sentimental</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217122400 +0100" stop="20261217130900 +0100">
+    <title lang="fr">La vengeance de Veronica - S02E18</title>
+    <desc lang="fr">Après la disparition de sa jumelle, Verónica se fait passer pour Vitória afin de découvrir la fraude de Frederico contre leur famille. Elle se heurte à sa femme Diana, s'occupe de son neveu malade Jaime, et rivalise pour l'amour de Rodrigo.</desc>
+    <category lang="fr">Feuilleton / Feuilleton dramatique</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217130900 +0100" stop="20261217135500 +0100">
+    <title lang="fr">La vengeance de Veronica - S02E18</title>
+    <desc lang="fr">Après la disparition de sa jumelle, Verónica se fait passer pour Vitória afin de découvrir la fraude de Frederico contre leur famille. Elle se heurte à sa femme Diana, s'occupe de son neveu malade Jaime, et rivalise pour l'amour de Rodrigo.</desc>
+    <category lang="fr">Feuilleton / Feuilleton dramatique</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217135500 +0100" stop="20261217143900 +0100">
+    <title lang="fr">L'héritière - S01E48</title>
+    <desc lang="fr">Lucas souffre après avoir été battu par Victorio et sa bande. Deborah et Bertha découvrent une lettre d'amour de Rosa à Severiano, suggérant que Julieta pourrait être sa fille. Cornelio annonce à Beatriz qu'elle doit quitter sa maison, désormais propriété de Pedro del Monte.</desc>
+    <category lang="fr">Série / Série dramatique</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217143900 +0100" stop="20261217152000 +0100">
+    <title lang="fr">L'héritière - S01E49</title>
+    <desc lang="fr">Cornelio se sent lâche face à Juan, Sara, Mateo et Pedro qui s'inquiètent pour Modesto blessé. Victorio menace Dante de révéler qu'il l'a engagé pour tuer Cornelio Pérez. Pedro déclare son amour à Sara, mais elle l'ignore et avoue à Juan qu'elle l'aime encore.</desc>
+    <category lang="fr">Série / Série dramatique</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217152000 +0100" stop="20261217160300 +0100">
+    <title lang="fr">Sortilège - S01E73</title>
+    <desc lang="fr">Maria José explique à Elena qu'elle a un mauvais ressenti face à Bruno, et que par ailleurs son grand-père lui conseille d'épouser Fernando. Arturo jure auprès d'Alex qu'il a aperçu Bruno sur la route en compagnie de Maria José. Le jeune homme décide alors de mettre un plan en place avec Paula pour approcher Maria José et éloigner Bruno de Taluca...</desc>
+    <category lang="fr">Série / Série sentimentale</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217160300 +0100" stop="20261217164700 +0100">
+    <title lang="fr">La vengeance de Veronica - S02E18</title>
+    <desc lang="fr">Après la disparition de sa jumelle, Verónica se fait passer pour Vitória afin de découvrir la fraude de Frederico contre leur famille. Elle se heurte à sa femme Diana, s'occupe de son neveu malade Jaime, et rivalise pour l'amour de Rodrigo.</desc>
+    <category lang="fr">Feuilleton / Feuilleton dramatique</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217164700 +0100" stop="20261217172900 +0100">
+    <title lang="fr">Amours coupables - S01E73</title>
+    <desc lang="fr">Miriam apprend du médecin que Raquel seule peut décider de débrancher Damian. Mia prévient Raquel : si elle prend cette décision, elle ne lui pardonnera jamais. Un choix déchirant s'impose à Raquel entre la vie et la mort.</desc>
+    <category lang="fr">Feuilleton / Feuilleton sentimental</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217172900 +0100" stop="20261217181100 +0100">
+    <title lang="fr">L'héritière - S01E50</title>
+    <desc lang="fr">Juan Del Monte annonce qu'il épousera Julieta, la mère de son enfant à naître. Pourtant, ses sentiments pour Sara Del Monte le tourmentent. Pendant ce temps, Sara encourage cette union malgré sa propre tristesse. Deborah manipule Pedro pour le rapprocher de Sara.</desc>
+    <category lang="fr">Série / Série dramatique</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217181100 +0100" stop="20261217185400 +0100">
+    <title lang="fr">Sortilège - S01E73</title>
+    <desc lang="fr">Maria José explique à Elena qu'elle a un mauvais ressenti face à Bruno, et que par ailleurs son grand-père lui conseille d'épouser Fernando. Arturo jure auprès d'Alex qu'il a aperçu Bruno sur la route en compagnie de Maria José. Le jeune homme décide alors de mettre un plan en place avec Paula pour approcher Maria José et éloigner Bruno de Taluca...</desc>
+    <category lang="fr">Série / Série sentimentale</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217185400 +0100" stop="20261217193800 +0100">
+    <title lang="fr">La vengeance de Veronica - S02E18</title>
+    <desc lang="fr">Après la disparition de sa jumelle, Verónica se fait passer pour Vitória afin de découvrir la fraude de Frederico contre leur famille. Elle se heurte à sa femme Diana, s'occupe de son neveu malade Jaime, et rivalise pour l'amour de Rodrigo.</desc>
+    <category lang="fr">Feuilleton / Feuilleton dramatique</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217193800 +0100" stop="20261217202000 +0100">
+    <title lang="fr">Amours coupables - S01E73</title>
+    <desc lang="fr">Miriam apprend du médecin que Raquel seule peut décider de débrancher Damian. Mia prévient Raquel : si elle prend cette décision, elle ne lui pardonnera jamais. Un choix déchirant s'impose à Raquel entre la vie et la mort.</desc>
+    <category lang="fr">Feuilleton / Feuilleton sentimental</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217202000 +0100" stop="20261217210200 +0100">
+    <title lang="fr">L'héritière - S01E50</title>
+    <desc lang="fr">Juan Del Monte annonce qu'il épousera Julieta, la mère de son enfant à naître. Pourtant, ses sentiments pour Sara Del Monte le tourmentent. Pendant ce temps, Sara encourage cette union malgré sa propre tristesse. Deborah manipule Pedro pour le rapprocher de Sara.</desc>
+    <category lang="fr">Série / Série dramatique</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217210200 +0100" stop="20261217214500 +0100">
+    <title lang="fr">Sortilège - S01E73</title>
+    <desc lang="fr">Maria José explique à Elena qu'elle a un mauvais ressenti face à Bruno, et que par ailleurs son grand-père lui conseille d'épouser Fernando. Arturo jure auprès d'Alex qu'il a aperçu Bruno sur la route en compagnie de Maria José. Le jeune homme décide alors de mettre un plan en place avec Paula pour approcher Maria José et éloigner Bruno de Taluca...</desc>
+    <category lang="fr">Série / Série sentimentale</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217214500 +0100" stop="20261217222900 +0100">
+    <title lang="fr">La vengeance de Veronica - S02E18</title>
+    <desc lang="fr">Après la disparition de sa jumelle, Verónica se fait passer pour Vitória afin de découvrir la fraude de Frederico contre leur famille. Elle se heurte à sa femme Diana, s'occupe de son neveu malade Jaime, et rivalise pour l'amour de Rodrigo.</desc>
+    <category lang="fr">Feuilleton / Feuilleton dramatique</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217222900 +0100" stop="20261217231500 +0100">
+    <title lang="fr">Peau sauvage</title>
+    <desc lang="fr">Camila recherche sa mère biologique après avoir été abandonnée dans la rue il y a des années. Elle se retrouve alors au milieu de deux entreprises de mode qui se disputent et qui veulent se détruire par tous les moyens, y compris l'enlèvement et le meurtre.</desc>
+    <category lang="fr">Série / Série dramatique</category>
+  </programme>
+  <programme channel="FrequenceNovelas.fr" start="20261217231500 +0100" stop="20261218000100 +0100">
+    <title lang="fr">Teresa - S01E09</title>
+    <desc lang="fr">Teresa, une jeune fille modeste, rêve d'ascension sociale. Manipulatrice, elle n'hésite pas à se servir des hommes pour arriver à ses fins et détruire ceux qui l'approchent.</desc>
+    <category lang="fr">Feuilleton / Feuilleton sentimental</category>
+  </programme>
   <programme channel="FrissonsTV.ca" start="20261217000000 +0100" stop="20261217010000 +0100">
     <title lang="fr">Cosmos 1999</title>
     <desc lang="fr">Un mystérieux vaisseau spatial, défiant toutes les lois de la propulsion, demande de l'aide à Alpha ; à son bord, Koenig, Russell et Bergman font la connaissance d'un très vieil homme et de Gwent, une machine douée d'intelligence.</desc>
@@ -67952,17 +68131,19 @@ Acteurs : Sébastien Azzopardi, Miren Pradier (Valentine), Alexandre Nicot (Osca
   <programme channel="LMTVSarthe.fr" start="20261217050600 +0100" stop="20261217052000 +0100">
     <title lang="fr">Plus belle ma Sarthe</title>
     <desc lang="fr">Bruno PALMET reçoit une commune pour en découvrir les atouts avec ses acteurs. Puis, il retrouve Pascal MARIETTE pour approfondir la découverte du patrimoine, les patoisants de Heulà !. Enfin, il consacre la dernière partie de l'émission à une rencontre avec un invité remarquable</desc>
-    <category lang="fr">Divers / Divertissement</category>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~d630c0e4bde6d193.jpeg/640x360/quality/80/plus-belle-ma-sarthe.jpg"/>
   </programme>
   <programme channel="LMTVSarthe.fr" start="20261217052000 +0100" stop="20261217055000 +0100">
     <title lang="fr">Eco-Scopie</title>
     <desc lang="fr">Eco-scopie est l'émission qui met en valeur le monde économique sarthois.</desc>
-    <category lang="fr">Magazine / Magazine de l'économie</category>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~eb5f37ae80a6dfab.jpeg/640x360/quality/80/eco-scopie.jpg"/>
   </programme>
   <programme channel="LMTVSarthe.fr" start="20261217055000 +0100" stop="20261217060500 +0100">
     <title lang="fr">Copinages</title>
-    <desc lang="fr">Lors d'un trajet en train, Carole le Rendu, la directrice de l'ITEMM, nous partage son quotidien à 1000 à l'heure, ses passions, et ses projets pour la facture musicale dans une période de bouleversements. Alors vous venez avec nous ?</desc>
-    <category lang="fr">Magazine / Magazine culturel</category>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~ee3c60426c5cad75.jpeg/640x360/quality/80/copinages.jpg"/>
   </programme>
   <programme channel="LMTVSarthe.fr" start="20261217060500 +0100" stop="20261217064000 +0100">
     <title lang="fr">Les Détonnantes</title>
@@ -70681,43 +70862,43 @@ Acteurs : Sébastien Azzopardi, Miren Pradier (Valentine), Alexandre Nicot (Osca
   </programme>
   <programme channel="Ligue1Plus3.fr" start="20261217000000 +0100" stop="20261217030000 +0100">
     <title lang="fr">Ligue 1+ 3</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15273053.jpg"/>
+    <desc lang="fr">Les canaux événements pour suivre tous vos matches en direct et en intégralité.</desc>
+    <category lang="fr">Magazine sportif / Football</category>
   </programme>
   <programme channel="Ligue1Plus3.fr" start="20261217030000 +0100" stop="20261217060000 +0100">
     <title lang="fr">Ligue 1+ 3</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15273053.jpg"/>
+    <desc lang="fr">Les canaux événements pour suivre tous vos matches en direct et en intégralité.</desc>
+    <category lang="fr">Magazine sportif / Football</category>
   </programme>
   <programme channel="Ligue1Plus3.fr" start="20261217060000 +0100" stop="20261217090000 +0100">
     <title lang="fr">Ligue 1+ 3</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15273053.jpg"/>
+    <desc lang="fr">Les canaux événements pour suivre tous vos matches en direct et en intégralité.</desc>
+    <category lang="fr">Magazine sportif / Football</category>
   </programme>
   <programme channel="Ligue1Plus3.fr" start="20261217090000 +0100" stop="20261217120000 +0100">
     <title lang="fr">Ligue 1+ 3</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15273053.jpg"/>
+    <desc lang="fr">Les canaux événements pour suivre tous vos matches en direct et en intégralité.</desc>
+    <category lang="fr">Magazine sportif / Football</category>
   </programme>
   <programme channel="Ligue1Plus3.fr" start="20261217120000 +0100" stop="20261217150000 +0100">
     <title lang="fr">Ligue 1+ 3</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15273053.jpg"/>
+    <desc lang="fr">Les canaux événements pour suivre tous vos matches en direct et en intégralité.</desc>
+    <category lang="fr">Magazine sportif / Football</category>
   </programme>
   <programme channel="Ligue1Plus3.fr" start="20261217150000 +0100" stop="20261217180000 +0100">
     <title lang="fr">Ligue 1+ 3</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15273053.jpg"/>
+    <desc lang="fr">Les canaux événements pour suivre tous vos matches en direct et en intégralité.</desc>
+    <category lang="fr">Magazine sportif / Football</category>
   </programme>
   <programme channel="Ligue1Plus3.fr" start="20261217180000 +0100" stop="20261217210000 +0100">
     <title lang="fr">Ligue 1+ 3</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15273053.jpg"/>
+    <desc lang="fr">Les canaux événements pour suivre tous vos matches en direct et en intégralité.</desc>
+    <category lang="fr">Magazine sportif / Football</category>
   </programme>
   <programme channel="Ligue1Plus3.fr" start="20261217210000 +0100" stop="20261218000000 +0100">
     <title lang="fr">Ligue 1+ 3</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/0/15273053.jpg"/>
+    <desc lang="fr">Les canaux événements pour suivre tous vos matches en direct et en intégralité.</desc>
+    <category lang="fr">Magazine sportif / Football</category>
   </programme>
   <programme channel="Ligue1Plus4.fr" start="20261217000000 +0100" stop="20261217030000 +0100">
     <title lang="fr">Ligue 1+ 4</title>
@@ -81113,37 +81294,397 @@ Acteurs : Alix Poisson (Marie), Antoine Reinartz (Grégory), Félix Moati (Séba
     <category lang="fr">Programme indéterminé</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/5/8/15186851.jpg"/>
   </programme>
+  <programme channel="NCI.af" start="20261217000000 +0100" stop="20261217002000 +0100">
+    <title lang="fr">NCI News - S06E68</title>
+    <desc lang="fr">L&amp;apos;actualité de Côte d&amp;apos;Ivoire et du monde sur NCI, présentée en alternance par Ali DIARRASSOUBA et Mélina MAKISSI.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217002000 +0100" stop="20261217002200 +0100">
+    <title lang="fr">Météo - S06E94</title>
+    <desc lang="fr">Les prévisions météorologiques sur la Côte d'Ivoire présentée par Maïmouna Hébrard</desc>
+    <category lang="fr">Divers / Météo</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217002200 +0100" stop="20261217003000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217003000 +0100" stop="20261217005000 +0100">
+    <title lang="fr">Le coffre magic - S03E787</title>
+    <desc lang="fr">Un jeu télévisé de culture générale qui mêle connaissances et chance. Les candidats doivent répondre à des questions et ouvrir des coffres dans l'espoir de décrocher le grand prix</desc>
+    <category lang="fr">Divers / Jeu</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217005000 +0100" stop="20261217011000 +0100">
+    <title lang="fr">Le coffre magic - S03E788</title>
+    <desc lang="fr">Un jeu télévisé de culture générale qui mêle connaissances et chance. Les candidats doivent répondre à des questions et ouvrir des coffres dans l'espoir de décrocher le grand prix</desc>
+    <category lang="fr">Divers / Jeu</category>
+  </programme>
   <programme channel="NCI.af" start="20261217010000 +0100" stop="20261217040000 +0100">
     <title lang="fr">NCI</title>
     <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217011000 +0100" stop="20261217013000 +0100">
+    <title lang="fr">Le coffre magic - S03E789</title>
+    <desc lang="fr">Un jeu télévisé de culture générale qui mêle connaissances et chance. Les candidats doivent répondre à des questions et ouvrir des coffres dans l'espoir de décrocher le grand prix</desc>
+    <category lang="fr">Divers / Jeu</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217013000 +0100" stop="20261217015000 +0100">
+    <title lang="fr">La télé d'ici - S08E303</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217015000 +0100" stop="20261217020500 +0100">
+    <title lang="fr">La télé d'ici - S08E304</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217020500 +0100" stop="20261217022000 +0100">
+    <title lang="fr">La télé d'ici - S08E305</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217022000 +0100" stop="20261217023000 +0100">
+    <title lang="fr">La télé d'ici - S08E306</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217023000 +0100" stop="20261217025000 +0100">
+    <title lang="fr">Les femmes d'ici - S07E187</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217025000 +0100" stop="20261217030500 +0100">
+    <title lang="fr">Les femmes d'ici - S07E188</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217030500 +0100" stop="20261217032500 +0100">
+    <title lang="fr">Les femmes d'ici - S07E189</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217032500 +0100" stop="20261217040200 +0100">
+    <title lang="fr">Showbuzz - S07E213</title>
+    <desc lang="fr">Du lundi au vendredi, Dj Mulukuku, Ozone, Carina Style et Mymy Blonde \" dépaporisent \" l'actu des people à 11H30 sur NCI, la Nouvelle Chaine Ivoirienne.</desc>
+    <category lang="fr">Magazine / Magazine du show-biz</category>
   </programme>
   <programme channel="NCI.af" start="20261217040000 +0100" stop="20261217070000 +0100">
     <title lang="fr">NCI</title>
     <category lang="fr">Divers / Programme indéterminé</category>
   </programme>
+  <programme channel="NCI.af" start="20261217040200 +0100" stop="20261217042200 +0100">
+    <title lang="fr">Showbuzz - S07E214</title>
+    <desc lang="fr">Du lundi au vendredi, Dj Mulukuku, Ozone, Carina Style et Mymy Blonde \" dépaporisent \" l'actu des people à 11H30 sur NCI, la Nouvelle Chaine Ivoirienne.</desc>
+    <category lang="fr">Magazine / Magazine du show-biz</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217042200 +0100" stop="20261217044000 +0100">
+    <title lang="fr">Showbuzz - S07E215</title>
+    <desc lang="fr">Du lundi au vendredi, Dj Mulukuku, Ozone, Carina Style et Mymy Blonde \" dépaporisent \" l'actu des people à 11H30 sur NCI, la Nouvelle Chaine Ivoirienne.</desc>
+    <category lang="fr">Magazine / Magazine du show-biz</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217044000 +0100" stop="20261217050000 +0100">
+    <title lang="fr">La télé d'ici - S08E303</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217050000 +0100" stop="20261217051500 +0100">
+    <title lang="fr">La télé d'ici - S08E304</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217051500 +0100" stop="20261217053000 +0100">
+    <title lang="fr">La télé d'ici - S08E305</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217053000 +0100" stop="20261217054000 +0100">
+    <title lang="fr">La télé d'ici - S08E306</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217054000 +0100" stop="20261217063000 +0100">
+    <title lang="fr">Clips</title>
+    <desc lang="fr">Une sélection de clips vidéo divers pour débuter ou achever la journée en beauté.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217063000 +0100" stop="20261217070000 +0100">
+    <title lang="fr">NCI Reportages</title>
+    <desc lang="fr">Plongez au coeur de la société ivoirienne comme jamais auparavant. Reportages, dossiers, enquêtes chocs, NCI vous entraîne dans le quotidien des ivoiriens.</desc>
+    <category lang="fr">Magazine / Magazine de société</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217070000 +0100" stop="20261217080000 +0100">
+    <title lang="fr">Clips</title>
+    <desc lang="fr">Une sélection de clips vidéo divers pour débuter ou achever la journée en beauté.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
   <programme channel="NCI.af" start="20261217070000 +0100" stop="20261217100000 +0100">
     <title lang="fr">NCI</title>
     <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217080000 +0100" stop="20261217081500 +0100">
+    <title lang="fr">Jurassic World : La Colo du Crétacé - S01E24</title>
+    <desc lang="fr">Six adolescents participent à un camp de vacances de l'autre côté d'Isla Nublar. Ils doivent s'unir pour survivre lorsque les dinosaures se mettent à ravager l'île...</desc>
+    <category lang="fr">Série / Série d'animation</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217081500 +0100" stop="20261217083000 +0100">
+    <title lang="fr">Agent K.C. - S01E11</title>
+    <desc lang="fr">K.C. réalise qu'elle a des sentiments pour Brett, mais elle donne à Marisa la permission de sortir avec lui. Marisa se demande si Brett est la bonne personne pour elle.</desc>
+    <category lang="fr">Série / Série jeunesse</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217083000 +0100" stop="20261217090000 +0100">
+    <title lang="fr">Nostalgie Hits - S05E82</title>
+    <desc lang="fr">Les meilleurs hits IVOIRE, AFRIQUE et INTER de la saison 2026-2027 se succèdent sur NCI. Les plus grosses claques sont ici sur NCI dans NOSTALGIE HITS</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217090000 +0100" stop="20261217092000 +0100">
+    <title lang="fr">La quotidienne info - S02E91</title>
+    <desc lang="fr">L'essentiel de l'actualité du jour, les grands sujets qui font débat, des invités qui répondent aux questions et des duels d'opinions francs et sans filtre.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217092000 +0100" stop="20261217094000 +0100">
+    <title lang="fr">La quotidienne info - S02E92</title>
+    <desc lang="fr">L'essentiel de l'actualité du jour, les grands sujets qui font débat, des invités qui répondent aux questions et des duels d'opinions francs et sans filtre.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217094000 +0100" stop="20261217100000 +0100">
+    <title lang="fr">La quotidienne info - S02E93</title>
+    <desc lang="fr">L'essentiel de l'actualité du jour, les grands sujets qui font débat, des invités qui répondent aux questions et des duels d'opinions francs et sans filtre.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217100000 +0100" stop="20261217104500 +0100">
+    <title lang="fr">Simplement Ana - S01E18</title>
+    <desc lang="fr">Ana Ocampo est une femme de 50 ans qui va devoir divorcer après avoir découvert que son mari, Horacio, la trompe avec une jeune femme, Adelaida Gómez. Au milieu de sa solitude, Ana découvre que la fin de son mariage est pour elle une chance de profiter enfin de la vie et devenir plus forte. Elle rencontre Joaquín Cortés, qui lui assure qu&amp;apos;elle est la femme de sa vie. Mais Horacio se rend compte que mettre fin à sa relation avec Ana était une erreur...</desc>
+    <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="NCI.af" start="20261217100000 +0100" stop="20261217130000 +0100">
     <title lang="fr">NCI</title>
     <category lang="fr">Divers / Programme indéterminé</category>
   </programme>
+  <programme channel="NCI.af" start="20261217104500 +0100" stop="20261217110000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217110000 +0100" stop="20261217112000 +0100">
+    <title lang="fr">Les femmes d'ici - S07E187</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217112000 +0100" stop="20261217113500 +0100">
+    <title lang="fr">Les femmes d'ici - S07E188</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217113500 +0100" stop="20261217115500 +0100">
+    <title lang="fr">Les femmes d'ici - S07E189</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217115500 +0100" stop="20261217120000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217120000 +0100" stop="20261217122600 +0100">
+    <title lang="fr">L'effet papillon - S02E08</title>
+    <desc lang="fr">Huit histoires. Huit choix. Quarante épisodes pour démontrer qu'un simple acte, parfois banal, peut déclencher une réaction en chaîne irréversible et révéler une vérité dérangeante. Dans L'Effet Papillon, des hommes et des femmes ordinaires prennent un choix qu'ils pensent maîtriser, par amour, par peur, par ambition ou par pression familiale. Mais chaque décision déclenche une réaction en chaîne incontrôlable qui fissure les relations, révèle les secrets et bouleverse des vies entières. L'Effet Papillon est une série dramatique intense qui rappelle une vérité universelle : aucun choix n'est sans conséquence.</desc>
+    <category lang="fr">Série / Série dramatique</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217122600 +0100" stop="20261217123000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217123000 +0100" stop="20261217134500 +0100">
+    <title lang="fr">Showbuzz</title>
+    <desc lang="fr">Les chroniqueurs "dépaporisent" l'actu des people sur NCI, la Nouvelle Chaine Ivoirienne.</desc>
+    <category lang="fr">Magazine / Magazine du show-biz</category>
+  </programme>
   <programme channel="NCI.af" start="20261217130000 +0100" stop="20261217160000 +0100">
     <title lang="fr">NCI</title>
     <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217134500 +0100" stop="20261217135000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217135000 +0100" stop="20261217140000 +0100">
+    <title lang="fr">NCI JT 12h50 - S05E95</title>
+    <desc lang="fr">L&amp;apos;actualité de Côte d&amp;apos;Ivoire et du monde en images sur NCI.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217140000 +0100" stop="20261217140500 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217140500 +0100" stop="20261217142500 +0100">
+    <title lang="fr">Les femmes d'ici - S07E190</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217142500 +0100" stop="20261217144000 +0100">
+    <title lang="fr">Les femmes d'ici - S07E191</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217144000 +0100" stop="20261217150000 +0100">
+    <title lang="fr">Les femmes d'ici - S07E192</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217150000 +0100" stop="20261217150500 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217150500 +0100" stop="20261217153100 +0100">
+    <title lang="fr">L'effet papillon - S02E08</title>
+    <desc lang="fr">Huit histoires. Huit choix. Quarante épisodes pour démontrer qu'un simple acte, parfois banal, peut déclencher une réaction en chaîne irréversible et révéler une vérité dérangeante. Dans L'Effet Papillon, des hommes et des femmes ordinaires prennent un choix qu'ils pensent maîtriser, par amour, par peur, par ambition ou par pression familiale. Mais chaque décision déclenche une réaction en chaîne incontrôlable qui fissure les relations, révèle les secrets et bouleverse des vies entières. L'Effet Papillon est une série dramatique intense qui rappelle une vérité universelle : aucun choix n'est sans conséquence.</desc>
+    <category lang="fr">Série / Série dramatique</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217153100 +0100" stop="20261217153500 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217153500 +0100" stop="20261217162000 +0100">
+    <title lang="fr">Simplement Ana - S01E19</title>
+    <desc lang="fr">Ana Ocampo est une femme de 50 ans qui va devoir divorcer après avoir découvert que son mari, Horacio, la trompe avec une jeune femme, Adelaida Gómez. Au milieu de sa solitude, Ana découvre que la fin de son mariage est pour elle une chance de profiter enfin de la vie et devenir plus forte. Elle rencontre Joaquín Cortés, qui lui assure qu&amp;apos;elle est la femme de sa vie. Mais Horacio se rend compte que mettre fin à sa relation avec Ana était une erreur...</desc>
+    <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="NCI.af" start="20261217160000 +0100" stop="20261217190000 +0100">
     <title lang="fr">NCI</title>
     <category lang="fr">Divers / Programme indéterminé</category>
   </programme>
+  <programme channel="NCI.af" start="20261217162000 +0100" stop="20261217163000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217163000 +0100" stop="20261217165600 +0100">
+    <title lang="fr">Castes, les amours interdites - S01E04</title>
+    <desc lang="fr">Alioum et Driss proposent une grosse somme d'argent à Habsatou pour annuler le mariage. Tentée, elle affronte ses frères. Awa et Rokhya se préparent.</desc>
+    <category lang="fr">Série / Série dramatique</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217165600 +0100" stop="20261217170000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217170000 +0100" stop="20261217173700 +0100">
+    <title lang="fr">Showbuzz - S07E216</title>
+    <desc lang="fr">Du lundi au vendredi, Dj Mulukuku, Ozone, Carina Style et Mymy Blonde \" dépaporisent \" l'actu des people à 11H30 sur NCI, la Nouvelle Chaine Ivoirienne.</desc>
+    <category lang="fr">Magazine / Magazine du show-biz</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217173700 +0100" stop="20261217175700 +0100">
+    <title lang="fr">Showbuzz - S07E217</title>
+    <desc lang="fr">Du lundi au vendredi, Dj Mulukuku, Ozone, Carina Style et Mymy Blonde \" dépaporisent \" l'actu des people à 11H30 sur NCI, la Nouvelle Chaine Ivoirienne.</desc>
+    <category lang="fr">Magazine / Magazine du show-biz</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217175700 +0100" stop="20261217181500 +0100">
+    <title lang="fr">Showbuzz - S07E218</title>
+    <desc lang="fr">Du lundi au vendredi, Dj Mulukuku, Ozone, Carina Style et Mymy Blonde \" dépaporisent \" l'actu des people à 11H30 sur NCI, la Nouvelle Chaine Ivoirienne.</desc>
+    <category lang="fr">Magazine / Magazine du show-biz</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217181500 +0100" stop="20261217183000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217183000 +0100" stop="20261217185000 +0100">
+    <title lang="fr">Le coffre magic - S03E790</title>
+    <desc lang="fr">Un jeu télévisé de culture générale qui mêle connaissances et chance. Les candidats doivent répondre à des questions et ouvrir des coffres dans l'espoir de décrocher le grand prix</desc>
+    <category lang="fr">Divers / Jeu</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217185000 +0100" stop="20261217191000 +0100">
+    <title lang="fr">Le coffre magic - S03E791</title>
+    <desc lang="fr">Un jeu télévisé de culture générale qui mêle connaissances et chance. Les candidats doivent répondre à des questions et ouvrir des coffres dans l'espoir de décrocher le grand prix</desc>
+    <category lang="fr">Divers / Jeu</category>
+  </programme>
   <programme channel="NCI.af" start="20261217190000 +0100" stop="20261217220000 +0100">
     <title lang="fr">NCI</title>
     <category lang="fr">Divers / Programme indéterminé</category>
   </programme>
+  <programme channel="NCI.af" start="20261217191000 +0100" stop="20261217193000 +0100">
+    <title lang="fr">Le coffre magic - S03E792</title>
+    <desc lang="fr">Un jeu télévisé de culture générale qui mêle connaissances et chance. Les candidats doivent répondre à des questions et ouvrir des coffres dans l'espoir de décrocher le grand prix</desc>
+    <category lang="fr">Divers / Jeu</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217193000 +0100" stop="20261217195000 +0100">
+    <title lang="fr">La télé d'ici - S08E307</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217195000 +0100" stop="20261217200500 +0100">
+    <title lang="fr">La télé d'ici - S08E308</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217200500 +0100" stop="20261217202000 +0100">
+    <title lang="fr">La télé d'ici - S08E309</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217202000 +0100" stop="20261217203000 +0100">
+    <title lang="fr">La télé d'ici - S08E310</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217203000 +0100" stop="20261217205000 +0100">
+    <title lang="fr">La quotidienne info</title>
+    <desc lang="fr">L'essentiel de l'actualité du jour, les grands sujets qui font débat, des invités qui répondent aux questions et des duels d'opinions francs et sans filtre.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217205000 +0100" stop="20261217211000 +0100">
+    <title lang="fr">NCI News</title>
+    <desc lang="fr">Le point sur l'actualité de la journée dans un format facilement accessible.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217211000 +0100" stop="20261217215800 +0100">
+    <title lang="fr">La quotidienne info</title>
+    <desc lang="fr">L'essentiel de l'actualité du jour, les grands sujets qui font débat, des invités qui répondent aux questions et des duels d'opinions francs et sans filtre.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217215800 +0100" stop="20261217220000 +0100">
+    <title lang="fr">Météo - S06E95</title>
+    <desc lang="fr">Les prévisions météorologiques sur la Côte d'Ivoire présentée par Maïmouna Hébrard</desc>
+    <category lang="fr">Divers / Météo</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217220000 +0100" stop="20261217222600 +0100">
+    <title lang="fr">L'effet papillon - S02E09</title>
+    <desc lang="fr">Huit histoires. Huit choix. Quarante épisodes pour démontrer qu'un simple acte, parfois banal, peut déclencher une réaction en chaîne irréversible et révéler une vérité dérangeante. Dans L'Effet Papillon, des hommes et des femmes ordinaires prennent un choix qu'ils pensent maîtriser, par amour, par peur, par ambition ou par pression familiale. Mais chaque décision déclenche une réaction en chaîne incontrôlable qui fissure les relations, révèle les secrets et bouleverse des vies entières. L'Effet Papillon est une série dramatique intense qui rappelle une vérité universelle : aucun choix n'est sans conséquence.</desc>
+    <category lang="fr">Série / Série dramatique</category>
+  </programme>
   <programme channel="NCI.af" start="20261217220000 +0100" stop="20261218010000 +0100">
     <title lang="fr">NCI</title>
     <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217222600 +0100" stop="20261217223000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217223000 +0100" stop="20261217224500 +0100">
+    <title lang="fr">NCI Sport Express - S02E28</title>
+    <desc lang="fr">La rédaction sportive propose un condensé de l'actualité sportive nationale et internationale, avec des débats, des interviews et des analyses de résultats.</desc>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217224500 +0100" stop="20261217231000 +0100">
+    <title lang="fr">Une note d'espoir</title>
+    <desc lang="fr">Sol, une femme dévouée à sa famille, se retrouve endettée. Un jour, une occasion inimaginable de gagner de l'argent se présente. Elle est invitée à travailler par un vieil ami, ce qui lui vaut bien des ennuis.</desc>
+    <category lang="fr">Feuilleton / Feuilleton sentimental</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217231000 +0100" stop="20261217233500 +0100">
+    <title lang="fr">Une note d'espoir</title>
+    <desc lang="fr">Sol, une femme dévouée à sa famille, se retrouve endettée. Un jour, une occasion inimaginable de gagner de l'argent se présente. Elle est invitée à travailler par un vieil ami, ce qui lui vaut bien des ennuis.</desc>
+    <category lang="fr">Feuilleton / Feuilleton sentimental</category>
+  </programme>
+  <programme channel="NCI.af" start="20261217233500 +0100" stop="20261218000000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
   </programme>
   <programme channel="NOVO19.fr" start="20261217013900 +0100" stop="20261217032000 +0100">
     <title lang="fr">Inside Ted : Dans la tête du serial killer</title>
@@ -94982,8 +95523,9 @@ Présentateur(s) : Bernard Montiel
   </programme>
   <programme channel="RTL2.de" start="20261217051500 +0100" stop="20261217060500 +0100">
     <title lang="fr">Der Trödeltrupp - Das Geld liegt im Keller</title>
-    <desc lang="fr">Andrea (52) und Reinhold (54) haben sich kaum noch etwas zu sagen. Der Grund: Ihr kurz vor dem Aus stehender Spielzeug- und Bastelladen. Kaum ein Kunde verirrt sich in ihr Geschäft und sie schreiben nur noch rote Zahlen. So häufte sich nach und nach ein riesiger Schuldenberg an. Ihr Wohnhaus ist inzwischen mit 240.000 Euro belastet, sodass die Zwangsversteigerung droht. RTLZWEI-Trödelexperte Sükrü Pehlivan eilt Andrea und Reinhold zu Hilfe.</desc>
-    <category lang="fr">Documentaire / Documentaire téléréalité</category>
+    <desc lang="fr">Um den Schuldenberg tilgen zu können, soll so viel Ware wie möglich verkauft werden.</desc>
+    <category lang="fr">Reality</category>
+    <icon src="https://media.teleboy.ch/media/raw/3337a8f7aaba9f27498106917bd66f622eb6b219.jpg"/>
   </programme>
   <programme channel="RTL2.de" start="20261217060500 +0100" stop="20261217070500 +0100">
     <title lang="fr">Der Trödeltrupp - Das Geld liegt im Keller - S04E28</title>
@@ -95149,15 +95691,15 @@ Présentateur(s) : Bernard Montiel
     <desc lang="fr">Capucine, une fille de son temps, parle de tout devant tout le monde et aborde différents thèmes, de sa sexualité à ses soucis au travail.</desc>
     <category lang="fr">Série / Série humoristique</category>
   </programme>
-  <programme channel="RTL9.fr" start="20261217054700 +0100" stop="20261217054800 +0100">
-    <title lang="fr">Capucine</title>
-    <category lang="fr">Série TV</category>
-    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~9f77554d85e14021.jpeg/640x360/quality/80/capucine.jpg"/>
-  </programme>
   <programme channel="RTL9.fr" start="20261217054700 +0100" stop="20261217054900 +0100">
     <title lang="fr">Capucine - S01E17</title>
     <desc lang="fr">Capucine, une fille de son temps, parle de tout devant tout le monde et aborde différents thèmes, de sa sexualité à ses soucis au travail.</desc>
     <category lang="fr">Série / Série humoristique</category>
+  </programme>
+  <programme channel="RTL9.fr" start="20261217054700 +0100" stop="20261217054800 +0100">
+    <title lang="fr">Capucine</title>
+    <category lang="fr">Série TV</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~9f77554d85e14021.jpeg/640x360/quality/80/capucine.jpg"/>
   </programme>
   <programme channel="RTL9.fr" start="20261217054900 +0100" stop="20261217060000 +0100">
     <title lang="fr">Capucine - S01E18</title>
@@ -103806,18 +104348,18 @@ Au programme : "Symphonie n°6 "Tragique"" en la mineur, de Gustav Mahler. Réal
   </programme>
   <programme channel="TL7SaintEtienne.fr" start="20261217051400 +0100" stop="20261217052900 +0100">
     <title lang="fr">Côté scène rétro</title>
-    <desc lang="fr">Magazine qui vous offre le portrait intimiste d'un artiste ou d'un événement culturel.</desc>
-    <category lang="fr">Magazine / Magazine musical</category>
+    <category lang="fr">Magazine culturel</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/9/15182941.jpg"/>
   </programme>
   <programme channel="TL7SaintEtienne.fr" start="20261217052900 +0100" stop="20261217054400 +0100">
     <title lang="fr">JT TL7</title>
-    <desc lang="fr">Le JT dédié à l'actualités de la Loire.</desc>
-    <category lang="fr">Divers / Journal</category>
+    <category lang="fr">Journal</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/9/2/15994293.jpg"/>
   </programme>
   <programme channel="TL7SaintEtienne.fr" start="20261217054400 +0100" stop="20261217060100 +0100">
     <title lang="fr">Grand tourisme</title>
-    <desc lang="fr">Reportage touristique, sur les meilleurs destinations à découvrir.</desc>
-    <category lang="fr">Magazine / Magazine du tourisme</category>
+    <category lang="fr">Magazine de découvertes</category>
+    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/5/2/15188253.jpg"/>
   </programme>
   <programme channel="TL7SaintEtienne.fr" start="20261217060100 +0100" stop="20261217061600 +0100">
     <title lang="fr">Pass' Moi l'Assoc</title>
@@ -105291,6 +105833,11 @@ Au programme : "Symphonie n°6 "Tragique"" en la mineur, de Gustav Mahler. Réal
     <category lang="fr">Actualites</category>
     <episode-num>0.7.</episode-num>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/49d6/49d6e0d5dd0e4901815e97c7698ac7dc"/>
+  </programme>
+  <programme channel="TV5MondeAsie.fr" start="20261217000000 +0100" stop="20261217003000 +0100">
+    <title lang="fr">L'actu</title>
+    <desc lang="fr">Pas de description</desc>
+    <category lang="fr">News &amp; Current Affairs</category>
   </programme>
   <programme channel="TV5MondeAsie.fr" start="20261217003000 +0100" stop="20261217005600 +0100">
     <title lang="fr">Le journal de la RTS</title>
@@ -122988,6 +123535,111 @@ Diane Baker
     <desc lang="fr">Le bulletin météo quotidien.</desc>
     <category lang="fr">Divers / Météo</category>
   </programme>
+  <programme channel="Vier.be" start="20261217004500 +0100" stop="20261217020500 +0100">
+    <title lang="fr">De Tafel van Gert</title>
+    <desc lang="fr">Traditionnel maître de cérémonie, Gert Verhulst accueille huit nouveaux invités issus du paysage audiovisuel flamand. Confortablement installées autour de la table ronde, ces personnalités débattent autour d'un thème qui fait la une de l'actualité et qui les concerne directement.</desc>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~78fd2c2cc8eb8881.jpeg/640x360/quality/80/de-tafel-van-gert.jpg"/>
+  </programme>
+  <programme channel="Vier.be" start="20261217020500 +0100" stop="20261217032500 +0100">
+    <title lang="fr">De Tafel van Gert</title>
+    <desc lang="fr">Traditionnel maître de cérémonie, Gert Verhulst accueille huit nouveaux invités issus du paysage audiovisuel flamand. Confortablement installées autour de la table ronde, ces personnalités débattent autour d'un thème qui fait la une de l'actualité et qui les concerne directement.</desc>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~78fd2c2cc8eb8881.jpeg/640x360/quality/80/de-tafel-van-gert.jpg"/>
+  </programme>
+  <programme channel="Vier.be" start="20261217032500 +0100" stop="20261217045000 +0100">
+    <title lang="fr">Bockies Haardvuur</title>
+    <category lang="fr">Culture Infos</category>
+  </programme>
+  <programme channel="Vier.be" start="20261217045000 +0100" stop="20261217050000 +0100">
+    <title lang="fr">Bockies Haardvuur</title>
+    <category lang="fr">Culture Infos</category>
+  </programme>
+  <programme channel="Vier.be" start="20261217050000 +0100" stop="20261217060000 +0100">
+    <title lang="fr">Bockies Haardvuur</title>
+    <category lang="fr">Culture Infos</category>
+  </programme>
+  <programme channel="Vier.be" start="20261217060000 +0100" stop="20261217090000 +0100">
+    <title lang="fr">Nostalgie: Sta Op! met Véronique De Kock</title>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b2e2b4c0749cc213.jpeg/640x360/quality/80/nostalgie-sta-op-met-veronique-de-kock.jpg"/>
+  </programme>
+  <programme channel="Vier.be" start="20261217090000 +0100" stop="20261217105500 +0100">
+    <title lang="fr">Geen uitzending - PLAY</title>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~53a83757c8010608.jpeg/640x360/quality/80/geen-uitzending.jpg"/>
+  </programme>
+  <programme channel="Vier.be" start="20261217105500 +0100" stop="20261217120000 +0100">
+    <title lang="fr">Bockies Haardvuur</title>
+    <category lang="fr">Culture Infos</category>
+  </programme>
+  <programme channel="Vier.be" start="20261217120000 +0100" stop="20261217125500 +0100">
+    <title lang="fr">Huizenjagers</title>
+    <desc lang="fr">Rendez-vous pour une nouvelle saison de Huizenjagers. Le plus célèbre van du pays sillonnera encore une fois toute la Belgique. Chaque semaine, trois agents immobiliers expérimentés montent à son bord et s'affrontent en espérant trouver la meilleure propriété pour les acheteurs potentiels.</desc>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~f53670b862b10753.jpeg/640x360/quality/80/huizenjagers.jpg"/>
+  </programme>
+  <programme channel="Vier.be" start="20261217125500 +0100" stop="20261217140500 +0100">
+    <title lang="fr">De Tafel van Gert</title>
+    <desc lang="fr">Traditionnel maître de cérémonie, Gert Verhulst accueille huit nouveaux invités issus du paysage audiovisuel flamand. Confortablement installées autour de la table ronde, ces personnalités débattent autour d'un thème qui fait la une de l'actualité et qui les concerne directement.</desc>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~78fd2c2cc8eb8881.jpeg/640x360/quality/80/de-tafel-van-gert.jpg"/>
+  </programme>
+  <programme channel="Vier.be" start="20261217140500 +0100" stop="20261217150000 +0100">
+    <title lang="fr">De Eregast</title>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~b6114a62abfba3e4.jpeg/640x360/quality/80/de-eregast.jpg"/>
+  </programme>
+  <programme channel="Vier.be" start="20261217150000 +0100" stop="20261217152500 +0100">
+    <title lang="fr">Sarah's Sweet Table</title>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~5b2dbdb887412d95.jpeg/640x360/quality/80/sarah-s-sweet-table.jpg"/>
+  </programme>
+  <programme channel="Vier.be" start="20261217152500 +0100" stop="20261217164000 +0100">
+    <title lang="fr">De Tafel van Gert</title>
+    <desc lang="fr">Traditionnel maître de cérémonie, Gert Verhulst accueille huit nouveaux invités issus du paysage audiovisuel flamand. Confortablement installées autour de la table ronde, ces personnalités débattent autour d'un thème qui fait la une de l'actualité et qui les concerne directement.</desc>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~78fd2c2cc8eb8881.jpeg/640x360/quality/80/de-tafel-van-gert.jpg"/>
+  </programme>
+  <programme channel="Vier.be" start="20261217164000 +0100" stop="20261217173500 +0100">
+    <title lang="fr">Huizenjagers</title>
+    <desc lang="fr">Rendez-vous pour une nouvelle saison de Huizenjagers. Le plus célèbre van du pays sillonnera encore une fois toute la Belgique. Chaque semaine, trois agents immobiliers expérimentés montent à son bord et s'affrontent en espérant trouver la meilleure propriété pour les acheteurs potentiels.</desc>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~f53670b862b10753.jpeg/640x360/quality/80/huizenjagers.jpg"/>
+  </programme>
+  <programme channel="Vier.be" start="20261217173500 +0100" stop="20261217185000 +0100">
+    <title lang="fr">De Slimste Mens ter Wereld</title>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~969f2da4cf658d1c.jpeg/640x360/quality/80/de-slimste-mens-ter-wereld.jpg"/>
+  </programme>
+  <programme channel="Vier.be" start="20261217185000 +0100" stop="20261217200000 +0100">
+    <title lang="fr">Stukken Van Mensen</title>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~0409af4c5888cf47.jpeg/640x360/quality/80/stukken-van-mensen.jpg"/>
+  </programme>
+  <programme channel="Vier.be" start="20261217200000 +0100" stop="20261217211500 +0100">
+    <title lang="fr">De Tafel van Gert</title>
+    <desc lang="fr">Traditionnel maître de cérémonie, Gert Verhulst accueille huit nouveaux invités issus du paysage audiovisuel flamand. Confortablement installées autour de la table ronde, ces personnalités débattent autour d'un thème qui fait la une de l'actualité et qui les concerne directement.</desc>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~78fd2c2cc8eb8881.jpeg/640x360/quality/80/de-tafel-van-gert.jpg"/>
+  </programme>
+  <programme channel="Vier.be" start="20261217211500 +0100" stop="20261217223500 +0100">
+    <title lang="fr">De Slimste Mens ter Wereld</title>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~969f2da4cf658d1c.jpeg/640x360/quality/80/de-slimste-mens-ter-wereld.jpg"/>
+  </programme>
+  <programme channel="Vier.be" start="20261217223500 +0100" stop="20261217230000 +0100">
+    <title lang="fr">Wordt aangekondigd</title>
+    <desc lang="fr">Notre rédaction s'efforce de vous fournir un aperçu aussi précis que possible des programmes des chaînes de télévision. Néanmoins, il arrive de temps en temps qu'au moment de la date limite de rédaction, aucune information sur les programmes ne soit disponible pour les différents programmes de la chaîne.</desc>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~20f2cb558487028e.jpeg/640x360/quality/80/programme-non-communique.jpg"/>
+  </programme>
+  <programme channel="Vier.be" start="20261217230000 +0100" stop="20261218000500 +0100">
+    <title lang="fr">Blind Gekocht: De Warmste Week Special</title>
+    <desc lang="fr">Après l'échec de son premier projet immobilier, Nicky, maman célibataire de deux enfants, reçoit un incroyable soutien du public. Grâce à une cagnotte de plus de vingt mille euros, elle peut relancer son rêve de maison. L'équipe de "Blind Gekocht" l'accompagne dans cette nouvelle aventure pleine d'espoir et d'émotion.</desc>
+    <category lang="fr">Culture Infos</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~494b07b0c3e95046.jpeg/640x360/quality/80/blind-gekocht.jpg"/>
+  </programme>
   <programme channel="VoirPlus.af" start="20261217000000 +0100" stop="20261217060000 +0100">
     <title lang="fr">Pour tout voir et tout savoir</title>
     <category lang="fr">Divertissement</category>
@@ -125713,7 +126365,6 @@ Acheter une maison de 100 m2 avec vue imprenable sur la mer et la plage à deux 
   </programme>
   <programme channel="beINSPORTS2.fr" start="20261217100000 +0100" stop="20261217120000 +0100">
     <title lang="fr">Football : Ligue 2 BKT - Pau / Saint-Etienne</title>
-    <desc lang="fr">Retransmission d'une rencontre disputée dans le cadre de la Ligue 2, la deuxième division du championnat de football professionnel en France, créée en 1933 et placée sous l'égide de la Ligue de football professionnel (LFP). Clubs relégués, promus, adeptes de l'ascenseur et pensionnaires de longue date, tous visent un seul et même objectif : glaner un des précieux sésames pour la Ligue 1.</desc>
     <category lang="fr">Emission sportive / Football</category>
   </programme>
   <programme channel="beINSPORTS2.fr" start="20261217120000 +0100" stop="20261217140000 +0100">
@@ -126380,12 +127031,12 @@ Acheter une maison de 100 m2 avec vue imprenable sur la mer et la plage à deux 
   </programme>
   <programme channel="oqee.10" start="20261217002000 +0100" stop="20261217011500 +0100">
     <title lang="fr">Querido, mudei a casa!</title>
-    <desc lang="fr">Apresentado por João Montez, todos os programas vão ter rúbricas de bricolage e ideias low-cost. Inteiramente dedicado à decoração e renovação de interiores, este programa conta com uma equipa de decoradores fantásticos e, claro, com os "Queridos".</desc>
+    <desc lang="fr">Todos os projetos são criados pelos decoradores residentes e todas as obras são executadas em 48 horas. No final de cada episódio, a renovação é revelada aos candidatos. O programa dedica-se a mudar a vida das pessoas, através da decoração e renovação de interiores.</desc>
     <category lang="fr">Magazine / Magazine de l'art de vivre</category>
   </programme>
   <programme channel="oqee.10" start="20261217011500 +0100" stop="20261217020500 +0100">
     <title lang="fr">Conta-me</title>
-    <desc lang="fr">Numa conversa intimista, são várias as personalidades que se sentam frente a frente com Fátima Lopes para fazer uma viagem pela sua vida pessoal e profissional</desc>
+    <desc lang="fr">Um espaço de conversa intimista onde várias personalidades se sentam frente a frente com com algumas das caras TVI. Cada programa pretende ser uma viagem pela vida pessoal e profissional dos entrevistados, uma abordagem emocionante que nos remete para o palco da sua vida.</desc>
     <category lang="fr">Divers / Interview</category>
   </programme>
   <programme channel="oqee.10" start="20261217020500 +0100" stop="20261217023500 +0100">
@@ -126395,6 +127046,7 @@ Acheter une maison de 100 m2 avec vue imprenable sur la mer et la plage à deux 
   </programme>
   <programme channel="oqee.10" start="20261217023500 +0100" stop="20261217031500 +0100">
     <title lang="fr">Cacau</title>
+    <desc lang="fr">Cacau sonha conquistar um diploma internacional em Pastelaria e Chocolate, mas o caminho parece bloqueado pelos obstáculos financeiros. O enredo ganha vida quando o seu pai decide revelar a sua verdadeira identidade ao poderoso Justino Vaz Pereira, dono da fazenda onde vivem.</desc>
     <category lang="fr">Magazine / Magazine d'information</category>
   </programme>
   <programme channel="oqee.10" start="20261217031500 +0100" stop="20261217040500 +0100">
@@ -126404,57 +127056,62 @@ Acheter une maison de 100 m2 avec vue imprenable sur la mer et la plage à deux 
   </programme>
   <programme channel="oqee.10" start="20261217040500 +0100" stop="20261217043500 +0100">
     <title lang="fr">Ganha Já</title>
-    <desc lang="fr">Na TVI, além de ganhar dinheiro, vamos descobrir o que torna as pessoas únicas.</desc>
+    <desc lang="fr">Nuno Eiró lidera esta aventura que dá prémios. Perguntas tão simples que até o seu tio, que só fala de pesca, pode responder! Na TVI, além de ganhar dinheiro, vamos descobrir o que torna as pessoas únicas. "Ganha Já", o programa onde conhecimento e histórias valem mais que ouro!</desc>
     <category lang="fr">Magazine / Magazine de l'économie</category>
   </programme>
   <programme channel="oqee.10" start="20261217043500 +0100" stop="20261217071500 +0100">
     <title lang="fr">Dois às 10</title>
-    <desc lang="fr">Um formato que promete divertir, informar, emocionar e surpreender todas as manhãs.</desc>
+    <desc lang="fr">No programa que anima as manhãs, Cláudio Ramos e Cristina Ferreira fazem-lhe companhia. Um programa diversificado, leve e divertido, mas também com espaço para histórias densas e emotivas.</desc>
     <category lang="fr">Magazine / Magazine de société</category>
   </programme>
   <programme channel="oqee.10" start="20261217071500 +0100" stop="20261217105000 +0100">
     <title lang="fr">Diário da manhã</title>
-    <desc lang="fr">A partir das 6:30 da manhã chegam as primeiras notícias do dia, uma síntese dos principais jornais e revistas, bem como informações do trânsito e o estado do tempo.</desc>
+    <desc lang="fr">O programa diário que lhe dá toda a síntese da informação que precisa para começar o seu dia.</desc>
     <category lang="fr">Divers / Journal</category>
   </programme>
   <programme channel="oqee.10" start="20261217105000 +0100" stop="20261217135800 +0100">
     <title lang="fr">Dois às 10</title>
-    <desc lang="fr">Um formato que promete divertir, informar, emocionar e surpreender todas as manhãs.</desc>
+    <desc lang="fr">No programa que anima as manhãs, Cláudio Ramos e Cristina Ferreira fazem-lhe companhia. Um programa diversificado, leve e divertido, mas também com espaço para histórias densas e emotivas.</desc>
     <category lang="fr">Magazine / Magazine de société</category>
   </programme>
   <programme channel="oqee.10" start="20261217135800 +0100" stop="20261217151500 +0100">
     <title lang="fr">TVI Jornal</title>
-    <desc lang="fr">O seu jornal à hora de almoço, onde vai ficar verdadeiramente informado.</desc>
+    <desc lang="fr">O TVI Jornal é transmitido da redação e do estúdio da TVI, numa envolvente de 360º, oferecendo aos espetadores uma nova experiência informativa, com jornais completos, modernos e diversificados, contemplando diversos géneros jornalísticos. É o espaço para ficar a saber as principais notícias do dia.</desc>
     <category lang="fr">Divers / Journal</category>
   </programme>
   <programme channel="oqee.10" start="20261217151500 +0100" stop="20261217160000 +0100">
     <title lang="fr">TVI - Em cima da hora</title>
+    <desc lang="fr">Todos os casos de maior relevo, impacto e alarme que abalam a nossa segurança interna, com notícias, reportagem e análise dos melhores especialistas. "Em Cima da Hora" é apresentado por Conceição Queiroz.</desc>
     <category lang="fr">Divers / Divertissement</category>
   </programme>
   <programme channel="oqee.10" start="20261217160000 +0100" stop="20261217182000 +0100">
     <title lang="fr">A Sentença</title>
+    <desc lang="fr">A cada episódio, uma nova situação vai ser apresentada, proporcionando debates intensos e análises cuidadosas das evidências e testemunhos. Os telespetadores são convidados a refletir sobre questões éticas, morais e legais, enquanto acompanham o apuramento da verdade e da justiça.</desc>
     <category lang="fr">Divers / Téléréalité</category>
   </programme>
   <programme channel="oqee.10" start="20261217182000 +0100" stop="20261217191500 +0100">
     <title lang="fr">Momento certo</title>
+    <desc lang="fr">Entre lágrimas e sorrisos, o novo programa de entretenimento da TVI celebra o poder dos sentimentos, mostrando que, no fim, o que nos liga é a capacidade de amar e ser amado. Venha connosco fazer uma viagem pelas emoções mais marcantes, guiado pelo nosso anfitrião João Patrício.</desc>
     <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="oqee.10" start="20261217191500 +0100" stop="20261217200500 +0100">
     <title lang="fr">Ganha Já</title>
-    <desc lang="fr">Na TVI, além de ganhar dinheiro, vamos descobrir o que torna as pessoas únicas.</desc>
+    <desc lang="fr">Nuno Eiró lidera esta aventura que dá prémios. Perguntas tão simples que até o seu tio, que só fala de pesca, pode responder! Na TVI, além de ganhar dinheiro, vamos descobrir o que torna as pessoas únicas. "Ganha Já", o programa onde conhecimento e histórias valem mais que ouro!</desc>
     <category lang="fr">Magazine / Magazine de l'économie</category>
   </programme>
   <programme channel="oqee.10" start="20261217200500 +0100" stop="20261217205500 +0100">
     <title lang="fr">Doce Tentação</title>
+    <desc lang="fr">Tiago nunca teve muito na vida. Desde pequeno que toda a gente lhe vira as costas e agora que já é um homem, todos aprenderam a receá-lo. Não tem motivos para confiar em ninguém, muito menos numa rapariga misteriosa que nem sequer sabe o próprio nome.</desc>
     <category lang="fr">Série / Série humoristique</category>
   </programme>
   <programme channel="oqee.10" start="20261217205500 +0100" stop="20261217223700 +0100">
     <title lang="fr">Jornal Nacional</title>
-    <desc lang="fr">Toda a atualidade informativa.</desc>
+    <desc lang="fr">O Jornal Nacional é marcado por um jornalismo atento e responsável, que se preocupa com os verdadeiros problemas do nosso tempo e das nossas vidas e os trata de forma profissional e séria.</desc>
     <category lang="fr">Divers / Journal</category>
   </programme>
   <programme channel="oqee.10" start="20261217223700 +0100" stop="20261217233500 +0100">
     <title lang="fr">Cacau</title>
+    <desc lang="fr">Cacau sonha conquistar um diploma internacional em Pastelaria e Chocolate, mas o caminho parece bloqueado pelos obstáculos financeiros. O enredo ganha vida quando o seu pai decide revelar a sua verdadeira identidade ao poderoso Justino Vaz Pereira, dono da fazenda onde vivem.</desc>
     <category lang="fr">Magazine / Magazine d'information</category>
   </programme>
   <programme channel="oqee.10" start="20261217233500 +0100" stop="20261218002000 +0100">
@@ -151465,6 +152122,22 @@ Il serait le tueur en série présumé qui sévit à Toronto depuis vingt ans.</
     <desc lang="fr">Who are friends, who are enemies, and who's fucking who today? At this prestigious tennis club, winning is the only thing that matters, and rising star Honey Gold is about to learn just that. Honey's boyfriend, Damon Dice, catches her spying on coach Mercedes Carrera fucking one of the ball boys, and he asks the tennis phenom if the life of a good little country club wife is what she wants, offering to show her how they get fucked. But the passionate encounter back in Damon's bedroom is anything but well-behaved missionary as Damon gives Honey a mind-blowing athletic fuck she won't soon forget.</desc>
     <category lang="fr">Film / Film pornographique</category>
   </programme>
+  <programme channel="oqee.1373" start="20261217004355 +0100" stop="20261217022622 +0100">
+    <title lang="fr">L'étranger</title>
+    <desc lang="fr">Lex Walker apprend que sa fille est morte. Se rendant à Los Angeles pour identifier le corps, il découvre que ce dernier n'est pas celui de sa fille ; il décide alors de mener son enquête.</desc>
+  </programme>
+  <programme channel="oqee.1373" start="20261217022623 +0100" stop="20261217035857 +0100">
+    <title lang="fr">Every Last One of Them</title>
+    <desc lang="fr">Un homme est à la recherche de sa fille disparue, mais sa recherche révèle un complot plus vaste impliquant un gros accord capitaliste qui fait dérailler Chinatown sur les droits de l'eau.</desc>
+  </programme>
+  <programme channel="oqee.1373" start="20261217035858 +0100" stop="20261217054151 +0100">
+    <title lang="fr">Diamond Dogs</title>
+    <desc lang="fr">Un mercenaire est engagé pour protéger un groupe d'expédition alors qu'ils recherchent un thangka, un artefact bouddhiste valant des millions de dollars.</desc>
+  </programme>
+  <programme channel="oqee.1373" start="20261217054152 +0100" stop="20261217071910 +0100">
+    <title lang="fr">Operator</title>
+    <desc lang="fr">Lorsque la fille de Pamela  une jeune femme qui travaille au centre d'appels d'urgences et Jeremy  son ex-mari policier   est prise en otage  ils n'ont pas d'autres choix que de suivre les instructions du ravisseur qui organise le plus grand crime de l'histoire de la ville.</desc>
+  </programme>
   <programme channel="oqee.1375" start="20261217004939 +0100" stop="20261217025604 +0100">
     <title lang="fr">Juste Pour Rire - S01E02</title>
     <desc lang="fr">Olivier Minne revient sur les meilleurs moments du Festival Juste Pour Rire !</desc>
@@ -151712,41 +152385,145 @@ Quand Jim Nobles, détective privé, emménage dans un superbe complexe, il ne s
     <desc lang="fr">Ed Henry offers his common-sense take on the news, helping viewers better understand the deeper details behind today's stories.</desc>
     <category lang="fr">Magazine / Magazine politique</category>
   </programme>
+  <programme channel="oqee.1385" start="20261217014116 +0100" stop="20261217034726 +0100">
+    <title lang="fr">Seule Contre Tous</title>
+    <desc lang="fr">Kathryn Bolkovac, une policière du Nebraska qui a servi comme gardienne de la paix dans la Bosnie d'après-guerre, dénonce l'ONU pour avoir dissimulé un scandale de trafic sexuel.</desc>
+  </programme>
+  <programme channel="oqee.1385" start="20261217034727 +0100" stop="20261217060539 +0100">
+    <title lang="fr">Docteur T et les femmes</title>
+    <desc lang="fr">Un gynécologue attractif (Richard Gere), pris dans les tourments d'une crise de la cinquantaine, a autant de difficultés avec sa famille qu'avec sa propre vie. Par chance, il rencontre une femme (Helen Hunt) qui pourrait bien être la solution à ses problèmes</desc>
+  </programme>
+  <programme channel="oqee.1385" start="20261217060540 +0100" stop="20261217080852 +0100">
+    <title lang="fr">The Dresser</title>
+    <desc lang="fr">Lors d'une nuit fatidique dans un petit théâtre régional d'Angleterre pendant la Seconde Guerre mondiale, une troupe d'acteurs met en scène une représentation du "Roi Lear" de Shakespeare.</desc>
+  </programme>
+  <programme channel="oqee.1386" start="20261217011911 +0100" stop="20261217031616 +0100">
+    <title lang="fr">Hot School 2</title>
+    <desc lang="fr">Les adolescents sans cervelle de Brain Drain sont de retour et cette fois-ci, ils iront à la faculté de médecine vétérinaire de l'université de Harvard.</desc>
+  </programme>
+  <programme channel="oqee.1386" start="20261217031617 +0100" stop="20261217050201 +0100">
+    <title lang="fr">Teeth</title>
+    <desc lang="fr">Une adolescente dotée d'une étrange mutation corporelle commence à réaliser qu'elle peut l'utiliser à son avantage après une rencontre effrayante avec un garçon de l'école.</desc>
+  </programme>
+  <programme channel="oqee.1386" start="20261217050202 +0100" stop="20261217063409 +0100">
+    <title lang="fr">Le carrefour du parc</title>
+    <desc lang="fr">10 personnes, 5 voitures, 1 jour… seulement à Los Angeles.  « Park » se déroule en une journée, dans un parc public de Los Angeles, alors que 11 résidents mécontents trouvent à la fois l'amour et la perte de façon inattendue.</desc>
+  </programme>
+  <programme channel="oqee.1386" start="20261217063410 +0100" stop="20261217082058 +0100">
+    <title lang="fr">Man About Town</title>
+    <desc lang="fr">Au sommet du succès, un agent hollywoodien découvre que sa femme le trompe et que son journal intime a été dérobé par un journaliste…</desc>
+  </programme>
+  <programme channel="oqee.1387" start="20261217000159 +0100" stop="20261217013813 +0100">
+    <title lang="fr">Apartment 12</title>
+    <desc lang="fr">Un artiste de Los Angeles voit sa vie basculer lorsque son exposition d'art est annulée et que sa petite-amie mannequin le quitte.</desc>
+  </programme>
+  <programme channel="oqee.1387" start="20261217013814 +0100" stop="20261217034008 +0100">
+    <title lang="fr">Love, et autres drogues</title>
+    <desc lang="fr">Un représentant médical pour Pfizer, coureur de jupons et désorienté (Jake Gyllenhaal), tombe amoureux d'une jeune femme atteinte de la maladie de Parkinson (Anne Hathaway) dans cette romance fascinante.</desc>
+  </programme>
+  <programme channel="oqee.1387" start="20261217034009 +0100" stop="20261217052502 +0100">
+    <title lang="fr">Dixieland</title>
+    <desc lang="fr">Un jeune homme récemment sorti de prison, malchanceux et imprévisible, et une jeune fille séduisante et issue d’une famille déséquilibrée, se retrouvent entraînés dans une spirale criminelle alors qu’ils essaient de fuir leur petite ville sans avenir à la recherche d’une vie meilleure.</desc>
+  </programme>
+  <programme channel="oqee.1387" start="20261217052503 +0100" stop="20261217070324 +0100">
+    <title lang="fr">Une Affaire d'amour</title>
+    <desc lang="fr">Mauvais timing : Thomas débarque à l'improviste chez son ex-copine, Sarah Pohl, une journaliste en pleine enquête sur des sans-papiers.</desc>
+  </programme>
   <programme channel="oqee.1388" start="20261217003317 +0100" stop="20261217021233 +0100">
     <title lang="fr">Une femme d'honneur</title>
-    <desc lang="fr">Le propriétaire d'un château crée un spectacle de Son et Lumière aidé de jeunes en réinsertion. Leur animatrice, Marion, est devenue la maîtresse de Christian, le propriétaire, ce qui rend la préparation du spectacle difficile et tendue.</desc>
+    <desc lang="fr">Le directeur d'une clinique signale à Isabelle Florent et ses hommes la disparition d'un nouveau-né. Mais qui peut bien avoir intérêt à enlever le fils d’un couple modeste dont les revenus ne permettent pas le paiement de la rançon ?</desc>
   </programme>
   <programme channel="oqee.1388" start="20261217021234 +0100" stop="20261217030638 +0100">
     <title lang="fr">Cold Blood</title>
-    <desc lang="fr">Un appel au 911 conduit la police de Washington D.C. au domicile de Dennis Dolinger, un militant anti-criminalité très en vue.</desc>
+    <desc lang="fr">Le 1er novembre 1994, Fred Neulander, rabbin respecté du New Jersey, rentre chez lui et trouve sa femme de 52 ans, Carol, morte sur le sol du salon.</desc>
   </programme>
   <programme channel="oqee.1388" start="20261217030639 +0100" stop="20261217040042 +0100">
     <title lang="fr">Cold Blood</title>
-    <desc lang="fr">Un appel au 911 conduit la police de Washington D.C. au domicile de Dennis Dolinger, un militant anti-criminalité très en vue.</desc>
+    <desc lang="fr">Le 1er novembre 1994, Fred Neulander, rabbin respecté du New Jersey, rentre chez lui et trouve sa femme de 52 ans, Carol, morte sur le sol du salon.</desc>
   </programme>
   <programme channel="oqee.1388" start="20261217040043 +0100" stop="20261217045448 +0100">
     <title lang="fr">Cold Blood</title>
-    <desc lang="fr">Un appel au 911 conduit la police de Washington D.C. au domicile de Dennis Dolinger, un militant anti-criminalité très en vue.</desc>
+    <desc lang="fr">Le 1er novembre 1994, Fred Neulander, rabbin respecté du New Jersey, rentre chez lui et trouve sa femme de 52 ans, Carol, morte sur le sol du salon.</desc>
   </programme>
   <programme channel="oqee.1388" start="20261217045449 +0100" stop="20261217052130 +0100">
     <title lang="fr">Bizarre Murders</title>
-    <desc lang="fr">Une diseuse de bonne aventure de luxe est massacrée et les détectives doivent déchiffrer une série d'indices étranges qui mêlent superstition et brutalité à parts égales.</desc>
+    <desc lang="fr">Confronté à des dettes croissantes à l'approche de sa lune de miel, un acteur sanguinaire et délirant se met en scène dans un rôle qui inclut le meurtre et le démembrement.</desc>
   </programme>
   <programme channel="oqee.1388" start="20261217052131 +0100" stop="20261217054944 +0100">
     <title lang="fr">Bizarre Murders</title>
-    <desc lang="fr">Une diseuse de bonne aventure de luxe est massacrée et les détectives doivent déchiffrer une série d'indices étranges qui mêlent superstition et brutalité à parts égales.</desc>
+    <desc lang="fr">Confronté à des dettes croissantes à l'approche de sa lune de miel, un acteur sanguinaire et délirant se met en scène dans un rôle qui inclut le meurtre et le démembrement.</desc>
   </programme>
   <programme channel="oqee.1388" start="20261217054945 +0100" stop="20261217061546 +0100">
     <title lang="fr">Bizarre Murders</title>
-    <desc lang="fr">Une diseuse de bonne aventure de luxe est massacrée et les détectives doivent déchiffrer une série d'indices étranges qui mêlent superstition et brutalité à parts égales.</desc>
+    <desc lang="fr">Confronté à des dettes croissantes à l'approche de sa lune de miel, un acteur sanguinaire et délirant se met en scène dans un rôle qui inclut le meurtre et le démembrement.</desc>
   </programme>
   <programme channel="oqee.1388" start="20261217061547 +0100" stop="20261217064734 +0100">
     <title lang="fr">Expert Witness</title>
-    <desc lang="fr">Ce programme révèle comment l'analyse du sol a finalement rendu justice à la famille endeuillée de Becky Godden, femme assassinée. Toutes les preuves découvertes par les détectives ne seront pas recevables au tribunal. Même si elles identifient un tueur.</desc>
+    <desc lang="fr">Dans cet épisode, nous révélons comment un expert a percé les secrets d'ossements non identifiés trouvés à Sheffield. Certains cas sont clairs et nets. D'autres se présentent comme un mystère complet, et il faut un expert pour découvrir les premiers indices.</desc>
   </programme>
   <programme channel="oqee.1388" start="20261217064735 +0100" stop="20261217071934 +0100">
     <title lang="fr">Expert Witness</title>
-    <desc lang="fr">Ce programme révèle comment l'analyse du sol a finalement rendu justice à la famille endeuillée de Becky Godden, femme assassinée. Toutes les preuves découvertes par les détectives ne seront pas recevables au tribunal. Même si elles identifient un tueur.</desc>
+    <desc lang="fr">Dans cet épisode, nous révélons comment un expert a percé les secrets d'ossements non identifiés trouvés à Sheffield. Certains cas sont clairs et nets. D'autres se présentent comme un mystère complet, et il faut un expert pour découvrir les premiers indices.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261217071935 +0100" stop="20261217080952 +0100">
+    <title lang="fr">Robocop : La Série</title>
+    <desc lang="fr">Delta city se retrouve sous l'emprise d'une drogue cachée sous la forme de pilules amaigrissantes. Sous l'effet de la substance, les habitants deviennent de plus en plus violents...</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261217080953 +0100" stop="20261217090010 +0100">
+    <title lang="fr">Robocop : La Série</title>
+    <desc lang="fr">Delta city se retrouve sous l'emprise d'une drogue cachée sous la forme de pilules amaigrissantes. Sous l'effet de la substance, les habitants deviennent de plus en plus violents...</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261217090011 +0100" stop="20261217095028 +0100">
+    <title lang="fr">Robocop : La Série</title>
+    <desc lang="fr">Delta city se retrouve sous l'emprise d'une drogue cachée sous la forme de pilules amaigrissantes. Sous l'effet de la substance, les habitants deviennent de plus en plus violents...</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261217095029 +0100" stop="20261217113805 +0100">
+    <title lang="fr">Une femme d'honneur</title>
+    <desc lang="fr">Le directeur d'une clinique signale à Isabelle Florent et ses hommes la disparition d'un nouveau-né. Mais qui peut bien avoir intérêt à enlever le fils d’un couple modeste dont les revenus ne permettent pas le paiement de la rançon ?</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261217113806 +0100" stop="20261217132718 +0100">
+    <title lang="fr">Une femme d'honneur</title>
+    <desc lang="fr">Le directeur d'une clinique signale à Isabelle Florent et ses hommes la disparition d'un nouveau-né. Mais qui peut bien avoir intérêt à enlever le fils d’un couple modeste dont les revenus ne permettent pas le paiement de la rançon ?</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261217132719 +0100" stop="20261217151115 +0100">
+    <title lang="fr">Une femme d'honneur</title>
+    <desc lang="fr">Le directeur d'une clinique signale à Isabelle Florent et ses hommes la disparition d'un nouveau-né. Mais qui peut bien avoir intérêt à enlever le fils d’un couple modeste dont les revenus ne permettent pas le paiement de la rançon ?</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261217151116 +0100" stop="20261217160136 +0100">
+    <title lang="fr">Pacific Blue</title>
+    <desc lang="fr">Une cérémonie prestigieuse est organisée pour l'inauguration d'une nouvelle salle de bal dédiée à la mémoire de la célèbre actrice Scarlett Rose, assassinée à la fin des années 40. La salle de bal a été construite sur les lieux mêmes du crime.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261217160137 +0100" stop="20261217165156 +0100">
+    <title lang="fr">Pacific Blue</title>
+    <desc lang="fr">Une cérémonie prestigieuse est organisée pour l'inauguration d'une nouvelle salle de bal dédiée à la mémoire de la célèbre actrice Scarlett Rose, assassinée à la fin des années 40. La salle de bal a été construite sur les lieux mêmes du crime.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261217165157 +0100" stop="20261217174214 +0100">
+    <title lang="fr">Pacific Blue</title>
+    <desc lang="fr">Une cérémonie prestigieuse est organisée pour l'inauguration d'une nouvelle salle de bal dédiée à la mémoire de la célèbre actrice Scarlett Rose, assassinée à la fin des années 40. La salle de bal a été construite sur les lieux mêmes du crime.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261217174215 +0100" stop="20261217183418 +0100">
+    <title lang="fr">Rex, chien flic</title>
+    <desc lang="fr">Un cadavre est découvert sur un parking en périphérie de Vienne. La victime ne possédait aucun papier d'identité. Le commissaire Moser et son équipe pensent qu'il s'agit d'un immigré clandestin. Avec l'aide de son fidèle compagnon Rex, Moser découvre une organisation de trafic international.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261217183419 +0100" stop="20261217192728 +0100">
+    <title lang="fr">Rex, chien flic</title>
+    <desc lang="fr">Un cadavre est découvert sur un parking en périphérie de Vienne. La victime ne possédait aucun papier d'identité. Le commissaire Moser et son équipe pensent qu'il s'agit d'un immigré clandestin. Avec l'aide de son fidèle compagnon Rex, Moser découvre une organisation de trafic international.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261217192729 +0100" stop="20261217201925 +0100">
+    <title lang="fr">Rex, chien flic</title>
+    <desc lang="fr">Un cadavre est découvert sur un parking en périphérie de Vienne. La victime ne possédait aucun papier d'identité. Le commissaire Moser et son équipe pensent qu'il s'agit d'un immigré clandestin. Avec l'aide de son fidèle compagnon Rex, Moser découvre une organisation de trafic international.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261217201926 +0100" stop="20261217211140 +0100">
+    <title lang="fr">Rex, chien flic</title>
+    <desc lang="fr">Un cadavre est découvert sur un parking en périphérie de Vienne. La victime ne possédait aucun papier d'identité. Le commissaire Moser et son équipe pensent qu'il s'agit d'un immigré clandestin. Avec l'aide de son fidèle compagnon Rex, Moser découvre une organisation de trafic international.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261217211141 +0100" stop="20261217225608 +0100">
+    <title lang="fr">Une femme d'honneur</title>
+    <desc lang="fr">Le directeur d'une clinique signale à Isabelle Florent et ses hommes la disparition d'un nouveau-né. Mais qui peut bien avoir intérêt à enlever le fils d’un couple modeste dont les revenus ne permettent pas le paiement de la rançon ?</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261217225609 +0100" stop="20261218003743 +0100">
+    <title lang="fr">Une femme d'honneur</title>
+    <desc lang="fr">Le directeur d'une clinique signale à Isabelle Florent et ses hommes la disparition d'un nouveau-né. Mais qui peut bien avoir intérêt à enlever le fils d’un couple modeste dont les revenus ne permettent pas le paiement de la rançon ?</desc>
   </programme>
   <programme channel="oqee.1389" start="20261217001600 +0100" stop="20261217002200 +0100">
     <title lang="fr">Irregular Verbs</title>
@@ -159689,6 +160466,7 @@ Quand Jim Nobles, détective privé, emménage dans un superbe complexe, il ne s
   </programme>
   <programme channel="oqee.244" start="20261217001800 +0100" stop="20261217012400 +0100">
     <title lang="fr">La malédiction du pharaon</title>
+    <desc lang="fr">Quand une malédiction vieille de trois mille ans est déclenchée par une équipe d'archéologues pénétrant dans le tombeau d'un Pharaon en Égypte, l'un d'eux se transforme en momie assoiffée de sang qui commet une série de meurtres en vieillissant progressivement.</desc>
     <category lang="fr">Film / Film d'horreur</category>
   </programme>
   <programme channel="oqee.244" start="20261217005700 +0100" stop="20261217021700 +0100">
@@ -176550,7 +177328,6 @@ Quand Jim Nobles, détective privé, emménage dans un superbe complexe, il ne s
   </programme>
   <programme channel="oqee.396" start="20261217220000 +0100" stop="20261217230000 +0100">
     <title lang="fr">The World with Yalda Hakim</title>
-    <desc lang="fr">Eyewitness reports, interviews and analysis on the big stories around the world with Yalda Hakim.</desc>
     <category lang="fr">Divers / Journal</category>
   </programme>
   <programme channel="oqee.396" start="20261217220000 +0100" stop="20261218000000 +0100">
@@ -186766,6 +187543,511 @@ Quand Jim Nobles, détective privé, emménage dans un superbe complexe, il ne s
     <desc lang="fr">Présentation d'un reportage tourné par les correspondants de France 24 sur un sujet qui fait l'actualité dans leur pays, suivi du décryptage par l'invité.</desc>
     <category lang="fr">Magazine / Magazine d'actualité</category>
   </programme>
+  <programme channel="oqee.612" start="20261217000000 +0100" stop="20261217001500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217001500 +0100" stop="20261217010000 +0100">
+    <title lang="fr">Le débat</title>
+    <desc lang="fr">Taoufik Mjaied et ses invités débattent, commentent et analysent le grand sujet d'actualité du jour. Les internautes et les télespectateurs peuvent interagir en direct sur les réseaux sociaux.</desc>
+    <category lang="fr">Divers / Débat</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217010000 +0100" stop="20261217011500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217011500 +0100" stop="20261217013000 +0100">
+    <title lang="fr">Culture</title>
+    <desc lang="fr">Comment les artistes nous racontent-ils le monde? Rencontres avec des cinéastes, des écrivains, des photographes ou encore des musiciens qui font l'actualité.</desc>
+    <category lang="fr">Magazine / Magazine culturel</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217013000 +0100" stop="20261217013300 +0100">
+    <title lang="fr">Rappel des titres</title>
+    <desc lang="fr">Un rappel des titres de 3 minutes .</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217013300 +0100" stop="20261217015600 +0100">
+    <title lang="fr">Face à Face Maghreb</title>
+    <desc lang="fr">Deux experts croisent le fer sur les grands sujets d'actualité qui agitent la région du Maghreb.</desc>
+    <category lang="fr">Divers / Interview</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217015600 +0100" stop="20261217020000 +0100">
+    <title lang="fr">Focus Maghreb</title>
+    <desc lang="fr">Un reportage long format consacré au Maghreb est décrypté par son auteur et le présentateur de la tranche d'information.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217020000 +0100" stop="20261217021500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217021500 +0100" stop="20261217022200 +0100">
+    <title lang="fr">Sports (France 24 Arabic)</title>
+    <desc lang="fr">Toutes les informations sportives du jour avec nos chroniqueurs et un magazine tout en images résumant l'actualité du sport mondial, sur les terrains de jeu et en dehors. </desc>
+    <category lang="fr">Magazine sportif / Multisports</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217022200 +0100" stop="20261217023000 +0100">
+    <title lang="fr">Focus international</title>
+    <desc lang="fr">Un reportage long format est décrypté par un expert de la question.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217023000 +0100" stop="20261217024500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217024500 +0100" stop="20261217030000 +0100">
+    <title lang="fr">Culture</title>
+    <desc lang="fr">Comment les artistes nous racontent-ils le monde? Rencontres avec des cinéastes, des écrivains, des photographes ou encore des musiciens qui font l'actualité.</desc>
+    <category lang="fr">Magazine / Magazine culturel</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217030000 +0100" stop="20261217031500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217031500 +0100" stop="20261217040000 +0100">
+    <title lang="fr">Le débat</title>
+    <desc lang="fr">Taoufik Mjaied et ses invités débattent, commentent et analysent le grand sujet d'actualité du jour. Les internautes et les télespectateurs peuvent interagir en direct sur les réseaux sociaux.</desc>
+    <category lang="fr">Divers / Débat</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217040000 +0100" stop="20261217041500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217041500 +0100" stop="20261217043000 +0100">
+    <title lang="fr">Mag corespondants</title>
+    <desc lang="fr">Reportages des correspondants de France 24 à travers le monde</desc>
+    <category lang="fr">Magazine / Magazine d'information</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217043000 +0100" stop="20261217044500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217044500 +0100" stop="20261217050000 +0100">
+    <title lang="fr">La santé d'abord</title>
+    <desc lang="fr">\" La santé d'abord ! \", présenté par Sonitta Nader. Cancer, maladies héréditaires et environnementales, troubles psychologiques et physiologiques, nutrition, chirurgie esthétique… La journaliste propose un journal de la santé et livre des conseils aux téléspectateurs pour mieux se soigner et prendre soin de soi, en compagnie d'un médecin.</desc>
+    <category lang="fr">Magazine / Magazine médical</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217050000 +0100" stop="20261217051500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217051500 +0100" stop="20261217060000 +0100">
+    <title lang="fr">Club de la presse</title>
+    <desc lang="fr">Les journalistes de MCD et France 24 reviennent sur les événements qui ont marqué l'actualité</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217060000 +0100" stop="20261217061500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217061500 +0100" stop="20261217063000 +0100">
+    <title lang="fr">Paris secret</title>
+    <desc lang="fr">Découverte de la capitale française à travers ses lieux les plus mystérieux et les plus secrets.</desc>
+    <category lang="fr">Magazine / Magazine régional</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217063000 +0100" stop="20261217064500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217064500 +0100" stop="20261217070000 +0100">
+    <title lang="fr">Culture</title>
+    <desc lang="fr">Comment les artistes nous racontent-ils le monde? Rencontres avec des cinéastes, des écrivains, des photographes ou encore des musiciens qui font l'actualité.</desc>
+    <category lang="fr">Magazine / Magazine culturel</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217070000 +0100" stop="20261217071400 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217071400 +0100" stop="20261217072000 +0100">
+    <title lang="fr">Bab El Web</title>
+    <desc lang="fr">Un tour d'horizon de l'actualité vue par les réseaux sociaux dans le monde arabe.</desc>
+    <category lang="fr">Magazine / Magazine régional</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217072000 +0100" stop="20261217073000 +0100">
+    <title lang="fr">Focus international</title>
+    <desc lang="fr">Un reportage long format est décrypté par un expert de la question.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217073000 +0100" stop="20261217074500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217074500 +0100" stop="20261217075100 +0100">
+    <title lang="fr">Les Observateurs</title>
+    <desc lang="fr">L'équipe des Observateurs propose un programme collaboratif réalisé à partir de contenus amateurs, qui part d'une plateforme Internet pour devenir une émission de télévision hebdomadaire.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217075100 +0100" stop="20261217080000 +0100">
+    <title lang="fr">Santé</title>
+    <desc lang="fr">Une émission consacré aux dernières actualités santé et aux découvertes médicales, qui met en lumière l'importance du bien-être physique et mental dans un monde complexe.</desc>
+    <category lang="fr">Magazine / Magazine médical</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217080000 +0100" stop="20261217082100 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217082100 +0100" stop="20261217083000 +0100">
+    <title lang="fr">Revue de presse</title>
+    <desc lang="fr">Les chroniqueurs de France 24 analysent le fait marquant du jour dans l'actualité internationale.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217083000 +0100" stop="20261217084000 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217084000 +0100" stop="20261217084500 +0100">
+    <title lang="fr">Économie</title>
+    <desc lang="fr">Les chroniqueurs éco de France 24 vous donnent les clés pour comprendre l'actualité économique en France et à l'étranger.</desc>
+    <category lang="fr">Magazine / Magazine de l'économie</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217084500 +0100" stop="20261217085100 +0100">
+    <title lang="fr">Bab El Web</title>
+    <desc lang="fr">Un tour d'horizon de l'actualité vue par les réseaux sociaux dans le monde arabe.</desc>
+    <category lang="fr">Magazine / Magazine régional</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217085100 +0100" stop="20261217090000 +0100">
+    <title lang="fr">Focus international</title>
+    <desc lang="fr">Un reportage long format est décrypté par un expert de la question.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217090000 +0100" stop="20261217092100 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217092100 +0100" stop="20261217093000 +0100">
+    <title lang="fr">Sports (France 24 Arabic)</title>
+    <desc lang="fr">Toutes les informations sportives du jour avec nos chroniqueurs et un magazine tout en images résumant l'actualité du sport mondial, sur les terrains de jeu et en dehors. </desc>
+    <category lang="fr">Magazine sportif / Multisports</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217093000 +0100" stop="20261217094000 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217094000 +0100" stop="20261217094500 +0100">
+    <title lang="fr">Revue de presse</title>
+    <desc lang="fr">Les chroniqueurs de France 24 analysent le fait marquant du jour dans l'actualité internationale.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217094500 +0100" stop="20261217100000 +0100">
+    <title lang="fr">Bab El Web</title>
+    <desc lang="fr">Un tour d'horizon de l'actualité vue par les réseaux sociaux dans le monde arabe.</desc>
+    <category lang="fr">Magazine / Magazine régional</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217100000 +0100" stop="20261217101500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217101500 +0100" stop="20261217102100 +0100">
+    <title lang="fr">Focus international</title>
+    <desc lang="fr">Un reportage long format est décrypté par un expert de la question.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217102100 +0100" stop="20261217103000 +0100">
+    <title lang="fr">Sports (France 24 Arabic)</title>
+    <desc lang="fr">Toutes les informations sportives du jour avec nos chroniqueurs et un magazine tout en images résumant l'actualité du sport mondial, sur les terrains de jeu et en dehors. </desc>
+    <category lang="fr">Magazine sportif / Multisports</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217103000 +0100" stop="20261217104500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217104500 +0100" stop="20261217110000 +0100">
+    <title lang="fr">Actuelles</title>
+    <desc lang="fr">"Actuelles" est le magazine de celles et ceux qui font bouger un monde encore largement dominé par les hommes.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217110000 +0100" stop="20261217111300 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217111300 +0100" stop="20261217115600 +0100">
+    <title lang="fr">Club de la presse</title>
+    <desc lang="fr">Les journalistes de MCD et France 24 reviennent sur les événements qui ont marqué l'actualité</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217115600 +0100" stop="20261217120000 +0100">
+    <title lang="fr">Focus Maghreb</title>
+    <desc lang="fr">Un reportage long format consacré au Maghreb est décrypté par son auteur et le présentateur de la tranche d'information.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217120000 +0100" stop="20261217121600 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217121600 +0100" stop="20261217123000 +0100">
+    <title lang="fr">Culture</title>
+    <desc lang="fr">Comment les artistes nous racontent-ils le monde? Rencontres avec des cinéastes, des écrivains, des photographes ou encore des musiciens qui font l'actualité.</desc>
+    <category lang="fr">Magazine / Magazine culturel</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217123000 +0100" stop="20261217124500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217124500 +0100" stop="20261217130000 +0100">
+    <title lang="fr">Paris secret</title>
+    <desc lang="fr">Découverte de la capitale française à travers ses lieux les plus mystérieux et les plus secrets.</desc>
+    <category lang="fr">Magazine / Magazine régional</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217130000 +0100" stop="20261217131700 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217131700 +0100" stop="20261217132200 +0100">
+    <title lang="fr">Économie</title>
+    <desc lang="fr">Les chroniqueurs éco de France 24 vous donnent les clés pour comprendre l'actualité économique en France et à l'étranger.</desc>
+    <category lang="fr">Magazine / Magazine de l'économie</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217132200 +0100" stop="20261217133000 +0100">
+    <title lang="fr">Focus international</title>
+    <desc lang="fr">Un reportage long format est décrypté par un expert de la question.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217133000 +0100" stop="20261217134600 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217134600 +0100" stop="20261217140000 +0100">
+    <title lang="fr">Techno</title>
+    <desc lang="fr">Une émission quotidienne consacrée à l'actualité des nouvelles technologies et aux innovations scientifiques.</desc>
+    <category lang="fr">Magazine / Magazine scientifique</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217140000 +0100" stop="20261217141500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217141500 +0100" stop="20261217142000 +0100">
+    <title lang="fr">L'invité du jour France 24 Arabic</title>
+    <desc lang="fr">Décryptage du fait du jour en compagnie d'un invité.</desc>
+    <category lang="fr">Divers / Interview</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217142000 +0100" stop="20261217143000 +0100">
+    <title lang="fr">Info Intox</title>
+    <desc lang="fr">Comment vérifier les images sur Internet et éviter les fausses informations ?</desc>
+    <category lang="fr">Magazine / Magazine du multimédia</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217143000 +0100" stop="20261217144500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217144500 +0100" stop="20261217150000 +0100">
+    <title lang="fr">Santé</title>
+    <desc lang="fr">Une émission consacré aux dernières actualités santé et aux découvertes médicales, qui met en lumière l'importance du bien-être physique et mental dans un monde complexe.</desc>
+    <category lang="fr">Magazine / Magazine médical</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217150000 +0100" stop="20261217151500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217151500 +0100" stop="20261217153000 +0100">
+    <title lang="fr">Reporters</title>
+    <desc lang="fr">Un reportage grand format réalisé par une équipe de grands reporters de France 24 qui permet d'aborder une problématique en profondeur ou de revenir sur un fait marquant de l'actualité.</desc>
+    <category lang="fr">Magazine / Magazine de reportages</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217153000 +0100" stop="20261217154500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217154500 +0100" stop="20261217160000 +0100">
+    <title lang="fr">Elément terre</title>
+    <desc lang="fr">Élément Terre met en lumière des initiatives de femmes et d'hommes qui s'engagent en faveur du développement durable.</desc>
+    <category lang="fr">Magazine / Magazine de société</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217160000 +0100" stop="20261217161000 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217161000 +0100" stop="20261217170000 +0100">
+    <title lang="fr">Dans la sphère des tabous</title>
+    <desc lang="fr">Un rendez-vous hebdomadaire consacré aux grands débats de société qui agitent le monde arabe.</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217170000 +0100" stop="20261217171000 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217171000 +0100" stop="20261217172500 +0100">
+    <title lang="fr">Culture</title>
+    <desc lang="fr">Comment les artistes nous racontent-ils le monde? Rencontres avec des cinéastes, des écrivains, des photographes ou encore des musiciens qui font l'actualité.</desc>
+    <category lang="fr">Magazine / Magazine culturel</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217172500 +0100" stop="20261217173000 +0100">
+    <title lang="fr">Focus Maghreb</title>
+    <desc lang="fr">Un reportage long format consacré au Maghreb est décrypté par son auteur et le présentateur de la tranche d'information.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217173000 +0100" stop="20261217174000 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217174000 +0100" stop="20261217175200 +0100">
+    <title lang="fr">C'est en France</title>
+    <desc lang="fr">C'est en France : Dossiers politiques, sociaux et économiques en France</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217175200 +0100" stop="20261217180000 +0100">
+    <title lang="fr">Santé</title>
+    <desc lang="fr">Une émission consacré aux dernières actualités santé et aux découvertes médicales, qui met en lumière l'importance du bien-être physique et mental dans un monde complexe.</desc>
+    <category lang="fr">Magazine / Magazine médical</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217180000 +0100" stop="20261217181500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217181500 +0100" stop="20261217182300 +0100">
+    <title lang="fr">Zoom Machrek</title>
+    <desc lang="fr">Zoom Machrek : Dossiers politiques, économiques et sociaux avec Rajaa MAKKI</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217182300 +0100" stop="20261217183000 +0100">
+    <title lang="fr">Économie</title>
+    <desc lang="fr">Les chroniqueurs éco de France 24 vous donnent les clés pour comprendre l'actualité économique en France et à l'étranger.</desc>
+    <category lang="fr">Magazine / Magazine de l'économie</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217183000 +0100" stop="20261217184500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217184500 +0100" stop="20261217185000 +0100">
+    <title lang="fr">Sports (France 24 Arabic)</title>
+    <desc lang="fr">Toutes les informations sportives du jour avec nos chroniqueurs et un magazine tout en images résumant l'actualité du sport mondial, sur les terrains de jeu et en dehors. </desc>
+    <category lang="fr">Magazine sportif / Multisports</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217185000 +0100" stop="20261217190000 +0100">
+    <title lang="fr">Focus international</title>
+    <desc lang="fr">Un reportage long format est décrypté par un expert de la question.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217190000 +0100" stop="20261217191200 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217191200 +0100" stop="20261217200000 +0100">
+    <title lang="fr">Le débat</title>
+    <desc lang="fr">Taoufik Mjaied et ses invités débattent, commentent et analysent le grand sujet d'actualité du jour. Les internautes et les télespectateurs peuvent interagir en direct sur les réseaux sociaux.</desc>
+    <category lang="fr">Divers / Débat</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217200000 +0100" stop="20261217201500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217201500 +0100" stop="20261217203000 +0100">
+    <title lang="fr">Le fait du jour</title>
+    <desc lang="fr">Un invité décrypte l'événement du jour.</desc>
+    <category lang="fr">Divers / Interview</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217203000 +0100" stop="20261217204500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217204500 +0100" stop="20261217205000 +0100">
+    <title lang="fr">Sports (France 24 Arabic)</title>
+    <desc lang="fr">Toutes les informations sportives du jour avec nos chroniqueurs et un magazine tout en images résumant l'actualité du sport mondial, sur les terrains de jeu et en dehors. </desc>
+    <category lang="fr">Magazine sportif / Multisports</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217205000 +0100" stop="20261217210000 +0100">
+    <title lang="fr">Focus international</title>
+    <desc lang="fr">Un reportage long format est décrypté par un expert de la question.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217210000 +0100" stop="20261217212000 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217212000 +0100" stop="20261217212400 +0100">
+    <title lang="fr">Economie Maghreb</title>
+    <desc lang="fr">Les chroniqueurs éco de France 24 vous donnent les clés pour comprendre l'actualité économique du Magrheb.</desc>
+    <category lang="fr">Magazine / Magazine de l'économie</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217212400 +0100" stop="20261217213000 +0100">
+    <title lang="fr">Sports Maghreb</title>
+    <desc lang="fr">Actualités sportives quotidiennes du Magrheb.</desc>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217213000 +0100" stop="20261217220000 +0100">
+    <title lang="fr">Face à Face Maghreb</title>
+    <desc lang="fr">Deux experts croisent le fer sur les grands sujets d'actualité qui agitent la région du Maghreb.</desc>
+    <category lang="fr">Divers / Interview</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217220000 +0100" stop="20261217221500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217221500 +0100" stop="20261217222000 +0100">
+    <title lang="fr">Économie</title>
+    <desc lang="fr">Les chroniqueurs éco de France 24 vous donnent les clés pour comprendre l'actualité économique en France et à l'étranger.</desc>
+    <category lang="fr">Magazine / Magazine de l'économie</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217222000 +0100" stop="20261217223000 +0100">
+    <title lang="fr">Info Intox</title>
+    <desc lang="fr">Comment vérifier les images sur Internet et éviter les fausses informations ?</desc>
+    <category lang="fr">Magazine / Magazine du multimédia</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217223000 +0100" stop="20261217224500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217224500 +0100" stop="20261217230000 +0100">
+    <title lang="fr">Santé</title>
+    <desc lang="fr">Une émission consacré aux dernières actualités santé et aux découvertes médicales, qui met en lumière l'importance du bien-être physique et mental dans un monde complexe.</desc>
+    <category lang="fr">Magazine / Magazine médical</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217230000 +0100" stop="20261217232000 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217232000 +0100" stop="20261217233000 +0100">
+    <title lang="fr">Sports (France 24 Arabic)</title>
+    <desc lang="fr">Toutes les informations sportives du jour avec nos chroniqueurs et un magazine tout en images résumant l'actualité du sport mondial, sur les terrains de jeu et en dehors. </desc>
+    <category lang="fr">Magazine sportif / Multisports</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217233000 +0100" stop="20261217234500 +0100">
+    <title lang="fr">Journal</title>
+    <desc lang="fr">Toutes les heures, 24h/24, un journal de 15 minutes est présenté en direct de la salle de rédaction.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.612" start="20261217234500 +0100" stop="20261218000000 +0100">
+    <title lang="fr">Elément terre</title>
+    <desc lang="fr">Élément Terre met en lumière des initiatives de femmes et d'hommes qui s'engagent en faveur du développement durable.</desc>
+    <category lang="fr">Magazine / Magazine de société</category>
+  </programme>
   <programme channel="oqee.613" start="20261217003700 +0100" stop="20261217021800 +0100">
     <title lang="fr">Opus</title>
     <desc lang="fr">Alfred Moretti, star de la pop, s'apprête à publier son premier album depuis 30 ans. A cette occasion, il invite six personnes chez lui, dans l'Utah, pour écouter le disque : les journalistes Stan Sullivan et Ariel Ecton, l'animatrice de talk-show Clara Armstrong, l'influenceuse Emily Katz, la photographe people Bianca Tyson et le DJ Bill Lotto. Dès leur arrivée, les convives sont accueillis par une armée de domestiques plus inquiétants les uns que les autres, et comprennent que la soirée finira mal.</desc>
@@ -194489,6 +195771,61 @@ Quand Jim Nobles, détective privé, emménage dans un superbe complexe, il ne s
     <title lang="fr">Ben Bilirim</title>
     <desc lang="fr">Genel kültür, hızlı düşünme ve dikkat gerektiren sorular üzerinden yarışmacıların bilgi düzeyi test edilir. Farklı alanlardan gelen sorular sayesinde hem eğlenceli hem de öğretici bir rekabet ortamı oluşur. Yarışmacılar zamanla yarışırken aynı zamanda strateji ve odaklanma becerilerini de kullanmak zorunda kalır. Program, izleyiciye hem bilgi kazandıran hem de eğlenceli vakit geçirmeyi sağlayan dinamik bir format sunar.</desc>
     <category lang="fr">Divers / Jeu</category>
+  </programme>
+  <programme channel="oqee.773" start="20261217020000 +0100" stop="20261217060000 +0100">
+    <title lang="fr">Tekrar Yayın</title>
+    <desc lang="fr">Ekranların ilgiyle takip edilen yapımı, en sevilen sahneleri ve çarpıcı bölümleriyle bir kez daha izleyici karşısına çıkıyor. Kaçıranlar, tekrar izlemekten keyif alanlar ve en ince detayları yakalamak isteyenler için hazırlanan bu yayında; haftaya damgasını vuran olaylar, duygu yüklü anlar ve merakla beklenen tüm gelişmeler bir arada.</desc>
+    <category lang="fr">Divers / Emission spéciale</category>
+  </programme>
+  <programme channel="oqee.773" start="20261217060000 +0100" stop="20261217090000 +0100">
+    <title lang="fr">Günaydın Türkiye</title>
+    <desc lang="fr">Günaydın Türkiye ile sabahınızı güçlü ve güncel kılın. Gece boyu gelişen olaylar, siyasi açıklamalar, ekonomi verileri, uluslararası haberler, deprem ve afet durumu hızlıca özetleniyor. Canlı bağlantılar, uzman yorumları, trafik ve hava tahmini, pratik sabah bilgileri samimi bir anlatımla sunuluyor.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.773" start="20261217090000 +0100" stop="20261217100000 +0100">
+    <title lang="fr">Tekrar Yayın</title>
+    <desc lang="fr">Ekranların ilgiyle takip edilen yapımı, en sevilen sahneleri ve çarpıcı bölümleriyle bir kez daha izleyici karşısına çıkıyor. Kaçıranlar, tekrar izlemekten keyif alanlar ve en ince detayları yakalamak isteyenler için hazırlanan bu yayında; haftaya damgasını vuran olaylar, duygu yüklü anlar ve merakla beklenen tüm gelişmeler bir arada.</desc>
+    <category lang="fr">Divers / Emission spéciale</category>
+  </programme>
+  <programme channel="oqee.773" start="20261217100000 +0100" stop="20261217130000 +0100">
+    <title lang="fr">Gündemin Nabzı</title>
+    <desc lang="fr">Gündemin Nabzı ile günün en kritik başlıklarını masaya yatırın. Farklı alanlardan uzmanlar, gazeteciler, siyasetçiler bir araya geliyor. Asıl meseleler, perde arkası detaylar, millî menfaatlere dair yorumlar, kamuoyunun tepkileri detaylıca ele alınıyor. Tarafsız ama cesur analizler bu programda.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="oqee.773" start="20261217130000 +0100" stop="20261217160000 +0100">
+    <title lang="fr">Gün İçinden</title>
+    <desc lang="fr">Sabah başlayan olayların güncel hali, siyasi gelişmeler, piyasa hareketleri, uluslararası haberler, deprem ve afet durumları, spor ve hava tahminleri detaylıca ele alınıyor. Canlı saha raporları, uzman yorumları, hızlı analizler, millî bakış açısıyla zenginleştirilmiş sunum ön planda.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="oqee.773" start="20261217160000 +0100" stop="20261217170000 +0100">
+    <title lang="fr">Haber Arası</title>
+    <desc lang="fr">Hayatın yoğun temposu içinde gündemi takip etmek isteyenler için hazırlanan Haber Arası, günün en kritik başlıklarını mercek altına alıyor.Türkiye'nin iç ve dış siyasetindeki son durum, ekonomideki hareketlilik ve dünyada yankı uyandıran olaylar hızlı bir akışla sunuluyor. Analizlerden ziyade doğrudan sıcak habere ve bilgiye odaklanan bu bülten, izleyiciye zaman kaybettirmeden günün özetini sunmayı amaçlıyor.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.773" start="20261217170000 +0100" stop="20261217180000 +0100">
+    <title lang="fr">Ana Haber</title>
+    <desc lang="fr">Ulusal Kanal Ana Haber Bülteni, Serkan Aksarı'nın sunumuyla hafta içi her gün izleyiciyle buluşuyor. Türkiye'den ve dünyadan öne çıkan gelişmeler, sahadan canlı bağlantılar ve özet analizlerle aktarılıyor. Program, izleyiciye güvenilir, net ve kesintisiz bir gündem takibi sunuyor her gün düzenli şekilde.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.773" start="20261217180000 +0100" stop="20261217183000 +0100">
+    <title lang="fr">Haber Artı</title>
+    <desc lang="fr">Türkiye ve dünyadan günün öne çıkan gelişmeleri, önemli haberler ve gündemi şekillendiren başlıklar kapsamlı bir şekilde aktarılıyor. Siyaset, ekonomi, toplum, dünya ve günlük yaşamdan gelişmeler, güncel bilgiler eşliğinde izleyiciyle buluşuyor. Gün içinde yaşanan önemli olayların ayrıntıları ele alınırken, haberlerin arka planına ve gelişmelerin öne çıkan yönlerine de yer veriliyor. Gündem, anlaşılır ve akıcı bir anlatımla takip ediliyor.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.773" start="20261217183000 +0100" stop="20261217210000 +0100">
+    <title lang="fr">Görüş Alanı</title>
+    <desc lang="fr">Gündemin öne çıkan başlıkları, farklı bakış açıları ve değerlendirmeler eşliğinde kapsamlı biçimde ele alınıyor. Güncel gelişmelerin arka planı incelenirken, toplumu ve günlük yaşamı ilgilendiren konuların farklı yönleri ortaya konuyor. Alanında deneyimli konukların görüşleriyle zenginleşen sohbetlerde önemli sorulara yanıt aranıyor. Farklı düşüncelerin bir araya geldiği programda gündem, çok yönlü bir bakışla değerlendiriliyor.</desc>
+    <category lang="fr">Divers / Débat</category>
+  </programme>
+  <programme channel="oqee.773" start="20261217210000 +0100" stop="20261217220000 +0100">
+    <title lang="fr">Gün Sonu</title>
+    <desc lang="fr">Gün boyunca yaşanan gelişmeler, öne çıkan haberler ve gündemin dikkat çeken başlıkları kapsamlı bir bakışla ele alınıyor. Türkiye'den ve dünyadan önemli gelişmelerin yanı sıra ekonomi, toplum ve günlük yaşamı ilgilendiren konular değerlendiriliyor. Günün öne çıkan olayları farklı yönleriyle incelenirken, gelişmelerin arka planı ve olası yansımaları anlaşılır bir anlatımla izleyiciye aktarılıyor.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="oqee.773" start="20261217220000 +0100" stop="20261218020000 +0100">
+    <title lang="fr">Tekrar Yayın</title>
+    <desc lang="fr">Ekranların ilgiyle takip edilen yapımı, en sevilen sahneleri ve çarpıcı bölümleriyle bir kez daha izleyici karşısına çıkıyor. Kaçıranlar, tekrar izlemekten keyif alanlar ve en ince detayları yakalamak isteyenler için hazırlanan bu yayında; haftaya damgasını vuran olaylar, duygu yüklü anlar ve merakla beklenen tüm gelişmeler bir arada.</desc>
+    <category lang="fr">Divers / Emission spéciale</category>
   </programme>
   <programme channel="oqee.793" start="20261217000000 +0100" stop="20261217002000 +0100">
     <title lang="fr">Phineas et Ferb - S05E10</title>
@@ -203869,11 +205206,8 @@ Quand Jim Nobles, détective privé, emménage dans un superbe complexe, il ne s
   </programme>
   <programme channel="serieclub.fr" start="20261217023000 +0100" stop="20261217063000 +0100">
     <title lang="fr">Programmes de la nuit</title>
-    <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.
-
-</desc>
-    <category lang="fr">Programme indéterminé</category>
-    <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxBCsMgEEDRu8y6iRqc1slZ3Iw6aUMjCRkDhdK71-3j87-QWAVmeLV26BxNNGvlp-hYpaw8HKeoDqrbmLf9KtGIS3cqbBEz-YUzW58nt4RCmAJRgBtU1nc_Ojv5DwbbpXdtP7s9EH5_.jpg"/>
+    <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
+    <category lang="fr">Divers / Programme indéterminé</category>
   </programme>
   <programme channel="serieclub.fr" start="20261217063000 +0100" stop="20261217074000 +0100">
     <title lang="fr">Caméra café 2 : La boîte du dessus</title>
