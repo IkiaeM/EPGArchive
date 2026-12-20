@@ -808,6 +808,10 @@
     <display-name>CUISINES</display-name>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x480/filters:quality(100)/canalplus-cdn.canal-plus.io/p1/channel/180711/canal-ouah/CHN43FB/CUISINES_FB_myCANAL_640x480?=.png"/>
   </channel>
+  <channel id="DAZN.fr">
+    <display-name>DAZN 1</display-name>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/{resolutionXY}/filters:quality({imageQualityPercentage})/canalplus-cdn.canal-plus.io/p1/channel/1077/canal-ouah/CHN43FB/CHN43FB_1077_20231002"/>
+  </channel>
   <channel id="DAZN2.fr">
     <display-name>DAZN 2</display-name>
     <icon src="https://thumb.canalplus.pro/http/unsafe/{resolutionXY}/filters:quality({imageQualityPercentage})/canalplus-cdn.canal-plus.io/p1/channel/1155/canal-ouah/CHN43FB/CHN43FN_1155_20240813-FjVl"/>
@@ -2778,6 +2782,10 @@
     <display-name>EroXXX</display-name>
     <icon src="https://img1.oqee.net/pictures/6581108/w256"/>
   </channel>
+  <channel id="oqee.1132">
+    <display-name>360 TuneBox</display-name>
+    <icon src="https://img1.oqee.net/pictures/6581110/w256"/>
+  </channel>
   <channel id="oqee.1133">
     <display-name>FightBox</display-name>
     <icon src="https://img1.oqee.net/pictures/6581112/w256"/>
@@ -2998,6 +3006,10 @@
     <display-name>Fashion TV Secrets</display-name>
     <icon src="https://img2.oqee.net/pictures/6581405/w256"/>
   </channel>
+  <channel id="oqee.1373">
+    <display-name>Rakuten TV Action</display-name>
+    <icon src="https://img2.oqee.net/pictures/6581407/w256"/>
+  </channel>
   <channel id="oqee.1375">
     <display-name>100% Comedy</display-name>
     <icon src="https://img2.oqee.net/pictures/6581411/w256"/>
@@ -3009,6 +3021,22 @@
   <channel id="oqee.1381">
     <display-name>Newsmax</display-name>
     <icon src="https://img1.oqee.net/pictures/6581420/w256"/>
+  </channel>
+  <channel id="oqee.1385">
+    <display-name>Rakuten TV Top Films</display-name>
+    <icon src="https://img1.oqee.net/pictures/6581426/w256"/>
+  </channel>
+  <channel id="oqee.1386">
+    <display-name>Rakuten TV Comédies</display-name>
+    <icon src="https://img1.oqee.net/pictures/6581428/w256"/>
+  </channel>
+  <channel id="oqee.1387">
+    <display-name>Rakuten TV Romance</display-name>
+    <icon src="https://img1.oqee.net/pictures/6581430/w256"/>
+  </channel>
+  <channel id="oqee.1388">
+    <display-name>Rakuten TV Crime</display-name>
+    <icon src="https://img1.oqee.net/pictures/6581432/w256"/>
   </channel>
   <channel id="oqee.1389">
     <display-name>LingoToons</display-name>
@@ -11012,7 +11040,7 @@ Chaque soir, à 19h, Antoine Hassler vous retrouve pour un journal avec une info
   </programme>
   <programme channel="Arte.de" start="20261224035000 +0100" stop="20261224043500 +0100">
     <title lang="fr">28 minutes</title>
-    <desc lang="fr">28 minutes samedi apporte un éclairage tout particulier à l'actualité sociétale et internationale de la semaine écoulée. Renaud Dély invite chaque semaine une personnalité connue et reconnue dans son domaine. À ses côtés tout au long de l'émission, elle réagira aux débats et autres séquences de ce rendez-vous hebdomadaire.</desc>
+    <desc lang="fr">Ce vendredi, Renaud Dély décrypte l'actualité en compagnie de nos clubistes : Raphaël Doan, essayiste et ancien haut fonctionnaire, Christelle Mazza, avocate au barreau de Paris, Thibault Prébay, économiste, ainsi que la dessinatrice de presse Marie Morelle.</desc>
     <category lang="fr">Magazine / Magazine d'actualité</category>
   </programme>
   <programme channel="Arte.de" start="20261224043000 +0100" stop="20261224050000 +0100">
@@ -16708,6 +16736,13 @@ Année : 2013
     <desc lang="fr">Concert avec différents chanteurs, chorale et musiciens sur des thèmes de Noël. Capta 9/12.</desc>
     <category lang="fr">Concert</category>
   </programme>
+  <programme channel="BabyTV.fr" start="20261224000100 +0100" stop="20261224000500 +0100">
+    <title lang="fr">Ferme les yeux</title>
+    <desc lang="fr"> Ferme les yeux, assieds-toi et mets-toi à l'aise. C'est l'heure d'aller au lit.</desc>
+    <category lang="fr">Séries d'animation</category>
+    <episode-num>0.10.</episode-num>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/d6/2b/BcFLDoQgDADQu3Q98qkICWdhU7Q6fojEYmJi5u7z3guZhCHCt7UqMemk10ILiyo8rdTVi0U6kUONx3lPSVPwFkdvw2DQ5d5mF3zuaXaODAczq60u8IFCskMEO5gHEeH3Bw.jpg"/>
+  </programme>
   <programme channel="BabyTV.fr" start="20261224000500 +0100" stop="20261224000900 +0100">
     <title lang="fr">Ferme les yeux</title>
     <desc lang="fr"> Ferme les yeux, assieds-toi et mets-toi à l'aise. C'est l'heure d'aller au lit.</desc>
@@ -16715,11 +16750,25 @@ Année : 2013
     <episode-num>0.11.</episode-num>
     <icon src="https://tv7j.cdnartwhere.eu/cache/i3/d6/2b/BcFLDoQgDADQu3Q98qkICWdhU7Q6fojEYmJi5u7z3guZhCHCt7UqMemk10ILiyo8rdTVi0U6kUONx3lPSVPwFkdvw2DQ5d5mF3zuaXaODAczq60u8IFCskMEO5gHEeH3Bw.jpg"/>
   </programme>
+  <programme channel="BabyTV.fr" start="20261224000900 +0100" stop="20261224001200 +0100">
+    <title lang="fr">Ferme les yeux</title>
+    <desc lang="fr"> Ferme les yeux, assieds-toi et mets-toi à l'aise. C'est l'heure d'aller au lit.</desc>
+    <category lang="fr">Séries d'animation</category>
+    <episode-num>0.12.</episode-num>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/d6/2b/BcFLDoQgDADQu3Q98qkICWdhU7Q6fojEYmJi5u7z3guZhCHCt7UqMemk10ILiyo8rdTVi0U6kUONx3lPSVPwFkdvw2DQ5d5mF3zuaXaODAczq60u8IFCskMEO5gHEeH3Bw.jpg"/>
+  </programme>
   <programme channel="BabyTV.fr" start="20261224001200 +0100" stop="20261224001500 +0100">
     <title lang="fr">Ferme les yeux</title>
     <desc lang="fr"> Ferme les yeux, assieds-toi et mets-toi à l'aise. C'est l'heure d'aller au lit.</desc>
     <category lang="fr">Séries d'animation</category>
     <episode-num>0.13.</episode-num>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/d6/2b/BcFLDoQgDADQu3Q98qkICWdhU7Q6fojEYmJi5u7z3guZhCHCt7UqMemk10ILiyo8rdTVi0U6kUONx3lPSVPwFkdvw2DQ5d5mF3zuaXaODAczq60u8IFCskMEO5gHEeH3Bw.jpg"/>
+  </programme>
+  <programme channel="BabyTV.fr" start="20261224001500 +0100" stop="20261224001900 +0100">
+    <title lang="fr">Ferme les yeux</title>
+    <desc lang="fr"> Ferme les yeux, assieds-toi et mets-toi à l'aise. C'est l'heure d'aller au lit.</desc>
+    <category lang="fr">Séries d'animation</category>
+    <episode-num>0.14.</episode-num>
     <icon src="https://tv7j.cdnartwhere.eu/cache/i3/d6/2b/BcFLDoQgDADQu3Q98qkICWdhU7Q6fojEYmJi5u7z3guZhCHCt7UqMemk10ILiyo8rdTVi0U6kUONx3lPSVPwFkdvw2DQ5d5mF3zuaXaODAczq60u8IFCskMEO5gHEeH3Bw.jpg"/>
   </programme>
   <programme channel="BabyTV.fr" start="20261224001900 +0100" stop="20261224002200 +0100">
@@ -27596,6 +27645,12 @@ Raman Hui
     <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
     <category lang="fr">Divers / Programme indéterminé</category>
   </programme>
+  <programme channel="CanalJ.fr" start="20261224220000 +0100" stop="20261225060000 +0100">
+    <title lang="fr">Programmes de la nuit</title>
+    <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~ecdd9b764479b6a8.jpeg/640x360/quality/80/programmes-de-la-nuit.jpg"/>
+  </programme>
   <programme channel="CanalPlus.ch" start="20261224002600 +0100" stop="20261224011800 +0100">
     <title lang="fr">Dexter : Resurrection - Saison 2</title>
     <desc lang="fr">Dexter voit réapparaître Mia LaPierre, alias Lady Vengeance, que tout le monde croyait morte. Séduit par son désir d'apprendre son Code, il en fait son apprentie. Mais cette alliance fragile tourne à la confrontation lorsque Mia révèle ses véritables intentions, tandis qu'Harrison et la police, de leur côté se rapprochent peu à peu de la vérité...</desc>
@@ -35393,7 +35448,8 @@ Réalisateur(s) : Aaron Horvath, Michael Jelenic, Pierre Leduc
   <programme channel="Cherie25.fr" start="20261224015200 +0100" stop="20261224064000 +0100">
     <title lang="fr">Programmes de la nuit</title>
     <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
-    <category lang="fr">Divers / Programme indéterminé</category>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~ecdd9b764479b6a8.jpeg/640x360/quality/80/programmes-de-la-nuit.jpg"/>
   </programme>
   <programme channel="Cherie25.fr" start="20261224064000 +0100" stop="20261224082000 +0100">
     <title lang="fr">Faites entrer l'accusé - S18E08</title>
@@ -39588,6 +39644,124 @@ Acteurs : Hakim Jemili (Etienne), Gustave Kervern (Antoine), Valérie Karsenti (
     <category lang="fr">Divertissement</category>
     <episode-num>1.16.</episode-num>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/d3ca/d3caf0d66e4446cbac154018eafd8f58"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224004500 +0100" stop="20261224024500 +0100">
+    <title lang="fr">Atalanta Bergame / Naples</title>
+    <desc lang="fr">Retransmission d'un match du championnat d'Italie de football, appelé Serie A. Il s'agit de la plus prestigieuse compétition de football d'Italie. Placée sous la supervision de la Fédération italienne de football, elle a été fondée en 1898. </desc>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/8/1/0/img-1002352664.jpg?tpprb7"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224024500 +0100" stop="20261224031500 +0100">
+    <title lang="fr">Inside Serie A</title>
+    <desc lang="fr">Ce magazine, avec des analyses, commentaires et interviews, vous fait découvrir le championnat italien de football en vous montrant les plus beaux buts et les résumés des plus belles affiches.</desc>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/a/f/9/img-1002383866.jpg?tq8yae"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224031500 +0100" stop="20261224041000 +0100">
+    <title lang="fr">Being Mario Götze</title>
+    <category lang="fr">Documentaire sport</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/f/f/e/img-1001971455.jpg?tjn4vo"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224041000 +0100" stop="20261224061000 +0100">
+    <title lang="fr">Inter Milan / Lazio Rome</title>
+    <desc lang="fr">Retransmission d'un match de la Supercoupe d'Italie de football, appelée la Supercoppa Italiana. Elle a été créée en 1988 et elle oppose le vainqueur du championnat au vainqueur de la coupe, mais si le champion gagne la coupe, alors la Supercoupe d'Italie opposera les deux finalistes de la dernière coupe.</desc>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/4/1/b/img-1002375956.jpg?tq4jiu"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224061000 +0100" stop="20261224064000 +0100">
+    <title lang="fr">Inside Serie A</title>
+    <desc lang="fr">Ce magazine, avec des analyses, commentaires et interviews, vous fait découvrir le championnat italien de football en vous montrant les plus beaux buts et les résumés des plus belles affiches.</desc>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/a/f/9/img-1002383866.jpg?tq8yae"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224064000 +0100" stop="20261224070000 +0100">
+    <title lang="fr">Road Trip</title>
+    <category lang="fr">Multisports</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/a/e/e/img-1001971434.jpg?tjn59u"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224070000 +0100" stop="20261224090000 +0100">
+    <title lang="fr">AS Roma / Juventus Turin</title>
+    <desc lang="fr">Retransmission d'un match du championnat d'Italie de football, appelé Serie A. Il s'agit de la plus prestigieuse compétition de football d'Italie. Placée sous la supervision de la Fédération italienne de football, elle a été fondée en 1898. </desc>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/f/0/0/img-1002352655.jpg?tppr8v"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224090000 +0100" stop="20261224112500 +0100">
+    <title lang="fr">FC Barcelone / Real Sociedad</title>
+    <desc lang="fr">Diffusion d'un match de LaLiga EA Sports, championnat d'Espagne de football, la plus haute compétition de football d'Espagne. Cette compétition professionnelle, placée sous la supervision de la Fédération espagnole de football, a été fondée en 1928 et s'appelle Primera Division jusqu'en 2008. Elle se nomme ensuite Liga BBVA jusqu'en 2016 puis LaLiga Santander de 2016 à 2023. A partir de 2023, elle se nomme LaLiga EA Sports pour des raisons de sponsoring.</desc>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/c/a/f/img-1002352556.jpg?tppqcq"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224112500 +0100" stop="20261224114000 +0100">
+    <title lang="fr">LaLiga Free Tour</title>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/8/b/c/img-1002306744.jpg?tozt72"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224114000 +0100" stop="20261224115500 +0100">
+    <title lang="fr">LaLiga Free Tour</title>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/4/1/d/img-1002384660.jpg?tqa3p9"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224115500 +0100" stop="20261224122000 +0100">
+    <title lang="fr">Clubland</title>
+    <desc lang="fr">Traditions, héros ou joueurs turbulents, Club Land s'intéresse aux clubs les plus mythiques de l'histoire du ballon rond.</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/0/8/d/img-1001971072.jpg?tjn53z"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224122000 +0100" stop="20261224124500 +0100">
+    <title lang="fr">LaLiga Show</title>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/7/7/9/img-1002383735.jpg?tq8y36"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224124500 +0100" stop="20261224144500 +0100">
+    <title lang="fr">Celta Vigo / Atlético Madrid</title>
+    <desc lang="fr">Diffusion d'un match de LaLiga EA Sports, championnat d'Espagne de football, la plus haute compétition de football d'Espagne. Cette compétition professionnelle, placée sous la supervision de la Fédération espagnole de football, a été fondée en 1928 et s'appelle Primera Division jusqu'en 2008. Elle se nomme ensuite Liga BBVA jusqu'en 2016 puis LaLiga Santander de 2016 à 2023. A partir de 2023, elle se nomme LaLiga EA Sports pour des raisons de sponsoring.</desc>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/1/b/f/img-1002352561.jpg?tpprfr"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224144500 +0100" stop="20261224165000 +0100">
+    <title lang="fr">Atalanta Bergame / Naples</title>
+    <desc lang="fr">Retransmission d'un match du championnat d'Italie de football, appelé Serie A. Il s'agit de la plus prestigieuse compétition de football d'Italie. Placée sous la supervision de la Fédération italienne de football, elle a été fondée en 1898. </desc>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/8/1/0/img-1002352664.jpg?tpprb7"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224165000 +0100" stop="20261224185000 +0100">
+    <title lang="fr">AS Roma / Juventus Turin</title>
+    <desc lang="fr">Retransmission d'un match du championnat d'Italie de football, appelé Serie A. Il s'agit de la plus prestigieuse compétition de football d'Italie. Placée sous la supervision de la Fédération italienne de football, elle a été fondée en 1898. </desc>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/f/0/0/img-1002352655.jpg?tppr8v"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224185000 +0100" stop="20261224211500 +0100">
+    <title lang="fr">FC Barcelone / Real Sociedad</title>
+    <desc lang="fr">Diffusion d'un match de LaLiga EA Sports, championnat d'Espagne de football, la plus haute compétition de football d'Espagne. Cette compétition professionnelle, placée sous la supervision de la Fédération espagnole de football, a été fondée en 1928 et s'appelle Primera Division jusqu'en 2008. Elle se nomme ensuite Liga BBVA jusqu'en 2016 puis LaLiga Santander de 2016 à 2023. A partir de 2023, elle se nomme LaLiga EA Sports pour des raisons de sponsoring.</desc>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/c/a/f/img-1002352556.jpg?tppqcq"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224211500 +0100" stop="20261224213000 +0100">
+    <title lang="fr">LaLiga Free Tour</title>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/8/b/c/img-1002306744.jpg?tozt72"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224213000 +0100" stop="20261224214500 +0100">
+    <title lang="fr">LaLiga Free Tour</title>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/4/1/d/img-1002384660.jpg?tqa3p9"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224214500 +0100" stop="20261224221000 +0100">
+    <title lang="fr">Clubland</title>
+    <desc lang="fr">Traditions, héros ou joueurs turbulents, Club Land s'intéresse aux clubs les plus mythiques de l'histoire du ballon rond.</desc>
+    <category lang="fr">Magazine sportif</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/0/8/d/img-1001971072.jpg?tjn53z"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224221000 +0100" stop="20261224223500 +0100">
+    <title lang="fr">LaLiga Show</title>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/7/7/9/img-1002383735.jpg?tq8y36"/>
+  </programme>
+  <programme channel="DAZN.fr" start="20261224223500 +0100" stop="20261225003500 +0100">
+    <title lang="fr">Celta Vigo / Atlético Madrid</title>
+    <desc lang="fr">Diffusion d'un match de LaLiga EA Sports, championnat d'Espagne de football, la plus haute compétition de football d'Espagne. Cette compétition professionnelle, placée sous la supervision de la Fédération espagnole de football, a été fondée en 1928 et s'appelle Primera Division jusqu'en 2008. Elle se nomme ensuite Liga BBVA jusqu'en 2016 puis LaLiga Santander de 2016 à 2023. A partir de 2023, elle se nomme LaLiga EA Sports pour des raisons de sponsoring.</desc>
+    <category lang="fr">Football</category>
+    <icon src="https://ipx-programmestv.sudinfo.be/_ipx/f_webp,sharpen_100,w_1280,h_720/ctr-img/sites/default/files/image/landscape/1/b/f/img-1002352561.jpg?tpprfr"/>
   </programme>
   <programme channel="DAZN2.fr" start="20261224010000 +0100" stop="20261224060000 +0100">
     <title lang="fr">Regardez les meilleurs matches de LaLiga, Ligue 1, Serie A, FA Cup et bien plus encore sur DAZN</title>
@@ -53030,7 +53204,7 @@ Dans la seconde partie de l’émission, Enquêtes criminelles s’intéressera 
   </programme>
   <programme channel="France3CorseViaStella.fr" start="20261224011900 +0100" stop="20261224021200 +0100">
     <title lang="fr">Libraria</title>
-    <desc lang="fr">À travers un documentaire, issu de la collection "D'une page à l'autre", suivi d'un entretien mené par Marc Biancarelli et ses chroniqueurs Pierre Savalli et Fabien Raffalli, découverte du parcours et de l'univers d'un écrivain.</desc>
+    <desc lang="fr">À travers un documentaire, issu de la collection "D'une page à l'autre", suivi d'un entretien mené par Marc Biancarelli</desc>
     <category lang="fr">Magazine / Magazine littéraire</category>
   </programme>
   <programme channel="France3CorseViaStella.fr" start="20261224021200 +0100" stop="20261224030500 +0100">
@@ -65179,16 +65353,19 @@ Acteurs : Yon González (Alberto Márquez), Carolina Miranda (Cristina Otegui), 
   <programme channel="LMTVSarthe.fr" start="20261224050600 +0100" stop="20261224052000 +0100">
     <title lang="fr">Plus belle ma Sarthe</title>
     <desc lang="fr">Bruno PALMET reçoit une commune pour en découvrir les atouts avec ses acteurs. Puis, il retrouve Pascal MARIETTE pour approfondir la découverte du patrimoine, les patoisants de Heulà !. Enfin, il consacre la dernière partie de l'émission à une rencontre avec un invité remarquable</desc>
-    <category lang="fr">Divers / Divertissement</category>
+    <category lang="fr">Emissions de divertissement</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/cc/f4/BcFLDoMgEADQu8y6wjB-WjkLGz6DtZVIHEyaNN7d9_4QvDBYeLdWxTrt9Fr8wqIKp9V39WCRTmRTcdvP5PQrcP_EnBDjNIQJQzTMaSSkPMycjfrUBR5QvHzBghnxR0Rw3Q.jpg"/>
   </programme>
   <programme channel="LMTVSarthe.fr" start="20261224052000 +0100" stop="20261224055000 +0100">
     <title lang="fr">Eco-Scopie</title>
     <desc lang="fr">Eco-scopie est l'émission qui met en valeur le monde économique sarthois.</desc>
-    <category lang="fr">Magazine / Magazine de l'économie</category>
+    <category lang="fr">Emissions sur l'économie</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/3a/0c/BcFRDoMgDADQu_R7QsecQc7CT6FF3SQjVpMlxrv73gmJVCDAvO9NQ7TRLpUmUVOFF-raJqqd6mry-js4WkHnEX3hPo094isxD-hTpoKFMI_m0yZ4QCX9QoDnG__OObhu.jpg"/>
   </programme>
   <programme channel="LMTVSarthe.fr" start="20261224055000 +0100" stop="20261224060500 +0100">
     <title lang="fr">Copinages</title>
-    <category lang="fr">Magazine / Magazine culturel</category>
+    <category lang="fr">Emissions culturelles</category>
+    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/01/7d/BcFRDoMgDADQu_R7QktwCmfhp2BxbpKR1SVLFu_ue3_IrAIRHsfRNSab7NZ4FTVNlo2H_hHVQXU3ZX9_l2TJZfZ3T5UxeKIp1zxPpWLBEWcJwTz7CjdorC-IQCP-nHNwXg.jpg"/>
   </programme>
   <programme channel="LMTVSarthe.fr" start="20261224060500 +0100" stop="20261224064000 +0100">
     <title lang="fr">Les Détonnantes</title>
@@ -66236,6 +66413,16 @@ Acteurs : Yon González (Alberto Márquez), Carolina Miranda (Cristina Otegui), 
     <desc lang="fr">Un talk-show culturel dans une ambiance décontractée.</desc>
     <category lang="fr">Magazine</category>
     <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_C704B3769B67CD827C04047B56D6B3B5.jpg"/>
+  </programme>
+  <programme channel="LaTele.ch" start="20261224010000 +0100" stop="20261224070000 +0100">
+    <title lang="fr">La télé régionale en direct</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/50276/canal-ouah/GEN169/Latele-Xr0g"/>
+  </programme>
+  <programme channel="LaTele.ch" start="20261224070000 +0100" stop="20261224100000 +0100">
+    <title lang="fr">La télé régionale en direct</title>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/50276/canal-ouah/GEN169/Latele-Xr0g"/>
   </programme>
   <programme channel="LaTele.ch" start="20261224100000 +0100" stop="20261224130000 +0100">
     <title lang="fr">La télé régionale en direct</title>
@@ -80236,7 +80423,7 @@ Cependant, l'excitation de Clawdeen est rapidement assombrie par la découverte 
   </programme>
   <programme channel="NickelodeonJunior.fr" start="20261224170300 +0100" stop="20261224172500 +0100">
     <title lang="fr">Les véto-sorciers et les animaux magiques - S01E15</title>
-    <desc lang="fr">Annette et Clarion entament leur aventure d'apprentis véto-sorciers. Les deux jeunes sorciers deviennent meilleurs amis, cherchent leurs compagnons et obtiennent leurs propres baguettes, tout en apprenant à s'occuper des créatures magiques !</desc>
+    <desc lang="fr">Emilios se blesse à l'aile. Le Dr Talon pense qu'il doit se reposer, mais Annette est inquiète. Le Dr Talon envoie les apprentis chercher les ingrédients d'une potion pour les éloigner le temps qu'Emilios se repose. // Clarion trouve un mystérieux masque qui lui donne des pouvoirs et devient un héros qui sauve les animaux en danger. Grâce aux encouragements d'Annette, il comprend qu'il n'a pas besoin de super-pouvoirs pour aider les animaux.</desc>
     <category lang="fr">Série / Série d'animation</category>
   </programme>
   <programme channel="NickelodeonJunior.fr" start="20261224172500 +0100" stop="20261224174800 +0100">
@@ -96491,9 +96678,9 @@ Acteurs : Ronnie Rowe (Dez), Jaime M. Callica (Fletcher), JaNae Armogan (Erin), 
     <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224010000 +0100" stop="20261224012600 +0100">
-    <title lang="fr">Kakatar</title>
-    <desc lang="fr">Avec ses chroniqueurs, les sujets de societés seront au menu de l'emission. Pour chaque numéro, des reportages seront realises sur le théme ( micro trottoir, ITV…) Le contenu sera aussi agrementé des avis et divergences des differentes interventions des chroniqueurs . Pour rendre l'utile à l'agréable un orchestre sera invité pour un live tout au long de l'émission.</desc>
-    <category lang="fr">Divers / Talk-show</category>
+    <title lang="fr">Kakatar - S01E03</title>
+    <desc lang="fr">Pour épouser la femme qu'il aime et se retrouver auprès de sa mère handicapée, Gora Faye décide de quitter le Canada pour rentrer au Sénégal. Il laisse ainsi derrière lui un travail stable sous la promesse d'une place dans l'entreprise de son futur beau-père. Cependant, il voit son avenir voler en éclat quand son meilleur ami, Fadel, orchestre sa chute pour lui voler sa fiancée et sa place. De leur rivalité jaillit un secret vieux de plus de trente ans, révélant que la trahison peut engendrer un cycle qui se perpétue de génération en génération...</desc>
+    <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224010000 +0100" stop="20261224012800 +0100">
     <title lang="fr">Kakatar</title>
@@ -96501,9 +96688,9 @@ Acteurs : Ronnie Rowe (Dez), Jaime M. Callica (Fletcher), JaNae Armogan (Erin), 
     <category lang="fr">Divers / Talk-show</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224012600 +0100" stop="20261224020000 +0100">
-    <title lang="fr">Kakatar</title>
-    <desc lang="fr">Avec ses chroniqueurs, les sujets de societés seront au menu de l'emission. Pour chaque numéro, des reportages seront realises sur le théme ( micro trottoir, ITV…) Le contenu sera aussi agrementé des avis et divergences des differentes interventions des chroniqueurs . Pour rendre l'utile à l'agréable un orchestre sera invité pour un live tout au long de l'émission.</desc>
-    <category lang="fr">Divers / Talk-show</category>
+    <title lang="fr">Kakatar - S01E04</title>
+    <desc lang="fr">Pour épouser la femme qu'il aime et se retrouver auprès de sa mère handicapée, Gora Faye décide de quitter le Canada pour rentrer au Sénégal. Il laisse ainsi derrière lui un travail stable sous la promesse d'une place dans l'entreprise de son futur beau-père. Cependant, il voit son avenir voler en éclat quand son meilleur ami, Fadel, orchestre sa chute pour lui voler sa fiancée et sa place. De leur rivalité jaillit un secret vieux de plus de trente ans, révélant que la trahison peut engendrer un cycle qui se perpétue de génération en génération...</desc>
+    <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224012800 +0100" stop="20261224020000 +0100">
     <title lang="fr">Kakatar</title>
@@ -96566,9 +96753,9 @@ Acteurs : Ronnie Rowe (Dez), Jaime M. Callica (Fletcher), JaNae Armogan (Erin), 
     <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224045200 +0100" stop="20261224051900 +0100">
-    <title lang="fr">Kakatar</title>
-    <desc lang="fr">Avec ses chroniqueurs, les sujets de societés seront au menu de l'emission. Pour chaque numéro, des reportages seront realises sur le théme ( micro trottoir, ITV…) Le contenu sera aussi agrementé des avis et divergences des differentes interventions des chroniqueurs . Pour rendre l'utile à l'agréable un orchestre sera invité pour un live tout au long de l'émission.</desc>
-    <category lang="fr">Divers / Talk-show</category>
+    <title lang="fr">Kakatar - S01E03</title>
+    <desc lang="fr">Pour épouser la femme qu'il aime et se retrouver auprès de sa mère handicapée, Gora Faye décide de quitter le Canada pour rentrer au Sénégal. Il laisse ainsi derrière lui un travail stable sous la promesse d'une place dans l'entreprise de son futur beau-père. Cependant, il voit son avenir voler en éclat quand son meilleur ami, Fadel, orchestre sa chute pour lui voler sa fiancée et sa place. De leur rivalité jaillit un secret vieux de plus de trente ans, révélant que la trahison peut engendrer un cycle qui se perpétue de génération en génération...</desc>
+    <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224050000 +0100" stop="20261224052800 +0100">
     <title lang="fr">Kakatar</title>
@@ -96576,9 +96763,9 @@ Acteurs : Ronnie Rowe (Dez), Jaime M. Callica (Fletcher), JaNae Armogan (Erin), 
     <category lang="fr">Divers / Talk-show</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224051900 +0100" stop="20261224054700 +0100">
-    <title lang="fr">Kakatar</title>
-    <desc lang="fr">Avec ses chroniqueurs, les sujets de societés seront au menu de l'emission. Pour chaque numéro, des reportages seront realises sur le théme ( micro trottoir, ITV…) Le contenu sera aussi agrementé des avis et divergences des differentes interventions des chroniqueurs . Pour rendre l'utile à l'agréable un orchestre sera invité pour un live tout au long de l'émission.</desc>
-    <category lang="fr">Divers / Talk-show</category>
+    <title lang="fr">Kakatar - S01E04</title>
+    <desc lang="fr">Pour épouser la femme qu'il aime et se retrouver auprès de sa mère handicapée, Gora Faye décide de quitter le Canada pour rentrer au Sénégal. Il laisse ainsi derrière lui un travail stable sous la promesse d'une place dans l'entreprise de son futur beau-père. Cependant, il voit son avenir voler en éclat quand son meilleur ami, Fadel, orchestre sa chute pour lui voler sa fiancée et sa place. De leur rivalité jaillit un secret vieux de plus de trente ans, révélant que la trahison peut engendrer un cycle qui se perpétue de génération en génération...</desc>
+    <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224052800 +0100" stop="20261224060000 +0100">
     <title lang="fr">Kakatar</title>
@@ -96626,14 +96813,14 @@ Acteurs : Ronnie Rowe (Dez), Jaime M. Callica (Fletcher), JaNae Armogan (Erin), 
     <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224090000 +0100" stop="20261224092800 +0100">
-    <title lang="fr">Kakatar</title>
-    <desc lang="fr">Avec ses chroniqueurs, les sujets de societés seront au menu de l'emission. Pour chaque numéro, des reportages seront realises sur le théme ( micro trottoir, ITV…) Le contenu sera aussi agrementé des avis et divergences des differentes interventions des chroniqueurs . Pour rendre l'utile à l'agréable un orchestre sera invité pour un live tout au long de l'émission.</desc>
-    <category lang="fr">Divers / Talk-show</category>
+    <title lang="fr">Kakatar - S01E03</title>
+    <desc lang="fr">Pour épouser la femme qu'il aime et se retrouver auprès de sa mère handicapée, Gora Faye décide de quitter le Canada pour rentrer au Sénégal. Il laisse ainsi derrière lui un travail stable sous la promesse d'une place dans l'entreprise de son futur beau-père. Cependant, il voit son avenir voler en éclat quand son meilleur ami, Fadel, orchestre sa chute pour lui voler sa fiancée et sa place. De leur rivalité jaillit un secret vieux de plus de trente ans, révélant que la trahison peut engendrer un cycle qui se perpétue de génération en génération...</desc>
+    <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224092800 +0100" stop="20261224100000 +0100">
-    <title lang="fr">Kakatar</title>
-    <desc lang="fr">Avec ses chroniqueurs, les sujets de societés seront au menu de l'emission. Pour chaque numéro, des reportages seront realises sur le théme ( micro trottoir, ITV…) Le contenu sera aussi agrementé des avis et divergences des differentes interventions des chroniqueurs . Pour rendre l'utile à l'agréable un orchestre sera invité pour un live tout au long de l'émission.</desc>
-    <category lang="fr">Divers / Talk-show</category>
+    <title lang="fr">Kakatar - S01E04</title>
+    <desc lang="fr">Pour épouser la femme qu'il aime et se retrouver auprès de sa mère handicapée, Gora Faye décide de quitter le Canada pour rentrer au Sénégal. Il laisse ainsi derrière lui un travail stable sous la promesse d'une place dans l'entreprise de son futur beau-père. Cependant, il voit son avenir voler en éclat quand son meilleur ami, Fadel, orchestre sa chute pour lui voler sa fiancée et sa place. De leur rivalité jaillit un secret vieux de plus de trente ans, révélant que la trahison peut engendrer un cycle qui se perpétue de génération en génération...</desc>
+    <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224100000 +0100" stop="20261224102800 +0100">
     <title lang="fr">Mes cousines et moi - S01E43</title>
@@ -96666,14 +96853,14 @@ Acteurs : Ronnie Rowe (Dez), Jaime M. Callica (Fletcher), JaNae Armogan (Erin), 
     <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224130000 +0100" stop="20261224132800 +0100">
-    <title lang="fr">Kakatar</title>
-    <desc lang="fr">Avec ses chroniqueurs, les sujets de societés seront au menu de l'emission. Pour chaque numéro, des reportages seront realises sur le théme ( micro trottoir, ITV…) Le contenu sera aussi agrementé des avis et divergences des differentes interventions des chroniqueurs . Pour rendre l'utile à l'agréable un orchestre sera invité pour un live tout au long de l'émission.</desc>
-    <category lang="fr">Divers / Talk-show</category>
+    <title lang="fr">Kakatar - S01E03</title>
+    <desc lang="fr">Pour épouser la femme qu'il aime et se retrouver auprès de sa mère handicapée, Gora Faye décide de quitter le Canada pour rentrer au Sénégal. Il laisse ainsi derrière lui un travail stable sous la promesse d'une place dans l'entreprise de son futur beau-père. Cependant, il voit son avenir voler en éclat quand son meilleur ami, Fadel, orchestre sa chute pour lui voler sa fiancée et sa place. De leur rivalité jaillit un secret vieux de plus de trente ans, révélant que la trahison peut engendrer un cycle qui se perpétue de génération en génération...</desc>
+    <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224132800 +0100" stop="20261224140000 +0100">
-    <title lang="fr">Kakatar</title>
-    <desc lang="fr">Avec ses chroniqueurs, les sujets de societés seront au menu de l'emission. Pour chaque numéro, des reportages seront realises sur le théme ( micro trottoir, ITV…) Le contenu sera aussi agrementé des avis et divergences des differentes interventions des chroniqueurs . Pour rendre l'utile à l'agréable un orchestre sera invité pour un live tout au long de l'émission.</desc>
-    <category lang="fr">Divers / Talk-show</category>
+    <title lang="fr">Kakatar - S01E04</title>
+    <desc lang="fr">Pour épouser la femme qu'il aime et se retrouver auprès de sa mère handicapée, Gora Faye décide de quitter le Canada pour rentrer au Sénégal. Il laisse ainsi derrière lui un travail stable sous la promesse d'une place dans l'entreprise de son futur beau-père. Cependant, il voit son avenir voler en éclat quand son meilleur ami, Fadel, orchestre sa chute pour lui voler sa fiancée et sa place. De leur rivalité jaillit un secret vieux de plus de trente ans, révélant que la trahison peut engendrer un cycle qui se perpétue de génération en génération...</desc>
+    <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224140000 +0100" stop="20261224142800 +0100">
     <title lang="fr">Mes cousines et moi - S01E43</title>
@@ -96706,14 +96893,14 @@ Acteurs : Ronnie Rowe (Dez), Jaime M. Callica (Fletcher), JaNae Armogan (Erin), 
     <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224170000 +0100" stop="20261224172800 +0100">
-    <title lang="fr">Kakatar</title>
-    <desc lang="fr">Avec ses chroniqueurs, les sujets de societés seront au menu de l'emission. Pour chaque numéro, des reportages seront realises sur le théme ( micro trottoir, ITV…) Le contenu sera aussi agrementé des avis et divergences des differentes interventions des chroniqueurs . Pour rendre l'utile à l'agréable un orchestre sera invité pour un live tout au long de l'émission.</desc>
-    <category lang="fr">Divers / Talk-show</category>
+    <title lang="fr">Kakatar - S01E03</title>
+    <desc lang="fr">Pour épouser la femme qu'il aime et se retrouver auprès de sa mère handicapée, Gora Faye décide de quitter le Canada pour rentrer au Sénégal. Il laisse ainsi derrière lui un travail stable sous la promesse d'une place dans l'entreprise de son futur beau-père. Cependant, il voit son avenir voler en éclat quand son meilleur ami, Fadel, orchestre sa chute pour lui voler sa fiancée et sa place. De leur rivalité jaillit un secret vieux de plus de trente ans, révélant que la trahison peut engendrer un cycle qui se perpétue de génération en génération...</desc>
+    <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224172800 +0100" stop="20261224180000 +0100">
-    <title lang="fr">Kakatar</title>
-    <desc lang="fr">Avec ses chroniqueurs, les sujets de societés seront au menu de l'emission. Pour chaque numéro, des reportages seront realises sur le théme ( micro trottoir, ITV…) Le contenu sera aussi agrementé des avis et divergences des differentes interventions des chroniqueurs . Pour rendre l'utile à l'agréable un orchestre sera invité pour un live tout au long de l'émission.</desc>
-    <category lang="fr">Divers / Talk-show</category>
+    <title lang="fr">Kakatar - S01E04</title>
+    <desc lang="fr">Pour épouser la femme qu'il aime et se retrouver auprès de sa mère handicapée, Gora Faye décide de quitter le Canada pour rentrer au Sénégal. Il laisse ainsi derrière lui un travail stable sous la promesse d'une place dans l'entreprise de son futur beau-père. Cependant, il voit son avenir voler en éclat quand son meilleur ami, Fadel, orchestre sa chute pour lui voler sa fiancée et sa place. De leur rivalité jaillit un secret vieux de plus de trente ans, révélant que la trahison peut engendrer un cycle qui se perpétue de génération en génération...</desc>
+    <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="SunuYeuf.af" start="20261224180000 +0100" stop="20261224183000 +0100">
     <title lang="fr">Mes cousines et moi - S01E44</title>
@@ -99199,17 +99386,17 @@ Acteurs : Ronnie Rowe (Dez), Jaime M. Callica (Fletcher), JaNae Armogan (Erin), 
   <programme channel="TL7SaintEtienne.fr" start="20261224051400 +0100" stop="20261224052900 +0100">
     <title lang="fr">Côté scène rétro</title>
     <desc lang="fr">Magazine qui vous offre le portrait intimiste d'un artiste ou d'un événement culturel.</desc>
-    <category lang="fr">Magazine / Magazine musical</category>
+    <category lang="fr">Magazine</category>
   </programme>
   <programme channel="TL7SaintEtienne.fr" start="20261224052900 +0100" stop="20261224054400 +0100">
     <title lang="fr">JT TL7</title>
     <desc lang="fr">Le JT dédié à l'actualités de la Loire.</desc>
-    <category lang="fr">Divers / Journal</category>
+    <category lang="fr">Divers</category>
   </programme>
   <programme channel="TL7SaintEtienne.fr" start="20261224054400 +0100" stop="20261224060100 +0100">
     <title lang="fr">Grand tourisme</title>
     <desc lang="fr">Reportage touristique, sur les meilleurs destinations à découvrir.</desc>
-    <category lang="fr">Magazine / Magazine du tourisme</category>
+    <category lang="fr">Magazine</category>
   </programme>
   <programme channel="TL7SaintEtienne.fr" start="20261224060100 +0100" stop="20261224061600 +0100">
     <title lang="fr">Pass' Moi l'Assoc</title>
@@ -102066,6 +102253,11 @@ Présentateur(s) : Ambre Gstalder
     <category lang="fr">Spectacle</category>
     <icon src="https://tv.cdnartwhere.eu/cache/i2/DcxBDoMgEADAv-y5Cluwom_hsrCgphKNi0mTpn8v1znMFwJJghnWWk-ZvfJqK7Qk6UvijbrzSiKdyN7H_bjZK5Osy5Oe8shokQKx0ZjZBcqG4gvhAYXk3UbUT_sZnG6SKdbjajYO8PsD.jpg"/>
   </programme>
+  <programme channel="TV5MondeInfo.fr" start="20261224000000 +0100" stop="20261224003000 +0100">
+    <title lang="fr">L'actu</title>
+    <desc lang="fr">Pas de description</desc>
+    <category lang="fr">News &amp; Current Affairs</category>
+  </programme>
   <programme channel="TV5MondeInfo.fr" start="20261224023000 +0100" stop="20261224030000 +0100">
     <title lang="fr">Le journal de France 2</title>
     <desc lang="fr">Pas de description</desc>
@@ -102210,6 +102402,12 @@ Présentateur(s) : Ambre Gstalder
     <desc lang="fr">Pas de description</desc>
     <category lang="fr">News &amp; Current Affairs</category>
     <icon src="https://bo-apac.tv5monde.com/sites/default/files/styles/slide_small/public/2023-05/INFO.jpg.jpeg?itok=NnDzJ6pS"/>
+  </programme>
+  <programme channel="TV5MondePacifique.fr" start="20261224000000 +0100" stop="20261224010600 +0100">
+    <title lang="fr">C dans l'air</title>
+    <desc lang="fr">Pas de description</desc>
+    <category lang="fr">News &amp; Current Affairs</category>
+    <icon src="https://bo-apac.tv5monde.com/sites/default/files/styles/slide_small/public/2020-07/C_DANS_LAIR_1.jpg.jpeg?itok=QHCgAoIl"/>
   </programme>
   <programme channel="TV5MondePacifique.fr" start="20261224020600 +0100" stop="20261224022630 +0100">
     <title lang="fr"> L'épicerie</title>
@@ -105239,7 +105437,7 @@ Les meilleurs plongeurs au monde se livrent une chaude compétition au Bali.
     <category lang="fr">Magazine / Magazine de découvertes</category>
   </programme>
   <programme channel="TVMonaco.fr" start="20261224125500 +0100" stop="20261224132500 +0100">
-    <title lang="fr">Dolce vita riviera - S01E19</title>
+    <title lang="fr">Dolce vita riviera</title>
     <category lang="fr">Magazine / Magazine de découvertes</category>
   </programme>
   <programme channel="TVMonaco.fr" start="20261224132500 +0100" stop="20261224142000 +0100">
@@ -110590,29 +110788,28 @@ Les meilleurs plongeurs au monde se livrent une chaude compétition au Bali.
   </programme>
   <programme channel="Telenantes.fr" start="20261224051600 +0100" stop="20261224052600 +0100">
     <title lang="fr">Nantes soir</title>
-    <category lang="fr">Divers / Journal</category>
+    <category lang="fr">Autre</category>
   </programme>
   <programme channel="Telenantes.fr" start="20261224052600 +0100" stop="20261224053200 +0100">
     <title lang="fr">Nantes soir</title>
-    <category lang="fr">Divers / Journal</category>
+    <category lang="fr">Autre</category>
   </programme>
   <programme channel="Telenantes.fr" start="20261224053200 +0100" stop="20261224054500 +0100">
     <title lang="fr">L'Invité.e Business</title>
-    <desc lang="fr">Jean Zanuttini est cofondateur de Neoline, une entreprise née à Nantes qui mise sur le transport maritime à la voile. Marin de formation, il porte depuis plus de dix ans ce projet avec l'ambition de réduire l'impact environnemental du transport de marchandises. Dans cet épisode, il revient sur les défis rencontrés pour faire passer l'idée au stade industriel : financements, construction du navire, confiance des partenaires et premières lignes commerciales</desc>
-    <category lang="fr">Divers / Interview</category>
+    <category lang="fr">Autre</category>
   </programme>
   <programme channel="Telenantes.fr" start="20261224054500 +0100" stop="20261224055100 +0100">
     <title lang="fr">Nantes soir</title>
-    <category lang="fr">Divers / Journal</category>
+    <category lang="fr">Autre</category>
   </programme>
   <programme channel="Telenantes.fr" start="20261224055100 +0100" stop="20261224055700 +0100">
     <title lang="fr">Nantes soir</title>
-    <category lang="fr">Divers / Journal</category>
+    <category lang="fr">Autre</category>
   </programme>
   <programme channel="Telenantes.fr" start="20261224055700 +0100" stop="20261224060000 +0100">
     <title lang="fr">Focus</title>
-    <desc lang="fr">Magazine d'information. Dans Focus, retrouvez nos grands reportages consacrés à l'information locale. L'occasion de prendre du recul et de vous donner encore un peu plus la parole ! </desc>
-    <category lang="fr">Magazine / Magazine d'information</category>
+    <desc lang="fr">Magazine d'information. Dans Focus, retrouvez nos grands reportages consacrés à l'information locale. L'occasion de prendre du recul et de vous donner encore un peu plus la parole !</desc>
+    <category lang="fr">Culture Infos</category>
   </programme>
   <programme channel="Telenantes.fr" start="20261224060000 +0100" stop="20261224060200 +0100">
     <title lang="fr">Météo</title>
@@ -114951,11 +115148,21 @@ Réalisation : Patrick Léger (Suisse, 2024)</desc>
     <episode-num>0.1881.</episode-num>
     <icon src="https://filesapp.trace.tv/files/images/source/Trace_TV_Logo_w_1280_h_329.png"/>
   </programme>
+  <programme channel="TraceToca.fr" start="20261224070000 +0100" stop="20261224080000 +0100">
+    <title lang="fr">Wake Up M6 Music</title>
+    <desc lang="fr">De la musique pour bien commencer la matinée et se réchauffer pour le reste de la journée.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
   <programme channel="TraceToca.fr" start="20261224070000 +0100" stop="20261224100000 +0100">
     <title lang="fr">WAKE UP</title>
     <desc lang="fr">Les meilleures chansons pour commencer la journée et s'échauffer pour le reste de la semaine</desc>
     <episode-num>0.1630.</episode-num>
     <icon src="https://filesapp.trace.tv/files/images/source/Trace_TV_Logo_w_1280_h_329.png"/>
+  </programme>
+  <programme channel="TraceToca.fr" start="20261224080000 +0100" stop="20261224110000 +0100">
+    <title lang="fr">Playlist</title>
+    <desc lang="fr">100% musique, 100% clips.</desc>
+    <category lang="fr">Divers / Clips</category>
   </programme>
   <programme channel="TraceToca.fr" start="20261224100000 +0100" stop="20261224120000 +0100">
     <title lang="fr">STREAM IT</title>
@@ -114963,17 +115170,47 @@ Réalisation : Patrick Léger (Suisse, 2024)</desc>
     <episode-num>0.1632.</episode-num>
     <icon src="https://filesapp.trace.tv/files/images/source/Trace_TV_Logo_w_1280_h_329.png"/>
   </programme>
+  <programme channel="TraceToca.fr" start="20261224110000 +0100" stop="20261224114000 +0100">
+    <title lang="fr">Hit 10</title>
+    <desc lang="fr">Hit 10, une émission référence qui permet de rester dans la tendance en suivant un classement quotidien des dix tubes les plus écoutés du moment.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="TraceToca.fr" start="20261224114000 +0100" stop="20261224120000 +0100">
+    <title lang="fr">Playlist</title>
+    <desc lang="fr">100% musique, 100% clips.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="TraceToca.fr" start="20261224120000 +0100" stop="20261224124000 +0100">
+    <title lang="fr">Best Cabo Verde 10</title>
+    <desc lang="fr">Les 10 plus grands hits capverdiens du moment sur Trace Toca.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
   <programme channel="TraceToca.fr" start="20261224120000 +0100" stop="20261224130000 +0100">
     <title lang="fr">HITS GLOBAIS</title>
     <desc lang="fr">HITS GLOBAIS</desc>
     <episode-num>0.402.</episode-num>
     <icon src="https://filesapp.trace.tv/files/images/source/Trace_TV_Logo_w_1280_h_329.png"/>
   </programme>
+  <programme channel="TraceToca.fr" start="20261224124000 +0100" stop="20261224130000 +0100">
+    <title lang="fr">Playlist</title>
+    <desc lang="fr">100% musique, 100% clips.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="TraceToca.fr" start="20261224130000 +0100" stop="20261224134500 +0100">
+    <title lang="fr">Top 10 Hip Hop</title>
+    <desc lang="fr">Le classement quotidien des 10 meilleurs titres hip hop us et fr du moment, uniquement sur TRACE Urban.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
   <programme channel="TraceToca.fr" start="20261224130000 +0100" stop="20261224140000 +0100">
     <title lang="fr">NEW</title>
     <desc lang="fr">La seule émission d'information à 100 % avec des vidéos très fraîches.</desc>
     <episode-num>0.1631.</episode-num>
     <icon src="https://filesapp.trace.tv/files/images/source/Trace_TV_Logo_w_1280_h_329.png"/>
+  </programme>
+  <programme channel="TraceToca.fr" start="20261224134500 +0100" stop="20261224181500 +0100">
+    <title lang="fr">Playlist</title>
+    <desc lang="fr">100% musique, 100% clips.</desc>
+    <category lang="fr">Divers / Clips</category>
   </programme>
   <programme channel="TraceToca.fr" start="20261224140000 +0100" stop="20261224150000 +0100">
     <title lang="fr">HIT 10</title>
@@ -114999,11 +115236,46 @@ Réalisation : Patrick Léger (Suisse, 2024)</desc>
     <episode-num>0.1959.</episode-num>
     <icon src="https://filesapp.trace.tv/files/images/source/Trace_TV_Logo_w_1280_h_329.png"/>
   </programme>
+  <programme channel="TraceToca.fr" start="20261224181500 +0100" stop="20261224185500 +0100">
+    <title lang="fr">Hit 10</title>
+    <desc lang="fr">Hit 10, une émission référence qui permet de rester dans la tendance en suivant un classement quotidien des dix tubes les plus écoutés du moment.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="TraceToca.fr" start="20261224185500 +0100" stop="20261224190000 +0100">
+    <title lang="fr">Playlist</title>
+    <desc lang="fr">100% musique, 100% clips.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="TraceToca.fr" start="20261224190000 +0100" stop="20261224195600 +0100">
+    <title lang="fr">Hits and Lyrics</title>
+    <desc lang="fr">Pour passer un bon moment, il suffit de se brancher sur la chaîne, et apprendre des chansons pendant une heure avec le meilleur des clips sous-titrés.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="TraceToca.fr" start="20261224195600 +0100" stop="20261224200000 +0100">
+    <title lang="fr">Playlist</title>
+    <desc lang="fr">100% musique, 100% clips.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="TraceToca.fr" start="20261224200000 +0100" stop="20261224204000 +0100">
+    <title lang="fr">Best K-Ribbean 10</title>
+    <desc lang="fr">Tout de suite, Zouk, Soca, Kompa, dans K-Ribbean 10, le classement officiel des hits de la Caraïbes sur Trace Urban.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
   <programme channel="TraceToca.fr" start="20261224200000 +0100" stop="20261224210000 +0100">
     <title lang="fr">FOCUS</title>
     <desc lang="fr">Focus est le programme à ne pas manquer ! Des chansons d'amour aux chansons les plus chaudes et les plus jouées. Trace Toca consacre 60 minutes aux plus grands succès de votre artiste préféré ou aux chansons les plus populaires.</desc>
     <episode-num>0.1870.</episode-num>
     <icon src="https://filesapp.trace.tv/files/images/source/Trace_TV_Logo_w_1280_h_329.png"/>
+  </programme>
+  <programme channel="TraceToca.fr" start="20261224204000 +0100" stop="20261224210000 +0100">
+    <title lang="fr">Playlist</title>
+    <desc lang="fr">100% musique, 100% clips.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="TraceToca.fr" start="20261224210000 +0100" stop="20261224214500 +0100">
+    <title lang="fr">Top 10 funana</title>
+    <desc lang="fr">Top 10 Funana, une sélection des meilleurs hits funana de la semaine. </desc>
+    <category lang="fr">Divers / Clips</category>
   </programme>
   <programme channel="TraceToca.fr" start="20261224210000 +0100" stop="20261224220000 +0100">
     <title lang="fr">LUSO VIBES</title>
@@ -115011,17 +115283,32 @@ Réalisation : Patrick Léger (Suisse, 2024)</desc>
     <episode-num>0.2656.</episode-num>
     <icon src="https://filesapp.trace.tv/files/images/source/Trace_TV_Logo_w_1280_h_329.png"/>
   </programme>
+  <programme channel="TraceToca.fr" start="20261224214500 +0100" stop="20261224230000 +0100">
+    <title lang="fr">Playlist</title>
+    <desc lang="fr">100% musique, 100% clips.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
   <programme channel="TraceToca.fr" start="20261224220000 +0100" stop="20261224230000 +0100">
     <title lang="fr">NOVA GERAÇÃO</title>
     <desc lang="fr">NOUVELLE GÉNÉRATION La liste de lecture où vous pouvez trouver de nouveaux artistes</desc>
     <episode-num>0.1402.</episode-num>
     <icon src="https://filesapp.trace.tv/files/images/source/Trace_TV_Logo_w_1280_h_329.png"/>
   </programme>
+  <programme channel="TraceToca.fr" start="20261224230000 +0100" stop="20261224235600 +0100">
+    <title lang="fr">New Trace TV</title>
+    <desc lang="fr">"New", l'émission qui, pendant une heure, propose de faire découvrir les nouveaux clips des artistes les plus en vogue avant tout le monde.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
   <programme channel="TraceToca.fr" start="20261224230000 +0100" stop="20261225010000 +0100">
     <title lang="fr">LUSO VIBES</title>
     <desc lang="fr">Luso Vibes, des tubes lusophones pour dynamiser votre journée</desc>
     <episode-num>0.1960.</episode-num>
     <icon src="https://filesapp.trace.tv/files/images/source/Trace_TV_Logo_w_1280_h_329.png"/>
+  </programme>
+  <programme channel="TraceToca.fr" start="20261224235600 +0100" stop="20261225070000 +0100">
+    <title lang="fr">Playlist</title>
+    <desc lang="fr">100% musique, 100% clips.</desc>
+    <category lang="fr">Divers / Clips</category>
   </programme>
   <programme channel="TraceTropical.fr" start="20261224010000 +0100" stop="20261224060000 +0100">
     <title lang="fr">Night session</title>
@@ -120749,8 +121036,8 @@ De la famille qui organise des fêtes foraines depuis 5 générations, au couron
     <category lang="fr">Magazine sportif / Multisports</category>
   </programme>
   <programme channel="beINSPORTS3.fr" start="20261224104500 +0100" stop="20261224123000 +0100">
-    <title lang="fr">Handball : Euro féminin</title>
-    <desc lang="fr">La finale de l'Euro féminin de handball 2026 se déroule à la Spodek Arena de Katowice, en Pologne. Les Norvégiennes sont les tenantes du titre.</desc>
+    <title lang="fr">Handball : Euro féminin - France / Allemagne</title>
+    <desc lang="fr">La finale de l'Euro féminin de handball 2026 se déroule à la Spodek Arena de Katowice, en Pologne, et oppose l'équipe de France à l'Allemagne. Après avoir vaincu la Norvège, triple tenante du titre et grande favorite de la compétition, les Bleues vont tenter de prendre le dessus sur leurs homologues allemandes et ainsi remporter leur second titre dans la compétition après celui glané en 2018.</desc>
     <category lang="fr">Emission sportive / Handball</category>
   </programme>
   <programme channel="beINSPORTS3.fr" start="20261224123000 +0100" stop="20261224143000 +0100">
@@ -127519,7 +127806,7 @@ De la famille qui organise des fêtes foraines depuis 5 générations, au couron
   </programme>
   <programme channel="oqee.1127" start="20261224111000 +0100" stop="20261224111200 +0100">
     <title lang="fr">Tempo Giusto</title>
-    <desc lang="fr">Tempo Giusto is a playful introduction to the understanding of the concept of time. The always cheerful Lola tells the time and together with the great storyteller Henry, they show us what kids do at different parts of the day.</desc>
+    <desc lang="fr">Learning about time can be hard, but Tempo Giusto makes it so much fun. Go on an adventure with Henry and Lola as they introduce you to the basics concepts of time, help you develop your pre-math skills and teach you about the sequencing of events. Lola uses her love of numbers to tell the time whilst Henry uses his amazing storytelling skills to show us what kids get up to at different times of the day.</desc>
     <category lang="fr">Divers / Emission jeunesse</category>
   </programme>
   <programme channel="oqee.1127" start="20261224111200 +0100" stop="20261224111400 +0100">
@@ -127844,7 +128131,7 @@ De la famille qui organise des fêtes foraines depuis 5 générations, au couron
   </programme>
   <programme channel="oqee.1127" start="20261224140800 +0100" stop="20261224141000 +0100">
     <title lang="fr">Tempo Giusto</title>
-    <desc lang="fr">Tempo Giusto is a playful introduction to the understanding of the concept of time. The always cheerful Lola tells the time and together with the great storyteller Henry, they show us what kids do at different parts of the day.</desc>
+    <desc lang="fr">Learning about time can be hard, but Tempo Giusto makes it so much fun. Go on an adventure with Henry and Lola as they introduce you to the basics concepts of time, help you develop your pre-math skills and teach you about the sequencing of events. Lola uses her love of numbers to tell the time whilst Henry uses his amazing storytelling skills to show us what kids get up to at different times of the day.</desc>
     <category lang="fr">Divers / Emission jeunesse</category>
   </programme>
   <programme channel="oqee.1127" start="20261224141000 +0100" stop="20261224141300 +0100">
@@ -127949,12 +128236,12 @@ De la famille qui organise des fêtes foraines depuis 5 générations, au couron
   </programme>
   <programme channel="oqee.1127" start="20261224150300 +0100" stop="20261224150500 +0100">
     <title lang="fr">Tempo Giusto</title>
-    <desc lang="fr">Tempo Giusto is a playful introduction to the understanding of the concept of time. The always cheerful Lola tells the time and together with the great storyteller Henry, they show us what kids do at different parts of the day.</desc>
+    <desc lang="fr">Learning about time can be hard, but Tempo Giusto makes it so much fun. Go on an adventure with Henry and Lola as they introduce you to the basics concepts of time, help you develop your pre-math skills and teach you about the sequencing of events. Lola uses her love of numbers to tell the time whilst Henry uses his amazing storytelling skills to show us what kids get up to at different times of the day.</desc>
     <category lang="fr">Divers / Emission jeunesse</category>
   </programme>
   <programme channel="oqee.1127" start="20261224150800 +0100" stop="20261224151000 +0100">
     <title lang="fr">Tempo Giusto</title>
-    <desc lang="fr">Tempo Giusto is a playful introduction to the understanding of the concept of time. The always cheerful Lola tells the time and together with the great storyteller Henry, they show us what kids do at different parts of the day.</desc>
+    <desc lang="fr">Learning about time can be hard, but Tempo Giusto makes it so much fun. Go on an adventure with Henry and Lola as they introduce you to the basics concepts of time, help you develop your pre-math skills and teach you about the sequencing of events. Lola uses her love of numbers to tell the time whilst Henry uses his amazing storytelling skills to show us what kids get up to at different times of the day.</desc>
     <category lang="fr">Divers / Emission jeunesse</category>
   </programme>
   <programme channel="oqee.1127" start="20261224151000 +0100" stop="20261224151300 +0100">
@@ -128519,7 +128806,7 @@ De la famille qui organise des fêtes foraines depuis 5 générations, au couron
   </programme>
   <programme channel="oqee.1127" start="20261224200500 +0100" stop="20261224200700 +0100">
     <title lang="fr">Tempo Giusto</title>
-    <desc lang="fr">Tempo Giusto is a playful introduction to the understanding of the concept of time. The always cheerful Lola tells the time and together with the great storyteller Henry, they show us what kids do at different parts of the day.</desc>
+    <desc lang="fr">Learning about time can be hard, but Tempo Giusto makes it so much fun. Go on an adventure with Henry and Lola as they introduce you to the basics concepts of time, help you develop your pre-math skills and teach you about the sequencing of events. Lola uses her love of numbers to tell the time whilst Henry uses his amazing storytelling skills to show us what kids get up to at different times of the day.</desc>
     <category lang="fr">Divers / Emission jeunesse</category>
   </programme>
   <programme channel="oqee.1127" start="20261224200700 +0100" stop="20261224201100 +0100">
@@ -128829,7 +129116,7 @@ De la famille qui organise des fêtes foraines depuis 5 générations, au couron
   </programme>
   <programme channel="oqee.1127" start="20261224230600 +0100" stop="20261224230800 +0100">
     <title lang="fr">Tempo Giusto</title>
-    <desc lang="fr">Tempo Giusto is a playful introduction to the understanding of the concept of time. The always cheerful Lola tells the time and together with the great storyteller Henry, they show us what kids do at different parts of the day.</desc>
+    <desc lang="fr">Learning about time can be hard, but Tempo Giusto makes it so much fun. Go on an adventure with Henry and Lola as they introduce you to the basics concepts of time, help you develop your pre-math skills and teach you about the sequencing of events. Lola uses her love of numbers to tell the time whilst Henry uses his amazing storytelling skills to show us what kids get up to at different times of the day.</desc>
     <category lang="fr">Divers / Emission jeunesse</category>
   </programme>
   <programme channel="oqee.1127" start="20261224230800 +0100" stop="20261224230900 +0100">
@@ -128960,6 +129247,126 @@ De la famille qui organise des fêtes foraines depuis 5 générations, au couron
   <programme channel="oqee.1131" start="20261224055000 +0100" stop="20261224060000 +0100">
     <title lang="fr">Night Board</title>
     <category lang="fr">Série / Série pornographique</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224000000 +0100" stop="20261224010000 +0100">
+    <title lang="fr">Ultra Mix</title>
+    <desc lang="fr">Musical entertainment providing an array of genres combined to provide that ultra mix of musical emotion.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224010000 +0100" stop="20261224020000 +0100">
+    <title lang="fr">DJ Mixes</title>
+    <desc lang="fr">DJ Mixes performed at live events - clubbing music sets</desc>
+    <category lang="fr">Divers / Emission musicale</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224020000 +0100" stop="20261224030000 +0100">
+    <title lang="fr">Nite Sides</title>
+    <desc lang="fr">Take a walk on the wild side and check out our special playlist featuring a mix of the hottest regular and restricted videos. Stay tuned and enjoy!</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224030000 +0100" stop="20261224040000 +0100">
+    <title lang="fr">Nite Sides</title>
+    <desc lang="fr">Take a walk on the wild side and check out our special playlist featuring a mix of the hottest regular and restricted videos. Stay tuned and enjoy!</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224040000 +0100" stop="20261224050000 +0100">
+    <title lang="fr">Nite Sides</title>
+    <desc lang="fr">Take a walk on the wild side and check out our special playlist featuring a mix of the hottest regular and restricted videos. Stay tuned and enjoy!</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224050000 +0100" stop="20261224060000 +0100">
+    <title lang="fr">DJ Mixes</title>
+    <desc lang="fr">DJ Mixes performed at live events - clubbing music sets</desc>
+    <category lang="fr">Divers / Emission musicale</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224060000 +0100" stop="20261224070000 +0100">
+    <title lang="fr">Morning Spin</title>
+    <desc lang="fr">Start your morning in the best way, listen to some nice, easy, bright, positive energy music.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224070000 +0100" stop="20261224080000 +0100">
+    <title lang="fr">Morning Spin</title>
+    <desc lang="fr">Start your morning in the best way, listen to some nice, easy, bright, positive energy music.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224080000 +0100" stop="20261224090000 +0100">
+    <title lang="fr">Morning Spin</title>
+    <desc lang="fr">Start your morning in the best way, listen to some nice, easy, bright, positive energy music.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224090000 +0100" stop="20261224100000 +0100">
+    <title lang="fr">DJ Mixes</title>
+    <desc lang="fr">DJ Mixes performed at live events - clubbing music sets</desc>
+    <category lang="fr">Divers / Emission musicale</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224100000 +0100" stop="20261224110000 +0100">
+    <title lang="fr">Artist Breakout</title>
+    <desc lang="fr">A programme featuring the best of pop music, with fun playlists full of trending hits that will keep the party going all day long. Stay tuned and enjoy!</desc>
+    <category lang="fr">Divers / Variétés</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224110000 +0100" stop="20261224120000 +0100">
+    <title lang="fr">Fresh Out the Box</title>
+    <desc lang="fr">Mix of LIVE performed videos</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224120000 +0100" stop="20261224130000 +0100">
+    <title lang="fr">Ultra Mix</title>
+    <desc lang="fr">Musical entertainment providing an array of genres combined to provide that ultra mix of musical emotion.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224130000 +0100" stop="20261224140000 +0100">
+    <title lang="fr">DJ Mixes</title>
+    <desc lang="fr">DJ Mixes performed at live events - clubbing music sets</desc>
+    <category lang="fr">Divers / Emission musicale</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224140000 +0100" stop="20261224150000 +0100">
+    <title lang="fr">Electric Jam</title>
+    <desc lang="fr">Mix of playlist and electronic vids</desc>
+    <category lang="fr">Divers / Emission musicale</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224150000 +0100" stop="20261224160000 +0100">
+    <title lang="fr">Street Buzz</title>
+    <desc lang="fr">Mix of playlist and hip hop and rap connected vids</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224160000 +0100" stop="20261224170000 +0100">
+    <title lang="fr">Ultra Mix</title>
+    <desc lang="fr">Musical entertainment providing an array of genres combined to provide that ultra mix of musical emotion.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224170000 +0100" stop="20261224180000 +0100">
+    <title lang="fr">DJ Mixes</title>
+    <desc lang="fr">DJ Mixes performed at live events - clubbing music sets</desc>
+    <category lang="fr">Divers / Emission musicale</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224180000 +0100" stop="20261224190000 +0100">
+    <title lang="fr">Artist Breakout</title>
+    <desc lang="fr">A programme featuring the best of pop music, with fun playlists full of trending hits that will keep the party going all day long. Stay tuned and enjoy!</desc>
+    <category lang="fr">Divers / Variétés</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224190000 +0100" stop="20261224200000 +0100">
+    <title lang="fr">Ultra Mix</title>
+    <desc lang="fr">Musical entertainment providing an array of genres combined to provide that ultra mix of musical emotion.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224200000 +0100" stop="20261224210000 +0100">
+    <title lang="fr">Fresh Out the Box</title>
+    <desc lang="fr">Mix of LIVE performed videos</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224210000 +0100" stop="20261224220000 +0100">
+    <title lang="fr">DJ Mixes</title>
+    <desc lang="fr">DJ Mixes performed at live events - clubbing music sets</desc>
+    <category lang="fr">Divers / Emission musicale</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224220000 +0100" stop="20261224230000 +0100">
+    <title lang="fr">Bounce &amp; Fun</title>
+    <desc lang="fr">Join us for a party like no other and have fun with our special mix of bouncy pop videos that will make you want to hit the dance floor. Stay tuned and find out what's up next on our playlist of the hottest hits around. </desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="oqee.1132" start="20261224230000 +0100" stop="20261225000000 +0100">
+    <title lang="fr">Flow</title>
+    <desc lang="fr">Easy and slow mix - down tempo, electro, ballads e.t.c</desc>
+    <category lang="fr">Divers / Clips</category>
   </programme>
   <programme channel="oqee.1133" start="20261224030000 +0100" stop="20261224035000 +0100">
     <title lang="fr">Fighting Rookies</title>
@@ -136819,6 +137226,22 @@ Ce document a enquêté sur le quotidien des riverains et des forces de l'ordre 
     <desc lang="fr">Une découverte de la plus grande collection de films de mode ! Choisissez parmi des centaines de films de mode de vos créateurs et maisons préférés.</desc>
     <category lang="fr">Divers / Divertissement</category>
   </programme>
+  <programme channel="oqee.1373" start="20261224010444 +0100" stop="20261224025408 +0100">
+    <title lang="fr">Feedback</title>
+    <desc lang="fr">Jarvis, animateur radio vedette, voit son émission virer au cauchemar quand deux hommes armés prennent le studio en otage. Leur but : révéler un scandale qui pourrait détruire sa carrière. Contraint de suivre leur script, Jarvis plonge dans une nuit sans retour.</desc>
+  </programme>
+  <programme channel="oqee.1373" start="20261224025409 +0100" stop="20261224051214 +0100">
+    <title lang="fr">The Sacrifice</title>
+    <desc lang="fr">Des soldats affrontent l’enfer pour sauver leur patrie.</desc>
+  </programme>
+  <programme channel="oqee.1373" start="20261224051215 +0100" stop="20261224065442 +0100">
+    <title lang="fr">L'étranger</title>
+    <desc lang="fr">Lex Walker apprend que sa fille est morte. Se rendant à Los Angeles pour identifier le corps, il découvre que ce dernier n'est pas celui de sa fille ; il décide alors de mener son enquête.</desc>
+  </programme>
+  <programme channel="oqee.1373" start="20261224065443 +0100" stop="20261224083654 +0100">
+    <title lang="fr">Empire State</title>
+    <desc lang="fr">L'histoire vraie d'un braquage de fourgons blindés survenu à New York en 1982, et considéré, à l'époque, comme le plus important de toute l'histoire des États-Unis.</desc>
+  </programme>
   <programme channel="oqee.1375" start="20261224002230 +0100" stop="20261224022057 +0100">
     <title lang="fr">Juste Pour Rire - S01E06</title>
     <desc lang="fr">Franck Dubosc et Stéphane Rousseau ont carte blanche : choix des artistes, mise en scène, écriture, enchaînement des numéros… Résultat : un spectacle à leur image, brillant, rythmé, déjanté. Avec, entre autres, Florence Foresti, Patrick Timsit, Anthony Kavanagh, Elie Semoun, et d'autres encore...</desc>
@@ -137040,6 +137463,78 @@ Le magnifique biopic de la plus grande icone gay de l'histoire portugaise !</des
     <title lang="fr">Ed Henry the Big Take</title>
     <desc lang="fr">Ed Henry offers his common-sense take on the news, helping viewers better understand the deeper details behind today's stories.</desc>
     <category lang="fr">Magazine / Magazine politique</category>
+  </programme>
+  <programme channel="oqee.1385" start="20261224015811 +0100" stop="20261224040215 +0100">
+    <title lang="fr">Six bullets</title>
+    <desc lang="fr">Ils ont kidnappé sa fille mais ils vont le regretter : champion de combat libre, Andrew Fayden cherche désespérément à retrouver sa fille enlevée par un réseau moldave dirigé par un certain Vlad.</desc>
+  </programme>
+  <programme channel="oqee.1385" start="20261224040216 +0100" stop="20261224060027 +0100">
+    <title lang="fr">Quelqu'un Que J'ai Bien Connu</title>
+    <desc lang="fr">Lors d'un voyage dans sa ville natale, Ally (Alison Brie), une bourreau de travail, passe une nuit tourbillonnante avec son ex-petit ami Sean (Jay Ellis), ce qui l'amène à remettre en question tous les choix qu'elle a faits et la personne qu'elle est devenue.</desc>
+  </programme>
+  <programme channel="oqee.1385" start="20261224060028 +0100" stop="20261224081002 +0100">
+    <title lang="fr">Haute couture</title>
+    <desc lang="fr">Alors qu'elle est encore une enfant, Tilly quitte l'Australie profonde à la poursuite de sa passion: la mode. Vingt ans plus tard, après avoir voyagé aux quatre coins du monde, elle revient dans sa ville natale. Les choses ont depuis bien changé ...</desc>
+  </programme>
+  <programme channel="oqee.1386" start="20261224013732 +0100" stop="20261224032316 +0100">
+    <title lang="fr">Teeth</title>
+    <desc lang="fr">Une adolescente dotée d'une étrange mutation corporelle commence à réaliser qu'elle peut l'utiliser à son avantage après une rencontre effrayante avec un garçon de l'école.</desc>
+  </programme>
+  <programme channel="oqee.1386" start="20261224032317 +0100" stop="20261224045820 +0100">
+    <title lang="fr">The Walking Deceased</title>
+    <desc lang="fr">Un mois après l'apocalypse zombie, un groupe de survivants cherche un endroit où se réfugier.</desc>
+  </programme>
+  <programme channel="oqee.1386" start="20261224045821 +0100" stop="20261224070022 +0100">
+    <title lang="fr">Une famille sur le ring</title>
+    <desc lang="fr">L’ancien catcheur Ricky et sa femme Julia vivent de leurs représentations avec leurs enfants, Saraya et Zak. Lorsque le frère et la sœur ont l’opportunité de passer des auditions pour la WWE, ils apprennent que devenir une Superstar WWE est bien plus exigeant qu’ils ne l’auraient imaginé.</desc>
+  </programme>
+  <programme channel="oqee.1387" start="20261224010900 +0100" stop="20261224025353 +0100">
+    <title lang="fr">Dixieland</title>
+    <desc lang="fr">Un jeune homme récemment sorti de prison, malchanceux et imprévisible, et une jeune fille séduisante et issue d’une famille déséquilibrée, se retrouvent entraînés dans une spirale criminelle alors qu’ils essaient de fuir leur petite ville sans avenir à la recherche d’une vie meilleure.</desc>
+  </programme>
+  <programme channel="oqee.1387" start="20261224025354 +0100" stop="20261224043214 +0100">
+    <title lang="fr">Permanent Midnight</title>
+    <desc lang="fr">Basé sur l'autobiographie acclamée du même nom, PERMANENT MIDNIGHT met en vedette Ben Stiller et Elizabeth Hurley dans cette histoire passionnante sur un écrivain de télévision chaud qui apprend de première main le côté sombre du succès à Hollywood.</desc>
+  </programme>
+  <programme channel="oqee.1387" start="20261224043215 +0100" stop="20261224061508 +0100">
+    <title lang="fr">Love, Romance &amp; Chocolate</title>
+    <desc lang="fr">Emma et le chocolatier Luc concourent pour le titre de Chocolatier Rayal de Belgique. La beauté et le romantisme de Bruges inspirent des combinaisons de chocolats uniques, mais gagneront-t-ils sans qu'ils y perdent leur cœur ?</desc>
+  </programme>
+  <programme channel="oqee.1387" start="20261224061509 +0100" stop="20261224080259 +0100">
+    <title lang="fr">For Love or Money</title>
+    <desc lang="fr">Mark a une vie de rêve : il est sur le point de devenir multimillionnaire et d’épouser son amour de jeunesse, Connie. Mais les choses ne sont parfaites qu’en surface : Mark découvre par hasard que Connie ne l’aime pas et compte juste voler sa fortune une fois le mariage prononcé.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261224004735 +0100" stop="20261224023647 +0100">
+    <title lang="fr">Une femme d'honneur</title>
+    <desc lang="fr">Animatrice radio, Lisa reçoit depuis quelques temps des appels d'un homme menaçant qui parle de la tuer. Furieuse de ces appels, Lisa passe ses nerfs sur son assistante. Un soir, elle prend un taxi et se fait déposer sur une place déserte au beau milieu de la nuit.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261224023648 +0100" stop="20261224033050 +0100">
+    <title lang="fr">Cold Blood</title>
+    <desc lang="fr">Le corps nu de Nicola Parsons est retrouvé bâillonné et ligoté dans un jardin d'enfants abandonné à Plymouth, en Angleterre. Des coups de couteau ont été portés à sa poitrine, un tissu a été noué autour de son cou et l'autopsie confirme que la jeune femme de 18 ans a été violée.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261224033051 +0100" stop="20261224042455 +0100">
+    <title lang="fr">Cold Blood</title>
+    <desc lang="fr">Le corps nu de Nicola Parsons est retrouvé bâillonné et ligoté dans un jardin d'enfants abandonné à Plymouth, en Angleterre. Des coups de couteau ont été portés à sa poitrine, un tissu a été noué autour de son cou et l'autopsie confirme que la jeune femme de 18 ans a été violée.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261224042456 +0100" stop="20261224051900 +0100">
+    <title lang="fr">Cold Blood</title>
+    <desc lang="fr">Le corps nu de Nicola Parsons est retrouvé bâillonné et ligoté dans un jardin d'enfants abandonné à Plymouth, en Angleterre. Des coups de couteau ont été portés à sa poitrine, un tissu a été noué autour de son cou et l'autopsie confirme que la jeune femme de 18 ans a été violée.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261224051901 +0100" stop="20261224054536 +0100">
+    <title lang="fr">Bizarre Murders</title>
+    <desc lang="fr">Après une histoire d'amour fulgurante, une quadragénaire de San Francisco se retrouve mariée à l'homme de ses rêves. Mais elle se retrouve bientôt hospitalisée pour une maladie mystérieuse et son conte de fées se transforme en un étrange meurtre mystérieux.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261224054537 +0100" stop="20261224061221 +0100">
+    <title lang="fr">Bizarre Murders</title>
+    <desc lang="fr">Après une histoire d'amour fulgurante, une quadragénaire de San Francisco se retrouve mariée à l'homme de ses rêves. Mais elle se retrouve bientôt hospitalisée pour une maladie mystérieuse et son conte de fées se transforme en un étrange meurtre mystérieux.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261224061222 +0100" stop="20261224063905 +0100">
+    <title lang="fr">Bizarre Murders</title>
+    <desc lang="fr">Après une histoire d'amour fulgurante, une quadragénaire de San Francisco se retrouve mariée à l'homme de ses rêves. Mais elle se retrouve bientôt hospitalisée pour une maladie mystérieuse et son conte de fées se transforme en un étrange meurtre mystérieux.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261224063906 +0100" stop="20261224071110 +0100">
+    <title lang="fr">Expert Witness</title>
+    <desc lang="fr">Dans ce programme : lorsque des restes humains en décomposition sont découverts dans un champ du Hertfordshire, c'est l'intuition d'un policier et un expert diligent qui aident à attraper les tueurs.</desc>
   </programme>
   <programme channel="oqee.1389" start="20261224004600 +0100" stop="20261224005200 +0100">
     <title lang="fr">Irregular Verbs</title>
@@ -156975,15 +157470,30 @@ Le magnifique biopic de la plus grande icone gay de l'histoire portugaise !</des
     <desc lang="fr">Nachdem es im April 1986 im ukrainischen Tschernobyl zu einem Reaktorunglück gekommen war, ging in ganz Europa radioaktiver Niederschlag herunter. Um einer weiteren Verbreitung der radioaktiven Verseuchung entgegenzuwirken, errichtete man einen Schutzmantel aus Beton um die Ruine des Atomkraftwerkes. Diese Schutzhülle droht nun aber zu zerfallen. Ein internationales Team aus Spezialisten muss durch die Errichtung eines Sarkophagd den Austritt der Strahlung verhindern.</desc>
     <category lang="fr">Documentaire / Documentaire sciences et technique</category>
   </programme>
+  <programme channel="oqee.56" start="20261224005000 +0100" stop="20261224013000 +0100">
+    <title lang="fr">Der Sarkophag - Die neue Schutzhülle für Tschernobyl</title>
+    <desc lang="fr">Nachdem es im April 1986 im ukrainischen Tschernobyl zu einem Reaktorunglück gekommen war, ging in ganz Europa radioaktiver Niederschlag herunter. Um einer weiteren Verbreitung der radioaktiven Verseuchung entgegenzuwirken, errichtete man einen Schutzmantel aus Beton um die Ruine des Atomkraftwerkes. Diese Schutzhülle droht nun aber zu zerfallen. Ein internationales Team aus Spezialisten muss durch die Errichtung eines Sarkophagd den Austritt der Strahlung verhindern.</desc>
+    <category lang="fr">Documentaire / Documentaire sciences et technique</category>
+  </programme>
   <programme channel="oqee.56" start="20261224013000 +0100" stop="20261224021500 +0100">
     <title lang="fr">East Harbour Heroes - S01E07</title>
     <desc lang="fr">Eine historische Kältewelle hält Neufundland fest im Griff. Während Kapitän Paul Dalton einen Öltanker durch vereiste Gewässer zu einem Kraftwerk begleitet, bangen Fischer um einen rechtzeitigen Start der Krabbensaison. Im Hafen von St. John's kämpft die Hafencrew gegen Packeis und Schneestürme, während Spezialisten aus der Luft Gefahren durch Eisberge überwachen. Zwischen zugefrorenen Häfen und extremen Wetterbedingungen wird jeder Einsatz zum Wettlauf gegen die Kräfte der Natur.</desc>
+    <category lang="fr">Documentaire / Documentaire aventures</category>
+  </programme>
+  <programme channel="oqee.56" start="20261224021500 +0100" stop="20261224025500 +0100">
+    <title lang="fr">East Harbour Heroes - S01E08</title>
+    <desc lang="fr">In Neufundlands Häfen ist Präzision gefragt: Ein fast zwölf Tonnen schwerer Kranausleger muss millimetergenau zurück auf das Such- und Rettungsschiff "Ann Harvey". Während Bootsbauer Shawn Pike einen Hochseekutter in aufwendiger Handarbeit entstehen lässt, hievt Kranführer Blaine Carew 17 Fischerboote zurück ins Wasser. Für die Familie Power beginnt derweil die erste volle Krabbensaison mit der millionenschweren "Powerful Sound". Wird sich die große Investition auszahlen?</desc>
     <category lang="fr">Documentaire / Documentaire aventures</category>
   </programme>
   <programme channel="oqee.56" start="20261224021500 +0100" stop="20261224030000 +0100">
     <title lang="fr">East Harbour Heroes - S01E08</title>
     <desc lang="fr">In Neufundlands Häfen ist Präzision gefragt: Ein fast zwölf Tonnen schwerer Kranausleger muss millimetergenau zurück auf das Such- und Rettungsschiff "Ann Harvey". Während Bootsbauer Shawn Pike einen Hochseekutter in aufwendiger Handarbeit entstehen lässt, hievt Kranführer Blaine Carew 17 Fischerboote zurück ins Wasser. Für die Familie Power beginnt derweil die erste volle Krabbensaison mit der millionenschweren "Powerful Sound". Wird sich die große Investition auszahlen?</desc>
     <category lang="fr">Documentaire / Documentaire aventures</category>
+  </programme>
+  <programme channel="oqee.56" start="20261224025500 +0100" stop="20261224035000 +0100">
+    <title lang="fr">Seenotretter gegen Sturm und Wellen - Die letzte Fahrt der Jan Heweliusz</title>
+    <desc lang="fr">Auf dem Grund der Ostsee liegt ein gefährliches Erbe vergangener Kriege: Millionen Tonnen alter Munition, darunter Minen, Bomben und Torpedos, rosten seit Jahrzehnten vor sich hin. Nach dem Zweiten Weltkrieg wurden große Mengen an Kampfmitteln im Meer versenkt – heute setzen die korrodierenden Sprengkörper zunehmend giftige Stoffe frei und stellen eine wachsende Gefahr für Umwelt, Schifffahrt und Fischerei dar. Um diese Altlasten zu beseitigen, haben Experten ein weltweit einzigartiges Bergungsprojekt gestartet.</desc>
+    <category lang="fr">Documentaire / Documentaire sciences et technique</category>
   </programme>
   <programme channel="oqee.56" start="20261224030000 +0100" stop="20261224034500 +0100">
     <title lang="fr">Seenotretter gegen Sturm und Wellen - Die letzte Fahrt der Jan Heweliusz</title>
@@ -156995,7 +157505,17 @@ Le magnifique biopic de la plus grande icone gay de l'histoire portugaise !</des
     <desc lang="fr">Unter Wasser gelten extreme Bedingungen: Dunkelheit, Kälte, Orientierungslosigkeit und hoher Druck machen jeden Tauchgang zur Herausforderung. Die Reportage taucht in die Welt der Taucher ein und begleitet Anfänger bei ihren ersten Versuchen ebenso wie erfahrene Rettungs- und Industrietaucher. Sie zeigt, wie Menschen lernen, unter Wasser sicher zu arbeiten und selbst unter extremen Bedingungen zu bestehen.</desc>
     <category lang="fr">Documentaire / Documentaire société</category>
   </programme>
+  <programme channel="oqee.56" start="20261224035000 +0100" stop="20261224044000 +0100">
+    <title lang="fr">Ausbildung Spezialtaucher</title>
+    <desc lang="fr">Unter Wasser gelten extreme Bedingungen: Dunkelheit, Kälte, Orientierungslosigkeit und hoher Druck machen jeden Tauchgang zur Herausforderung. Die Reportage taucht in die Welt der Taucher ein und begleitet Anfänger bei ihren ersten Versuchen ebenso wie erfahrene Rettungs- und Industrietaucher. Sie zeigt, wie Menschen lernen, unter Wasser sicher zu arbeiten und selbst unter extremen Bedingungen zu bestehen.</desc>
+    <category lang="fr">Documentaire / Documentaire sport</category>
+  </programme>
   <programme channel="oqee.56" start="20261224043000 +0100" stop="20261224051500 +0100">
+    <title lang="fr">Why Ships Crash</title>
+    <desc lang="fr">Am 23. März 2021 bohrt sich eines der größten Containerschiffe der Welt in das sandige Ufer des Suezkanals. Fast eine Woche lang blockiert die "Ever Given" die vielbefahrene Handelsroute in Ägypten. Nie zuvor ist ein Frachter dieser Größe so auf Grund gelaufen, dass es zu einer vergleichbaren globalen Lieferkrise gekommen wäre. Die Reportage rekonstruiert die Ereignisse rund um die Havarie und beleuchtet die Auswirkungen auf den internationalen Welthandel sowie die Abhängigkeit moderner Lieferketten von wenigen zentralen Engpässen.</desc>
+    <category lang="fr">Documentaire / Documentaire société</category>
+  </programme>
+  <programme channel="oqee.56" start="20261224044000 +0100" stop="20261224052500 +0100">
     <title lang="fr">Why Ships Crash</title>
     <desc lang="fr">Am 23. März 2021 bohrt sich eines der größten Containerschiffe der Welt in das sandige Ufer des Suezkanals. Fast eine Woche lang blockiert die "Ever Given" die vielbefahrene Handelsroute in Ägypten. Nie zuvor ist ein Frachter dieser Größe so auf Grund gelaufen, dass es zu einer vergleichbaren globalen Lieferkrise gekommen wäre. Die Reportage rekonstruiert die Ereignisse rund um die Havarie und beleuchtet die Auswirkungen auf den internationalen Welthandel sowie die Abhängigkeit moderner Lieferketten von wenigen zentralen Engpässen.</desc>
     <category lang="fr">Documentaire / Documentaire société</category>
@@ -157005,12 +157525,32 @@ Le magnifique biopic de la plus grande icone gay de l'histoire portugaise !</des
     <desc lang="fr">Nachdem es im April 1986 im ukrainischen Tschernobyl zu einem Reaktorunglück gekommen war, ging in ganz Europa radioaktiver Niederschlag herunter. Um einer weiteren Verbreitung der radioaktiven Verseuchung entgegenzuwirken, errichtete man einen Schutzmantel aus Beton um die Ruine des Atomkraftwerkes. Diese Schutzhülle droht nun aber zu zerfallen. Ein internationales Team aus Spezialisten muss durch die Errichtung eines Sarkophagd den Austritt der Strahlung verhindern.</desc>
     <category lang="fr">Documentaire / Documentaire sciences et technique</category>
   </programme>
+  <programme channel="oqee.56" start="20261224052500 +0100" stop="20261224060500 +0100">
+    <title lang="fr">Der Sarkophag - Die neue Schutzhülle für Tschernobyl</title>
+    <desc lang="fr">Nachdem es im April 1986 im ukrainischen Tschernobyl zu einem Reaktorunglück gekommen war, ging in ganz Europa radioaktiver Niederschlag herunter. Um einer weiteren Verbreitung der radioaktiven Verseuchung entgegenzuwirken, errichtete man einen Schutzmantel aus Beton um die Ruine des Atomkraftwerkes. Diese Schutzhülle droht nun aber zu zerfallen. Ein internationales Team aus Spezialisten muss durch die Errichtung eines Sarkophagd den Austritt der Strahlung verhindern.</desc>
+    <category lang="fr">Documentaire / Documentaire sciences et technique</category>
+  </programme>
   <programme channel="oqee.56" start="20261224060000 +0100" stop="20261224070000 +0100">
     <title lang="fr">Structures oubliées - S10E03</title>
     <desc lang="fr">La forteresse de Punta Christo de Pula en Croatie est l'une des plus grandes fortifications austro-hongroises, abandonnée pendant des années.</desc>
     <category lang="fr">Documentaire / Documentaire sciences et technique</category>
   </programme>
+  <programme channel="oqee.56" start="20261224060500 +0100" stop="20261224070000 +0100">
+    <title lang="fr">Structures oubliées - S10E03</title>
+    <desc lang="fr">La forteresse de Punta Christo de Pula en Croatie est l'une des plus grandes fortifications austro-hongroises, abandonnée pendant des années.</desc>
+    <category lang="fr">Documentaire / Documentaire sciences et technique</category>
+  </programme>
+  <programme channel="oqee.56" start="20261224070000 +0100" stop="20261224071500 +0100">
+    <title lang="fr">Die Welt am Morgen</title>
+    <desc lang="fr">Mit "Die Welt am Morgen" startet WELT aus Europas modernstem Newsstudio in den Tag. Die Sendung liefert den Zuschauern einen kompakten Überblick über die Themen, die Deutschland und die Welt bewegen. Mit journalistischer Kompetenz, klarer Analyse und modernster Studiotechnologie verbindet "Die Welt am Morgen" Breaking News, Hintergründe und Live-Berichterstattung zu einem informativen Morgenformat.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
   <programme channel="oqee.56" start="20261224070000 +0100" stop="20261224072000 +0100">
+    <title lang="fr">Die Welt am Morgen</title>
+    <desc lang="fr">Mit "Die Welt am Morgen" startet WELT aus Europas modernstem Newsstudio in den Tag. Die Sendung liefert den Zuschauern einen kompakten Überblick über die Themen, die Deutschland und die Welt bewegen. Mit journalistischer Kompetenz, klarer Analyse und modernster Studiotechnologie verbindet "Die Welt am Morgen" Breaking News, Hintergründe und Live-Berichterstattung zu einem informativen Morgenformat.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.56" start="20261224071500 +0100" stop="20261224073500 +0100">
     <title lang="fr">Die Welt am Morgen</title>
     <desc lang="fr">Mit "Die Welt am Morgen" startet WELT aus Europas modernstem Newsstudio in den Tag. Die Sendung liefert den Zuschauern einen kompakten Überblick über die Themen, die Deutschland und die Welt bewegen. Mit journalistischer Kompetenz, klarer Analyse und modernster Studiotechnologie verbindet "Die Welt am Morgen" Breaking News, Hintergründe und Live-Berichterstattung zu einem informativen Morgenformat.</desc>
     <category lang="fr">Divers / Journal</category>
@@ -157025,7 +157565,17 @@ Le magnifique biopic de la plus grande icone gay de l'histoire portugaise !</des
     <desc lang="fr">Mit "Die Welt am Morgen" startet WELT aus Europas modernstem Newsstudio in den Tag. Die Sendung liefert den Zuschauern einen kompakten Überblick über die Themen, die Deutschland und die Welt bewegen. Mit journalistischer Kompetenz, klarer Analyse und modernster Studiotechnologie verbindet "Die Welt am Morgen" Breaking News, Hintergründe und Live-Berichterstattung zu einem informativen Morgenformat.</desc>
     <category lang="fr">Divers / Journal</category>
   </programme>
+  <programme channel="oqee.56" start="20261224080000 +0100" stop="20261224081500 +0100">
+    <title lang="fr">Die Welt am Morgen</title>
+    <desc lang="fr">Mit "Die Welt am Morgen" startet WELT aus Europas modernstem Newsstudio in den Tag. Die Sendung liefert den Zuschauern einen kompakten Überblick über die Themen, die Deutschland und die Welt bewegen. Mit journalistischer Kompetenz, klarer Analyse und modernster Studiotechnologie verbindet "Die Welt am Morgen" Breaking News, Hintergründe und Live-Berichterstattung zu einem informativen Morgenformat.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
   <programme channel="oqee.56" start="20261224080000 +0100" stop="20261224082000 +0100">
+    <title lang="fr">Die Welt am Morgen</title>
+    <desc lang="fr">Mit "Die Welt am Morgen" startet WELT aus Europas modernstem Newsstudio in den Tag. Die Sendung liefert den Zuschauern einen kompakten Überblick über die Themen, die Deutschland und die Welt bewegen. Mit journalistischer Kompetenz, klarer Analyse und modernster Studiotechnologie verbindet "Die Welt am Morgen" Breaking News, Hintergründe und Live-Berichterstattung zu einem informativen Morgenformat.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.56" start="20261224081500 +0100" stop="20261224083500 +0100">
     <title lang="fr">Die Welt am Morgen</title>
     <desc lang="fr">Mit "Die Welt am Morgen" startet WELT aus Europas modernstem Newsstudio in den Tag. Die Sendung liefert den Zuschauern einen kompakten Überblick über die Themen, die Deutschland und die Welt bewegen. Mit journalistischer Kompetenz, klarer Analyse und modernster Studiotechnologie verbindet "Die Welt am Morgen" Breaking News, Hintergründe und Live-Berichterstattung zu einem informativen Morgenformat.</desc>
     <category lang="fr">Divers / Journal</category>
@@ -157050,7 +157600,17 @@ Le magnifique biopic de la plus grande icone gay de l'histoire portugaise !</des
     <desc lang="fr">Live‑Schalten, Pressekonferenzen, Gespräche mit Studiogästen &amp; präzise Erläuterungen an der Vidiwall sorgen dafür, dass Zusammenhänge verständlich werden und aktuelle Meldungen sofort eingeordnet werden. Die Sendung begleitet den Tag dynamisch, bietet Orientierung im schnellen Nachrichtengeschehen und zeigt, was hinter den Schlagzeilen steckt und welche Bedeutung neue Informationen wirklich haben.</desc>
     <category lang="fr">Divers / Journal</category>
   </programme>
+  <programme channel="oqee.56" start="20261224100000 +0100" stop="20261224102500 +0100">
+    <title lang="fr">WELT Newsroom</title>
+    <desc lang="fr">Live‑Schalten, Pressekonferenzen, Gespräche mit Studiogästen &amp; präzise Erläuterungen an der Vidiwall sorgen dafür, dass Zusammenhänge verständlich werden und aktuelle Meldungen sofort eingeordnet werden. Die Sendung begleitet den Tag dynamisch, bietet Orientierung im schnellen Nachrichtengeschehen und zeigt, was hinter den Schlagzeilen steckt und welche Bedeutung neue Informationen wirklich haben.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
   <programme channel="oqee.56" start="20261224100000 +0100" stop="20261224103000 +0100">
+    <title lang="fr">WELT Newsroom</title>
+    <desc lang="fr">Live‑Schalten, Pressekonferenzen, Gespräche mit Studiogästen &amp; präzise Erläuterungen an der Vidiwall sorgen dafür, dass Zusammenhänge verständlich werden und aktuelle Meldungen sofort eingeordnet werden. Die Sendung begleitet den Tag dynamisch, bietet Orientierung im schnellen Nachrichtengeschehen und zeigt, was hinter den Schlagzeilen steckt und welche Bedeutung neue Informationen wirklich haben.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.56" start="20261224102500 +0100" stop="20261224110000 +0100">
     <title lang="fr">WELT Newsroom</title>
     <desc lang="fr">Live‑Schalten, Pressekonferenzen, Gespräche mit Studiogästen &amp; präzise Erläuterungen an der Vidiwall sorgen dafür, dass Zusammenhänge verständlich werden und aktuelle Meldungen sofort eingeordnet werden. Die Sendung begleitet den Tag dynamisch, bietet Orientierung im schnellen Nachrichtengeschehen und zeigt, was hinter den Schlagzeilen steckt und welche Bedeutung neue Informationen wirklich haben.</desc>
     <category lang="fr">Divers / Journal</category>
@@ -157060,7 +157620,17 @@ Le magnifique biopic de la plus grande icone gay de l'histoire portugaise !</des
     <desc lang="fr">Live‑Schalten, Pressekonferenzen, Gespräche mit Studiogästen &amp; präzise Erläuterungen an der Vidiwall sorgen dafür, dass Zusammenhänge verständlich werden und aktuelle Meldungen sofort eingeordnet werden. Die Sendung begleitet den Tag dynamisch, bietet Orientierung im schnellen Nachrichtengeschehen und zeigt, was hinter den Schlagzeilen steckt und welche Bedeutung neue Informationen wirklich haben.</desc>
     <category lang="fr">Divers / Journal</category>
   </programme>
+  <programme channel="oqee.56" start="20261224110000 +0100" stop="20261224112500 +0100">
+    <title lang="fr">WELT Newsroom</title>
+    <desc lang="fr">Live‑Schalten, Pressekonferenzen, Gespräche mit Studiogästen &amp; präzise Erläuterungen an der Vidiwall sorgen dafür, dass Zusammenhänge verständlich werden und aktuelle Meldungen sofort eingeordnet werden. Die Sendung begleitet den Tag dynamisch, bietet Orientierung im schnellen Nachrichtengeschehen und zeigt, was hinter den Schlagzeilen steckt und welche Bedeutung neue Informationen wirklich haben.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
   <programme channel="oqee.56" start="20261224110000 +0100" stop="20261224113000 +0100">
+    <title lang="fr">WELT Newsroom</title>
+    <desc lang="fr">Live‑Schalten, Pressekonferenzen, Gespräche mit Studiogästen &amp; präzise Erläuterungen an der Vidiwall sorgen dafür, dass Zusammenhänge verständlich werden und aktuelle Meldungen sofort eingeordnet werden. Die Sendung begleitet den Tag dynamisch, bietet Orientierung im schnellen Nachrichtengeschehen und zeigt, was hinter den Schlagzeilen steckt und welche Bedeutung neue Informationen wirklich haben.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.56" start="20261224112500 +0100" stop="20261224120000 +0100">
     <title lang="fr">WELT Newsroom</title>
     <desc lang="fr">Live‑Schalten, Pressekonferenzen, Gespräche mit Studiogästen &amp; präzise Erläuterungen an der Vidiwall sorgen dafür, dass Zusammenhänge verständlich werden und aktuelle Meldungen sofort eingeordnet werden. Die Sendung begleitet den Tag dynamisch, bietet Orientierung im schnellen Nachrichtengeschehen und zeigt, was hinter den Schlagzeilen steckt und welche Bedeutung neue Informationen wirklich haben.</desc>
     <category lang="fr">Divers / Journal</category>
@@ -157080,7 +157650,17 @@ Le magnifique biopic de la plus grande icone gay de l'histoire portugaise !</des
     <desc lang="fr">Ab 12 Uhr liefert "Die Welt am Mittag" einen kompakten Überblick über das aktuelle Tagesgeschehen. Die Sendung fasst die wichtigsten Entwicklungen aus Politik, Wirtschaft, Gesellschaft und Sport zusammen und ordnet die Top-Themen des Tages ein. Auch die aktuellen Entwicklungen an den Börsen und den internationalen Finanzmärkten sind fester Bestandteil der Sendung.</desc>
     <category lang="fr">Divers / Journal</category>
   </programme>
+  <programme channel="oqee.56" start="20261224130000 +0100" stop="20261224132500 +0100">
+    <title lang="fr">Die Welt am Mittag</title>
+    <desc lang="fr">Ab 12 Uhr liefert "Die Welt am Mittag" einen kompakten Überblick über das aktuelle Tagesgeschehen. Die Sendung fasst die wichtigsten Entwicklungen aus Politik, Wirtschaft, Gesellschaft und Sport zusammen und ordnet die Top-Themen des Tages ein. Auch die aktuellen Entwicklungen an den Börsen und den internationalen Finanzmärkten sind fester Bestandteil der Sendung.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
   <programme channel="oqee.56" start="20261224130000 +0100" stop="20261224133000 +0100">
+    <title lang="fr">Die Welt am Mittag</title>
+    <desc lang="fr">Ab 12 Uhr liefert "Die Welt am Mittag" einen kompakten Überblick über das aktuelle Tagesgeschehen. Die Sendung fasst die wichtigsten Entwicklungen aus Politik, Wirtschaft, Gesellschaft und Sport zusammen und ordnet die Top-Themen des Tages ein. Auch die aktuellen Entwicklungen an den Börsen und den internationalen Finanzmärkten sind fester Bestandteil der Sendung.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.56" start="20261224132500 +0100" stop="20261224140000 +0100">
     <title lang="fr">Die Welt am Mittag</title>
     <desc lang="fr">Ab 12 Uhr liefert "Die Welt am Mittag" einen kompakten Überblick über das aktuelle Tagesgeschehen. Die Sendung fasst die wichtigsten Entwicklungen aus Politik, Wirtschaft, Gesellschaft und Sport zusammen und ordnet die Top-Themen des Tages ein. Auch die aktuellen Entwicklungen an den Börsen und den internationalen Finanzmärkten sind fester Bestandteil der Sendung.</desc>
     <category lang="fr">Divers / Journal</category>
@@ -157090,7 +157670,17 @@ Le magnifique biopic de la plus grande icone gay de l'histoire portugaise !</des
     <desc lang="fr">Ab 12 Uhr liefert "Die Welt am Mittag" einen kompakten Überblick über das aktuelle Tagesgeschehen. Die Sendung fasst die wichtigsten Entwicklungen aus Politik, Wirtschaft, Gesellschaft und Sport zusammen und ordnet die Top-Themen des Tages ein. Auch die aktuellen Entwicklungen an den Börsen und den internationalen Finanzmärkten sind fester Bestandteil der Sendung.</desc>
     <category lang="fr">Divers / Journal</category>
   </programme>
+  <programme channel="oqee.56" start="20261224140000 +0100" stop="20261224142500 +0100">
+    <title lang="fr">WELT Newsroom</title>
+    <desc lang="fr">Live‑Schalten, Pressekonferenzen, Gespräche mit Studiogästen &amp; präzise Erläuterungen an der Vidiwall sorgen dafür, dass Zusammenhänge verständlich werden und aktuelle Meldungen sofort eingeordnet werden. Die Sendung begleitet den Tag dynamisch, bietet Orientierung im schnellen Nachrichtengeschehen und zeigt, was hinter den Schlagzeilen steckt und welche Bedeutung neue Informationen wirklich haben.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
   <programme channel="oqee.56" start="20261224140000 +0100" stop="20261224143000 +0100">
+    <title lang="fr">WELT Newsroom</title>
+    <desc lang="fr">Live‑Schalten, Pressekonferenzen, Gespräche mit Studiogästen &amp; präzise Erläuterungen an der Vidiwall sorgen dafür, dass Zusammenhänge verständlich werden und aktuelle Meldungen sofort eingeordnet werden. Die Sendung begleitet den Tag dynamisch, bietet Orientierung im schnellen Nachrichtengeschehen und zeigt, was hinter den Schlagzeilen steckt und welche Bedeutung neue Informationen wirklich haben.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.56" start="20261224142500 +0100" stop="20261224145000 +0100">
     <title lang="fr">WELT Newsroom</title>
     <desc lang="fr">Live‑Schalten, Pressekonferenzen, Gespräche mit Studiogästen &amp; präzise Erläuterungen an der Vidiwall sorgen dafür, dass Zusammenhänge verständlich werden und aktuelle Meldungen sofort eingeordnet werden. Die Sendung begleitet den Tag dynamisch, bietet Orientierung im schnellen Nachrichtengeschehen und zeigt, was hinter den Schlagzeilen steckt und welche Bedeutung neue Informationen wirklich haben.</desc>
     <category lang="fr">Divers / Journal</category>
@@ -157115,9 +157705,19 @@ Le magnifique biopic de la plus grande icone gay de l'histoire portugaise !</des
     <desc lang="fr">Mit "Artemis II" beginnt ein neues Kapitel der Raumfahrt. Erstmals seit mehr als 50 Jahren fliegen Menschen wieder zum Mond. Doch wie bereitet man vier Astronauten auf eine solche Reise vor? Forschung, Technik und Training greifen ineinander, damit die Crew den extremen Bedingungen im All gewachsen ist. Von Strahlenschutz bis Ernährung: Bei dieser Mission zählt jedes Detail. Sie soll den Weg zurück auf den Mond, zu einer dauerhaften Mondbasis und eines Tages bis zum Mars ebnen.</desc>
     <category lang="fr">Documentaire / Documentaire sciences et technique</category>
   </programme>
+  <programme channel="oqee.56" start="20261224173000 +0100" stop="20261224182000 +0100">
+    <title lang="fr">Artemis : les défis d'un retour sur la Lune</title>
+    <desc lang="fr">Mit "Artemis II" beginnt ein neues Kapitel der Raumfahrt. Erstmals seit mehr als 50 Jahren fliegen Menschen wieder zum Mond. Doch wie bereitet man vier Astronauten auf eine solche Reise vor? Forschung, Technik und Training greifen ineinander, damit die Crew den extremen Bedingungen im All gewachsen ist. Von Strahlenschutz bis Ernährung: Bei dieser Mission zählt jedes Detail. Sie soll den Weg zurück auf den Mond, zu einer dauerhaften Mondbasis und eines Tages bis zum Mars ebnen.</desc>
+    <category lang="fr">Documentaire / Documentaire sciences et technique</category>
+  </programme>
   <programme channel="oqee.56" start="20261224173000 +0100" stop="20261224182500 +0100">
     <title lang="fr">Artemis : les défis d'un retour sur la Lune</title>
     <desc lang="fr">Mit "Artemis II" beginnt ein neues Kapitel der Raumfahrt. Erstmals seit mehr als 50 Jahren fliegen Menschen wieder zum Mond. Doch wie bereitet man vier Astronauten auf eine solche Reise vor? Forschung, Technik und Training greifen ineinander, damit die Crew den extremen Bedingungen im All gewachsen ist. Von Strahlenschutz bis Ernährung: Bei dieser Mission zählt jedes Detail. Sie soll den Weg zurück auf den Mond, zu einer dauerhaften Mondbasis und eines Tages bis zum Mars ebnen.</desc>
+    <category lang="fr">Documentaire / Documentaire sciences et technique</category>
+  </programme>
+  <programme channel="oqee.56" start="20261224182000 +0100" stop="20261224192000 +0100">
+    <title lang="fr">Seenotretter gegen Sturm und Wellen - Die letzte Fahrt der Jan Heweliusz</title>
+    <desc lang="fr">Auf dem Grund der Ostsee liegt ein gefährliches Erbe vergangener Kriege: Millionen Tonnen alter Munition, darunter Minen, Bomben und Torpedos, rosten seit Jahrzehnten vor sich hin. Nach dem Zweiten Weltkrieg wurden große Mengen an Kampfmitteln im Meer versenkt – heute setzen die korrodierenden Sprengkörper zunehmend giftige Stoffe frei und stellen eine wachsende Gefahr für Umwelt, Schifffahrt und Fischerei dar. Um diese Altlasten zu beseitigen, haben Experten ein weltweit einzigartiges Bergungsprojekt gestartet.</desc>
     <category lang="fr">Documentaire / Documentaire sciences et technique</category>
   </programme>
   <programme channel="oqee.56" start="20261224182500 +0100" stop="20261224192000 +0100">
@@ -157144,6 +157744,11 @@ Le magnifique biopic de la plus grande icone gay de l'histoire portugaise !</des
     <title lang="fr">Die Küchenmacher - Von Maßarbeit bis Massenware</title>
     <desc lang="fr">Die moderne Küche soll nicht nur funktional sein, sondern auch durch Design, Komfort und eine hochwertige Ausstattung überzeugen. Trotz großer Vielfalt folgen die meisten Modelle einem einfachen Prinzip: Aus verschiedenen Schrankelementen, Arbeitsplatten und Elektrogeräten wird nach dem Baukastenprinzip eine individuelle Küche zusammengestellt. So entstehen Lösungen, die optimal auf die Bedürfnisse und räumlichen Gegebenheiten ihrer Nutzer zugeschnitten sind. Die Reportage zeigt, wie aus ersten Ideen und Planungsentwürfen Schritt für Schritt eine fertige Küche wird.</desc>
     <category lang="fr">Documentaire / Documentaire société</category>
+  </programme>
+  <programme channel="oqee.56" start="20261224230500 +0100" stop="20261225000000 +0100">
+    <title lang="fr">Der XXL-Mähdrescher - Erntefabrik auf Rädern</title>
+    <desc lang="fr">Im rheinland-pfälzischen Zweibrücken steht eines der größten Mähdrescher-Werke Europas. Von hier aus werden die leistungsstarken Erntemaschinen in alle Welt ausgeliefert. Das Modell T670 gilt als eine komplette Erntefabrik auf Rädern: Der XXL-Mähdrescher kann in nur einer Stunde bis zu 50 Tonnen Getreide einbringen. Mit einer Höhe von vier Metern und einem Gewicht von 21 Tonnen zählt er zu den größten landwirtschaftlichen Fahrzeugen der Welt. Die Reportage blickt hinter die Kulissen der aufwendigen Produktion und zeigt, wie aus Tausenden Einzelteilen eine Hightech-Maschine entsteht.</desc>
+    <category lang="fr">Documentaire / Documentaire sciences et technique</category>
   </programme>
   <programme channel="oqee.56" start="20261224230500 +0100" stop="20261225000500 +0100">
     <title lang="fr">Der XXL-Mähdrescher - Erntefabrik auf Rädern</title>
@@ -158547,6 +159152,11 @@ Le magnifique biopic de la plus grande icone gay de l'histoire portugaise !</des
     <desc lang="fr">Fay Skorda with her company wait for us to discuss, to laugh, to enjoy!</desc>
     <category lang="fr">Divers / Talk-show</category>
   </programme>
+  <programme channel="oqee.642" start="20261224140000 +0100" stop="20261224150000 +0100">
+    <title lang="fr">ANT1 News</title>
+    <desc lang="fr">News. The ANT1 Central News Bulletin covers major developments with a focus on impartiality, journalistic documentation, and social sensitivity, ensuring a comprehensive and pluralistic approach to current affairs.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
   <programme channel="oqee.642" start="20261224150000 +0100" stop="20261224173000 +0100">
     <title lang="fr">Disclosures</title>
     <category lang="fr">Magazine / Magazine de société</category>
@@ -158563,7 +159173,7 @@ Le magnifique biopic de la plus grande icone gay de l'histoire portugaise !</des
   </programme>
   <programme channel="oqee.642" start="20261224194500 +0100" stop="20261224210000 +0100">
     <title lang="fr">ANT1 News</title>
-    <desc lang="fr">Important, essential, exclusive and real news daily!</desc>
+    <desc lang="fr">News. The ANT1 Central News Bulletin covers major developments with a focus on impartiality, journalistic documentation, and social sensitivity, ensuring a comprehensive and pluralistic approach to current affairs.</desc>
     <category lang="fr">Divers / Journal</category>
   </programme>
   <programme channel="oqee.642" start="20261224210000 +0100" stop="20261224220000 +0100">
@@ -164471,7 +165081,7 @@ Le magnifique biopic de la plus grande icone gay de l'histoire portugaise !</des
     <category lang="fr">Divers / Journal</category>
   </programme>
   <programme channel="oqee.842" start="20261224133000 +0100" stop="20261224140000 +0100">
-    <title lang="fr">ntv Service - Reportage - S03E06</title>
+    <title lang="fr">ntv Service - Reportage</title>
     <desc lang="fr">Wie funktioniert der größte Kreuzfahrthafen der Welt, wie hat sich ein Skiort in den letzten zehn Jahren unter den Eindrücken von Corona, Energiekrisen und Klimawandel verändert? Die ntv service reportage zeigt exklusive Einblicke an besondere Orte der Welt und erzählt Geschichten, die untrennbar mit diesen Orten verknüpft sind. Spannende Start-Ups, neue Technologien und gelebte Tradition in den Bergen aus der ganzen Welt.</desc>
     <category lang="fr">Documentaire / Documentaire société</category>
   </programme>
