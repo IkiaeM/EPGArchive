@@ -2948,6 +2948,10 @@
     <display-name>DIM</display-name>
     <icon src="https://img1.oqee.net/pictures/6581340/w256"/>
   </channel>
+  <channel id="oqee.1335">
+    <display-name>Lutte TV</display-name>
+    <icon src="https://img2.oqee.net/pictures/6581343/w256"/>
+  </channel>
   <channel id="oqee.1338">
     <display-name>Fight Nation</display-name>
     <icon src="https://img2.oqee.net/pictures/6581347/w256"/>
@@ -3532,9 +3536,21 @@
     <display-name>beIN Movies Turk</display-name>
     <icon src="https://img2.oqee.net/pictures/6580911/w256"/>
   </channel>
+  <channel id="oqee.945">
+    <display-name>Haber Turk</display-name>
+    <icon src="https://img2.oqee.net/pictures/6580913/w256"/>
+  </channel>
   <channel id="oqee.947">
     <display-name>ShowTürk</display-name>
     <icon src="https://img2.oqee.net/pictures/6580917/w256"/>
+  </channel>
+  <channel id="oqee.948">
+    <display-name>A Spor</display-name>
+    <icon src="https://img1.oqee.net/pictures/6580918/w256"/>
+  </channel>
+  <channel id="oqee.951">
+    <display-name>Bloomberg HT</display-name>
+    <icon src="https://img1.oqee.net/pictures/6580924/w256"/>
   </channel>
   <channel id="oqee.953">
     <display-name>TRT Belgesel</display-name>
@@ -9705,6 +9721,16 @@ Présentateur(s) : Yohann Charpentier-Titi
     <category lang="fr">Actualites</category>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/50358/canal-ouah/GEN169/AFRICABLE_FALLBACK_AFR_16x9-nYnf"/>
   </programme>
+  <programme channel="Africable.af" start="20261230004500 +0100" stop="20261230010000 +0100">
+    <title lang="fr">Afrik soir</title>
+    <desc lang="fr">L'information africaine en profondeur, c'est tous les soirs sur AFRICABLE TELEVISION avec AFRIK SOIR.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="Africable.af" start="20261230010000 +0100" stop="20261230060000 +0100">
+    <title lang="fr">Programmes de la nuit</title>
+    <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
   <programme channel="Africable.af" start="20261230014500 +0100" stop="20261230020000 +0100">
     <title lang="fr">Afrik soir</title>
     <desc lang="fr">L'information africaine en profondeur, c'est tous les soirs sur AFRICABLE TELEVISION avec AFRIK SOIR.</desc>
@@ -9717,16 +9743,40 @@ Présentateur(s) : Yohann Charpentier-Titi
     <category lang="fr">Divertissement</category>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/98ef/98efa1548bad43bda4d34e2c33a71d1f"/>
   </programme>
+  <programme channel="Africable.af" start="20261230060000 +0100" stop="20261230071500 +0100">
+    <title lang="fr">Afrikinfos</title>
+    <desc lang="fr">C'est la compilation des journaux télévisés africains des chaines nationales partenaires, le Rendez- vous des Africains de l'intérieur, la Diaspora et les amis de l'Afrique. Avec Afrikinfos Africable vous met au diapason de l'actualité africaine.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
   <programme channel="Africable.af" start="20261230070000 +0100" stop="20261230081500 +0100">
     <title lang="fr">Afrikinfos</title>
     <desc lang="fr">C'est la compilation des journaux télévisés africains des chaines nationales partenaires, le Rendez- vous des Africains de l'intérieur, la Diaspora et les amis de l'Afrique. Avec Afrikinfos Africable vous met au diapason de l'actualité africaine.</desc>
     <category lang="fr">Actualites</category>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/50358/canal-ouah/GEN169/AFRICABLE_FALLBACK_AFR_16x9-nYnf"/>
   </programme>
+  <programme channel="Africable.af" start="20261230071500 +0100" stop="20261230073000 +0100">
+    <title lang="fr">Musique</title>
+    <category lang="fr">Magazine / Magazine musical</category>
+  </programme>
+  <programme channel="Africable.af" start="20261230073000 +0100" stop="20261230080000 +0100">
+    <title lang="fr">L'invité du jour Africable</title>
+    <desc lang="fr">Interview de 26 minutes, L'invité du jour présente une personnalité d'Afrique ou d'ailleurs dont l'action porte sur le développement du Continent. Il s'intéresse à tous les secteurs d'activités : socio économique, culturel, politique, environnementale, etc. L'invité du jour est diffusé deux ou trois fois par semaine.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="Africable.af" start="20261230080000 +0100" stop="20261230083000 +0100">
+    <title lang="fr">La promesse</title>
+    <desc lang="fr">"Iss Pyaar Ko Kya Naam Doon" est une histoire d'amour maudit présentant un contraste intéressant de personnalités "embrungués" dans un balancement de la relation entre l'amour et la haine. Khushi et Arnav sont diamétralement opposés. Les relations de Khushi sont très importantes pour elle, alors que Arnav croit que toutes les personnes ont un prix et peuvent être manipulées à son avantage.</desc>
+    <category lang="fr">Feuilleton / Feuilleton sentimental</category>
+  </programme>
   <programme channel="Africable.af" start="20261230081500 +0100" stop="20261230083000 +0100">
     <title lang="fr">Musique</title>
     <category lang="fr">Musique</category>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/327b/327b60cc0efb426eb50aab7e357c16b3"/>
+  </programme>
+  <programme channel="Africable.af" start="20261230083000 +0100" stop="20261230091500 +0100">
+    <title lang="fr">Afrikinfos</title>
+    <desc lang="fr">C'est la compilation des journaux télévisés africains des chaines nationales partenaires, le Rendez- vous des Africains de l'intérieur, la Diaspora et les amis de l'Afrique. Avec Afrikinfos Africable vous met au diapason de l'actualité africaine.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
   </programme>
   <programme channel="Africable.af" start="20261230083000 +0100" stop="20261230090000 +0100">
     <title lang="fr">L'invité du jour Africable</title>
@@ -9740,6 +9790,11 @@ Présentateur(s) : Yohann Charpentier-Titi
     <category lang="fr">Series</category>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/e6d5/e6d5b0ccc6b549ca8edb355321445731"/>
   </programme>
+  <programme channel="Africable.af" start="20261230091500 +0100" stop="20261230103000 +0100">
+    <title lang="fr">Bôrô Clips Manding</title>
+    <desc lang="fr">Suivez l'émission de divertissement consacrée à la musique africaine et profitez de vidéo clips et de chansons, mêlés de genres différents interprétés par des artistes africains</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
   <programme channel="Africable.af" start="20261230093000 +0100" stop="20261230101500 +0100">
     <title lang="fr">Afrikinfos</title>
     <desc lang="fr">C'est la compilation des journaux télévisés africains des chaines nationales partenaires, le Rendez- vous des Africains de l'intérieur, la Diaspora et les amis de l'Afrique. Avec Afrikinfos Africable vous met au diapason de l'actualité africaine.</desc>
@@ -9752,11 +9807,30 @@ Présentateur(s) : Yohann Charpentier-Titi
     <category lang="fr">Divertissement</category>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/50358/canal-ouah/GEN169/AFRICABLE_FALLBACK_AFR_16x9-nYnf"/>
   </programme>
+  <programme channel="Africable.af" start="20261230103000 +0100" stop="20261230110000 +0100">
+    <title lang="fr">Série</title>
+    <desc lang="fr">Programme à définir.</desc>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="Africable.af" start="20261230110000 +0100" stop="20261230114500 +0100">
+    <title lang="fr">Documentaire</title>
+    <desc lang="fr">Documentaire selon annonce.</desc>
+    <category lang="fr">Documentaire / Documentaire découvertes</category>
+  </programme>
   <programme channel="Africable.af" start="20261230113000 +0100" stop="20261230120000 +0100">
     <title lang="fr">Série</title>
     <desc lang="fr">Programme à définir.</desc>
     <category lang="fr">Divertissement</category>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/e6bb/e6bbe7891c014e9bb19f35a4c063d5a4"/>
+  </programme>
+  <programme channel="Africable.af" start="20261230114500 +0100" stop="20261230120000 +0100">
+    <title lang="fr">Musique</title>
+    <category lang="fr">Magazine / Magazine musical</category>
+  </programme>
+  <programme channel="Africable.af" start="20261230120000 +0100" stop="20261230130000 +0100">
+    <title lang="fr">Flash infos tout en image</title>
+    <desc lang="fr">Suivez toute l'actualité africaine et internationale et retrouvez les infos sur la politique, l'économie, la société et d'autres sujets.</desc>
+    <category lang="fr">Divers / Journal</category>
   </programme>
   <programme channel="Africable.af" start="20261230120000 +0100" stop="20261230124500 +0100">
     <title lang="fr">Documentaire</title>
@@ -9769,23 +9843,36 @@ Présentateur(s) : Yohann Charpentier-Titi
     <category lang="fr">Musique</category>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/327b/327b60cc0efb426eb50aab7e357c16b3"/>
   </programme>
+  <programme channel="Africable.af" start="20261230130000 +0100" stop="20261230133000 +0100">
+    <title lang="fr">Télénovelas</title>
+    <desc lang="fr">Feuilleton sentimental à annoncer. </desc>
+    <category lang="fr">Feuilleton / Feuilleton sentimental</category>
+  </programme>
   <programme channel="Africable.af" start="20261230130000 +0100" stop="20261230140000 +0100">
     <title lang="fr">Flash infos tout en image</title>
     <desc lang="fr">Suivez toute l'actualité africaine et internationale et retrouvez les infos sur la politique, l'économie, la société et d'autres sujets.</desc>
     <category lang="fr">Actualites</category>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/50358/canal-ouah/GEN169/AFRICABLE_FALLBACK_AFR_16x9-nYnf"/>
   </programme>
-  <programme channel="Africable.af" start="20261230140000 +0100" stop="20261230143000 +0100">
-    <title lang="fr">Télénovelas</title>
-    <desc lang="fr">Feuilleton sentimental à annoncer.</desc>
-    <category lang="fr">Series</category>
-    <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/50358/canal-ouah/GEN169/AFRICABLE_FALLBACK_AFR_16x9-nYnf"/>
-  </programme>
-  <programme channel="Africable.af" start="20261230143000 +0100" stop="20261230150000 +0100">
+  <programme channel="Africable.af" start="20261230133000 +0100" stop="20261230140000 +0100">
     <title lang="fr">Série</title>
     <desc lang="fr">Programme à définir.</desc>
-    <category lang="fr">Divertissement</category>
-    <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/e6bb/e6bbe7891c014e9bb19f35a4c063d5a4"/>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="Africable.af" start="20261230140000 +0100" stop="20261230143000 +0100">
+    <title lang="fr">Série</title>
+    <desc lang="fr">Programme à définir.</desc>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="Africable.af" start="20261230143000 +0100" stop="20261230150000 +0100">
+    <title lang="fr">L'invité du jour Africable</title>
+    <desc lang="fr">Interview de 26 minutes, L'invité du jour présente une personnalité d'Afrique ou d'ailleurs dont l'action porte sur le développement du Continent. Il s'intéresse à tous les secteurs d'activités : socio économique, culturel, politique, environnementale, etc. L'invité du jour est diffusé deux ou trois fois par semaine.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="Africable.af" start="20261230150000 +0100" stop="20261230163000 +0100">
+    <title lang="fr">Africa Show</title>
+    <desc lang="fr">Africashow est une émission de variétés musicales africaine. Un véritable espace de découverte des artistes musiciens de l'Afrique de l'ouest. Magazine musical de 26 mn, l'animatrice revient sur le parcours de l'artiste et échange avec lui sur sa carrière. L'émission est ponctuée par un classement des meilleurs tubes du moment.</desc>
+    <category lang="fr">Divers / Divertissement</category>
   </programme>
   <programme channel="Africable.af" start="20261230150000 +0100" stop="20261230153000 +0100">
     <title lang="fr">Série</title>
@@ -9805,22 +9892,34 @@ Présentateur(s) : Yohann Charpentier-Titi
     <category lang="fr">Divertissement</category>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/50358/canal-ouah/GEN169/AFRICABLE_FALLBACK_AFR_16x9-nYnf"/>
   </programme>
-  <programme channel="Africable.af" start="20261230173000 +0100" stop="20261230180000 +0100">
+  <programme channel="Africable.af" start="20261230163000 +0100" stop="20261230170000 +0100">
     <title lang="fr">Documentaire</title>
     <desc lang="fr">Documentaire selon annonce.</desc>
-    <category lang="fr">Decouverte</category>
-    <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/a090/a0904c6ddad540b4ad1a95a6ffa4d895"/>
+    <category lang="fr">Documentaire / Documentaire découvertes</category>
   </programme>
-  <programme channel="Africable.af" start="20261230180000 +0100" stop="20261230183000 +0100">
+  <programme channel="Africable.af" start="20261230170000 +0100" stop="20261230173000 +0100">
     <title lang="fr">Musique</title>
-    <category lang="fr">Musique</category>
-    <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/327b/327b60cc0efb426eb50aab7e357c16b3"/>
+    <category lang="fr">Magazine / Magazine musical</category>
   </programme>
-  <programme channel="Africable.af" start="20261230183000 +0100" stop="20261230190000 +0100">
+  <programme channel="Africable.af" start="20261230173000 +0100" stop="20261230180000 +0100">
     <title lang="fr">Dessins animés</title>
     <desc lang="fr">Le programme consacré aux enfants, les dessins animés selon annonce.</desc>
-    <category lang="fr">Jeunesse</category>
-    <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/50358/canal-ouah/GEN169/AFRICABLE_FALLBACK_AFR_16x9-nYnf"/>
+    <category lang="fr">Série / Série d'animation</category>
+  </programme>
+  <programme channel="Africable.af" start="20261230180000 +0100" stop="20261230183000 +0100">
+    <title lang="fr">Série</title>
+    <desc lang="fr">Programme à définir.</desc>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="Africable.af" start="20261230183000 +0100" stop="20261230190000 +0100">
+    <title lang="fr">Série</title>
+    <desc lang="fr">Programme à définir.</desc>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="Africable.af" start="20261230190000 +0100" stop="20261230194500 +0100">
+    <title lang="fr">La promesse</title>
+    <desc lang="fr">"Iss Pyaar Ko Kya Naam Doon" est une histoire d'amour maudit présentant un contraste intéressant de personnalités "embrungués" dans un balancement de la relation entre l'amour et la haine. Khushi et Arnav sont diamétralement opposés. Les relations de Khushi sont très importantes pour elle, alors que Arnav croit que toutes les personnes ont un prix et peuvent être manipulées à son avantage.</desc>
+    <category lang="fr">Feuilleton / Feuilleton sentimental</category>
   </programme>
   <programme channel="Africable.af" start="20261230190000 +0100" stop="20261230193000 +0100">
     <title lang="fr">Série</title>
@@ -9834,17 +9933,37 @@ Présentateur(s) : Yohann Charpentier-Titi
     <category lang="fr">Divertissement</category>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/e6bb/e6bbe7891c014e9bb19f35a4c063d5a4"/>
   </programme>
+  <programme channel="Africable.af" start="20261230194500 +0100" stop="20261230203000 +0100">
+    <title lang="fr">Afrik soir</title>
+    <desc lang="fr">L'information africaine en profondeur, c'est tous les soirs sur AFRICABLE TELEVISION avec AFRIK SOIR.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
   <programme channel="Africable.af" start="20261230200000 +0100" stop="20261230204500 +0100">
     <title lang="fr">La promesse</title>
     <desc lang="fr">"Iss Pyaar Ko Kya Naam Doon" est une histoire d'amour maudit présentant un contraste intéressant de personnalités "embrungués" dans un balancement de la relation entre l'amour et la haine. Khushi et Arnav sont diamétralement opposés. Les relations de Khushi sont très importantes pour elle, alors que Arnav croit que toutes les personnes ont un prix et peuvent être manipulées à son avantage.</desc>
     <category lang="fr">Series</category>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/e6d5/e6d5b0ccc6b549ca8edb355321445731"/>
   </programme>
+  <programme channel="Africable.af" start="20261230203000 +0100" stop="20261230210000 +0100">
+    <title lang="fr">Rebond / Afrobasket</title>
+    <desc lang="fr">Rebond, c'est le magazine du Basket africain et mondial. Rebond c'est une série de reportages, de chroniques, de portraits, etc. Rebond, c'est aussi le coté people de la Balle au panier. Le menu se déroule en présence d'un invité qui sera sur le plateau tout le long de l'émission.</desc>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
   <programme channel="Africable.af" start="20261230204500 +0100" stop="20261230213000 +0100">
     <title lang="fr">Afrik soir</title>
     <desc lang="fr">L'information africaine en profondeur, c'est tous les soirs sur AFRICABLE TELEVISION avec AFRIK SOIR.</desc>
     <category lang="fr">Actualites</category>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/50358/canal-ouah/GEN169/AFRICABLE_FALLBACK_AFR_16x9-nYnf"/>
+  </programme>
+  <programme channel="Africable.af" start="20261230210000 +0100" stop="20261230213000 +0100">
+    <title lang="fr">Les délices de l'amour</title>
+    <desc lang="fr">Ibrahim Musa-Philips et Jonathan Pepple furent amis autrefois. Mais leurs familles respectives se sont enfermées dans une querelle sans fin. Contre toute attente, le fils de Jonathan et la fille d'Ibrahim tombent amoureux l'un de l'autre, déclenchant l'ire de leur clan respectif.</desc>
+    <category lang="fr">Série / Série sentimentale</category>
+  </programme>
+  <programme channel="Africable.af" start="20261230213000 +0100" stop="20261230221500 +0100">
+    <title lang="fr">Afrikinfos</title>
+    <desc lang="fr">C'est la compilation des journaux télévisés africains des chaines nationales partenaires, le Rendez- vous des Africains de l'intérieur, la Diaspora et les amis de l'Afrique. Avec Afrikinfos Africable vous met au diapason de l'actualité africaine.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
   </programme>
   <programme channel="Africable.af" start="20261230213000 +0100" stop="20261230220000 +0100">
     <title lang="fr">Rebond / Afrobasket</title>
@@ -9858,17 +9977,32 @@ Présentateur(s) : Yohann Charpentier-Titi
     <category lang="fr">Series</category>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/50358/canal-ouah/GEN169/AFRICABLE_FALLBACK_AFR_16x9-nYnf"/>
   </programme>
+  <programme channel="Africable.af" start="20261230221500 +0100" stop="20261230230000 +0100">
+    <title lang="fr">Femmes capables</title>
+    <desc lang="fr">Magazine consacré à toutes les femmes maliennes qui sont compétentes, réussies et capables dans la vie privée et professionnelle et qui luttent pour le droit des femmes et donnent une nouvelle dimension au terme feminisme.</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
   <programme channel="Africable.af" start="20261230223000 +0100" stop="20261230231500 +0100">
     <title lang="fr">Afrikinfos</title>
     <desc lang="fr">C'est la compilation des journaux télévisés africains des chaines nationales partenaires, le Rendez- vous des Africains de l'intérieur, la Diaspora et les amis de l'Afrique. Avec Afrikinfos Africable vous met au diapason de l'actualité africaine.</desc>
     <category lang="fr">Actualites</category>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/50358/canal-ouah/GEN169/AFRICABLE_FALLBACK_AFR_16x9-nYnf"/>
   </programme>
+  <programme channel="Africable.af" start="20261230230000 +0100" stop="20261230233000 +0100">
+    <title lang="fr">L'invité du jour Africable</title>
+    <desc lang="fr">Interview de 26 minutes, L'invité du jour présente une personnalité d'Afrique ou d'ailleurs dont l'action porte sur le développement du Continent. Il s'intéresse à tous les secteurs d'activités : socio économique, culturel, politique, environnementale, etc. L'invité du jour est diffusé deux ou trois fois par semaine.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
   <programme channel="Africable.af" start="20261230231500 +0100" stop="20261231000000 +0100">
     <title lang="fr">Femmes capables</title>
     <desc lang="fr">Magazine consacré à toutes les femmes maliennes qui sont compétentes, réussies et capables dans la vie privée et professionnelle et qui luttent pour le droit des femmes et donnent une nouvelle dimension au terme feminisme.</desc>
     <category lang="fr">Divertissement</category>
     <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/50358/canal-ouah/GEN169/AFRICABLE_FALLBACK_AFR_16x9-nYnf"/>
+  </programme>
+  <programme channel="Africable.af" start="20261230233000 +0100" stop="20261231004500 +0100">
+    <title lang="fr">Afrikinfos</title>
+    <desc lang="fr">C'est la compilation des journaux télévisés africains des chaines nationales partenaires, le Rendez- vous des Africains de l'intérieur, la Diaspora et les amis de l'Afrique. Avec Afrikinfos Africable vous met au diapason de l'actualité africaine.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
   </programme>
   <programme channel="AlJazeeraEnglish.uk" start="20261230000000 +0100" stop="20261230003000 +0100">
     <title lang="fr">News Live</title>
@@ -23558,6 +23692,58 @@ Shaun réussira-t-il à ramener Timmy à la maison à temps pour Noël? Ou a-t-i
     <desc lang="fr">Un regard approfondi sur les sujets de l'heure, au pays comme à l'international, et sur les grands enjeux auxquels la société est confrontée.</desc>
     <category lang="fr">Series</category>
     <icon src="https://tv.virginplus.ca/api/artwork/v3/artworks/artworkSelection/ASSET/TMS/SH027631520000/SHOWCARD_BACKGROUND/2048x1024"/>
+  </programme>
+  <programme channel="CBMT.ca" start="20261230000000 +0100" stop="20261230003000 +0100">
+    <title lang="fr">CBC News Montreal</title>
+    <desc lang="fr">
+The local CBC Montreal News team brings you up-to-date with the day&amp;#039;s top stories.
+
+
+
+
+
+</desc>
+    <category lang="fr">Information Program</category>
+    <icon src="https://i.imgur.com/5CHM14O.png"/>
+  </programme>
+  <programme channel="CBMT.ca" start="20261230003000 +0100" stop="20261230010000 +0100">
+    <title lang="fr">Kim's Convenience</title>
+    <desc lang="fr">
+(S05EP09) Appa makes a controversial call when umpiring Pastor Nina&amp;#039;s baseball game. Janet gives Umma a sweater that turns out to be a bad fit. Jung and Kimchee babysit Gwen&amp;#039;s niece.
+
+
+
+
+
+</desc>
+    <category lang="fr">Drama Program</category>
+    <icon src="https://i.imgur.com/5CHM14O.png"/>
+  </programme>
+  <programme channel="CBMT.ca" start="20261230010000 +0100" stop="20261230013000 +0100">
+    <title lang="fr">Coronation Street</title>
+    <desc lang="fr">
+The Dobbs family deals with the fallout of the previous day.
+
+
+
+
+
+</desc>
+    <category lang="fr">Drama Program</category>
+    <icon src="https://i.imgur.com/5CHM14O.png"/>
+  </programme>
+  <programme channel="CBMT.ca" start="20261230013000 +0100" stop="20261230020000 +0100">
+    <title lang="fr">Family Feud Canada</title>
+    <desc lang="fr">
+Two families compete to guess the most popular answers to fun, family-friendly survey questions, with a uniquely Canadian twist. Host: Gerry Dee.
+
+
+
+
+
+</desc>
+    <category lang="fr">Games Program</category>
+    <icon src="https://i.imgur.com/5CHM14O.png"/>
   </programme>
   <programme channel="CBMT.ca" start="20261230020000 +0100" stop="20261230030000 +0100">
     <title lang="fr">A Tale of Two Cities</title>
@@ -39425,6 +39611,18 @@ Réalisateur(s) : Vincent Guyottot
     <desc lang="fr">Notre rédaction s'efforce de vous fournir un aperçu aussi précis que possible des programmes des chaînes de télévision. Néanmoins, il arrive de temps en temps qu'au moment de la date limite de rédaction, aucune information sur les programmes ne soit disponible pour les différents programmes de la chaîne.</desc>
     <category lang="fr">Autres émissions</category>
     <icon src="https://tv7j.cdnartwhere.eu/cache/i3/ab/c3/BcFRDoMgDADQu_R7wqjgkLPwU6BxbhKJxcRk2d197weJhCHAu_cmIeqo10oLi6pcVhrawSKDyKbytp8las7EyZLLzs128sln-zIJ2RvCsRivPm2BB1SSLwQw7nkhIvxv.jpg"/>
+  </programme>
+  <programme channel="Canvas.fr" start="20261230000700 +0100" stop="20261230001000 +0100">
+    <title lang="fr">Het weer</title>
+    <desc lang="fr">Doorlopende herhaling tot de start van de ochtenduitzendingen.</desc>
+    <category lang="fr">News</category>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_1246C51D4AAD9E33CE866C776E70FE0E.jpg"/>
+  </programme>
+  <programme channel="Canvas.fr" start="20261230001000 +0100" stop="20261230070000 +0100">
+    <title lang="fr">Nachtlus</title>
+    <desc lang="fr">Doorlopende herhaling.</desc>
+    <category lang="fr">Other</category>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_AA7C949AE372F2D876A27E8F77FECA0D.jpg"/>
   </programme>
   <programme channel="Canvas.fr" start="20261230070000 +0100" stop="20261230164500 +0100">
     <title lang="fr">De Tijdloze Countdown</title>
@@ -83282,7 +83480,7 @@ Réalisateur(s) : Laurence Thiriat
   </programme>
   <programme channel="MotorVisionTV.fr" start="20261230193500 +0100" stop="20261230195500 +0100">
     <title lang="fr">Aquabike : Championnat du monde</title>
-    <desc lang="fr">Depuis 1992, le Championnat du monde d'Aquabike est la compétition de jet ski la plus prestigieuse et l'une des plus rapides du monde des sports nautiques. Sur des circuits spécialement aménagés ou en haute mer, les participants s'affrontent dans des courses palpitantes en catégories ski et runabout et fascinent le public avec toutes sortes de figures acrobatiques à bord de leurs jet skis de plus de 300 chevaux.</desc>
+    <desc lang="fr">Caution, danger of splashing! Since 1992, the Aquabike World Championship has been the most important racing series in the sport of jet skiing and one of the fastest competitions in water sports. On specially designed race courses or on the high seas, the participants engage in thrilling races in the ski and runabout categories and fascinate with all kinds of stunts on their more than 300 hp jet skis.</desc>
     <category lang="fr">Emission sportive / Sports nautiques</category>
   </programme>
   <programme channel="MotorVisionTV.fr" start="20261230195500 +0100" stop="20261230202500 +0100">
@@ -83679,37 +83877,397 @@ Réalisateur(s) : Laurence Thiriat
     <category lang="fr">Programme indéterminé</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/2/15187264.jpg"/>
   </programme>
+  <programme channel="NCI.af" start="20261230000000 +0100" stop="20261230002000 +0100">
+    <title lang="fr">NCI News - S06E77</title>
+    <desc lang="fr">L&amp;apos;actualité de Côte d&amp;apos;Ivoire et du monde sur NCI, présentée en alternance par Ali DIARRASSOUBA et Mélina MAKISSI.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230002000 +0100" stop="20261230002200 +0100">
+    <title lang="fr">Météo - S06E107</title>
+    <desc lang="fr">Les prévisions météorologiques sur la Côte d'Ivoire présentée par Maïmouna Hébrard</desc>
+    <category lang="fr">Divers / Météo</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230002200 +0100" stop="20261230003000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230003000 +0100" stop="20261230005000 +0100">
+    <title lang="fr">Le coffre magic - S03E819</title>
+    <desc lang="fr">Un jeu télévisé de culture générale qui mêle connaissances et chance. Les candidats doivent répondre à des questions et ouvrir des coffres dans l'espoir de décrocher le grand prix</desc>
+    <category lang="fr">Divers / Jeu</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230005000 +0100" stop="20261230011000 +0100">
+    <title lang="fr">Le coffre magic - S03E820</title>
+    <desc lang="fr">Un jeu télévisé de culture générale qui mêle connaissances et chance. Les candidats doivent répondre à des questions et ouvrir des coffres dans l'espoir de décrocher le grand prix</desc>
+    <category lang="fr">Divers / Jeu</category>
+  </programme>
   <programme channel="NCI.af" start="20261230010000 +0100" stop="20261230040000 +0100">
     <title lang="fr">NCI</title>
     <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230011000 +0100" stop="20261230013000 +0100">
+    <title lang="fr">Le coffre magic - S03E821</title>
+    <desc lang="fr">Un jeu télévisé de culture générale qui mêle connaissances et chance. Les candidats doivent répondre à des questions et ouvrir des coffres dans l'espoir de décrocher le grand prix</desc>
+    <category lang="fr">Divers / Jeu</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230013000 +0100" stop="20261230015000 +0100">
+    <title lang="fr">La télé d'ici</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230015000 +0100" stop="20261230020500 +0100">
+    <title lang="fr">La télé d'ici</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230020500 +0100" stop="20261230022000 +0100">
+    <title lang="fr">La télé d'ici</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230022000 +0100" stop="20261230023000 +0100">
+    <title lang="fr">La télé d'ici</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230023000 +0100" stop="20261230025000 +0100">
+    <title lang="fr">Les femmes d'ici</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230025000 +0100" stop="20261230030500 +0100">
+    <title lang="fr">Les femmes d'ici</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230030500 +0100" stop="20261230032500 +0100">
+    <title lang="fr">Les femmes d'ici</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230032500 +0100" stop="20261230035500 +0100">
+    <title lang="fr">Showbuzz</title>
+    <desc lang="fr">Du lundi au vendredi, Dj Mulukuku, Ozone, Carina Style et Mymy Blonde \" dépaporisent \" l'actu des people à 11H30 sur NCI, la Nouvelle Chaine Ivoirienne.</desc>
+    <category lang="fr">Magazine / Magazine du show-biz</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230035500 +0100" stop="20261230040200 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
   </programme>
   <programme channel="NCI.af" start="20261230040000 +0100" stop="20261230070000 +0100">
     <title lang="fr">NCI</title>
     <category lang="fr">Divers / Programme indéterminé</category>
   </programme>
+  <programme channel="NCI.af" start="20261230040200 +0100" stop="20261230042200 +0100">
+    <title lang="fr">Showbuzz</title>
+    <desc lang="fr">Du lundi au vendredi, Dj Mulukuku, Ozone, Carina Style et Mymy Blonde \" dépaporisent \" l'actu des people à 11H30 sur NCI, la Nouvelle Chaine Ivoirienne.</desc>
+    <category lang="fr">Magazine / Magazine du show-biz</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230042200 +0100" stop="20261230044000 +0100">
+    <title lang="fr">Showbuzz</title>
+    <desc lang="fr">Du lundi au vendredi, Dj Mulukuku, Ozone, Carina Style et Mymy Blonde \" dépaporisent \" l'actu des people à 11H30 sur NCI, la Nouvelle Chaine Ivoirienne.</desc>
+    <category lang="fr">Magazine / Magazine du show-biz</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230044000 +0100" stop="20261230050000 +0100">
+    <title lang="fr">La télé d'ici</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230050000 +0100" stop="20261230051500 +0100">
+    <title lang="fr">La télé d'ici</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230051500 +0100" stop="20261230053000 +0100">
+    <title lang="fr">La télé d'ici</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230053000 +0100" stop="20261230054000 +0100">
+    <title lang="fr">La télé d'ici</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230054000 +0100" stop="20261230063000 +0100">
+    <title lang="fr">Clips</title>
+    <desc lang="fr">Une sélection de clips vidéo divers pour débuter ou achever la journée en beauté.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230063000 +0100" stop="20261230070000 +0100">
+    <title lang="fr">NCI Reportages</title>
+    <desc lang="fr">Plongez au coeur de la société ivoirienne comme jamais auparavant. Reportages, dossiers, enquêtes chocs, NCI vous entraîne dans le quotidien des ivoiriens.</desc>
+    <category lang="fr">Magazine / Magazine de société</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230070000 +0100" stop="20261230080000 +0100">
+    <title lang="fr">Clips</title>
+    <desc lang="fr">Une sélection de clips vidéo divers pour débuter ou achever la journée en beauté.</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
   <programme channel="NCI.af" start="20261230070000 +0100" stop="20261230100000 +0100">
     <title lang="fr">NCI</title>
     <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230080000 +0100" stop="20261230081500 +0100">
+    <title lang="fr">Jurassic World : La Colo du Crétacé - S01E37</title>
+    <desc lang="fr">Six adolescents participent à un camp de vacances de l'autre côté d'Isla Nublar. Ils doivent s'unir pour survivre lorsque les dinosaures se mettent à ravager l'île...</desc>
+    <category lang="fr">Série / Série d'animation</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230081500 +0100" stop="20261230083000 +0100">
+    <title lang="fr">Agent K.C. - S01E24</title>
+    <desc lang="fr">K.C. et Ernie n'arrêtent pas de se disputer. Mais leur mission tourne mal et ils se retrouvent enfermés dans une salle des coffres. Ils n'ont pas d'autres choix que de s'entendre pour sortir de là avant de manquer d'air...</desc>
+    <category lang="fr">Série / Série jeunesse</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230083000 +0100" stop="20261230090000 +0100">
+    <title lang="fr">Nostalgie Hits - S05E93</title>
+    <desc lang="fr">Les meilleurs hits IVOIRE, AFRIQUE et INTER de la saison 2026-2027 se succèdent sur NCI. Les plus grosses claques sont ici sur NCI dans NOSTALGIE HITS</desc>
+    <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230090000 +0100" stop="20261230092000 +0100">
+    <title lang="fr">La quotidienne info</title>
+    <desc lang="fr">L'essentiel de l'actualité du jour, les grands sujets qui font débat, des invités qui répondent aux questions et des duels d'opinions francs et sans filtre.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230092000 +0100" stop="20261230094000 +0100">
+    <title lang="fr">La quotidienne info</title>
+    <desc lang="fr">L'essentiel de l'actualité du jour, les grands sujets qui font débat, des invités qui répondent aux questions et des duels d'opinions francs et sans filtre.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230094000 +0100" stop="20261230100000 +0100">
+    <title lang="fr">La quotidienne info</title>
+    <desc lang="fr">L'essentiel de l'actualité du jour, les grands sujets qui font débat, des invités qui répondent aux questions et des duels d'opinions francs et sans filtre.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230100000 +0100" stop="20261230104500 +0100">
+    <title lang="fr">Simplement Ana - S01E27</title>
+    <desc lang="fr">Ana Ocampo est une femme de 50 ans qui va devoir divorcer après avoir découvert que son mari, Horacio, la trompe avec une jeune femme, Adelaida Gómez. Au milieu de sa solitude, Ana découvre que la fin de son mariage est pour elle une chance de profiter enfin de la vie et devenir plus forte. Elle rencontre Joaquín Cortés, qui lui assure qu&amp;apos;elle est la femme de sa vie. Mais Horacio se rend compte que mettre fin à sa relation avec Ana était une erreur...</desc>
+    <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="NCI.af" start="20261230100000 +0100" stop="20261230130000 +0100">
     <title lang="fr">NCI</title>
     <category lang="fr">Divers / Programme indéterminé</category>
   </programme>
+  <programme channel="NCI.af" start="20261230104500 +0100" stop="20261230110000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230110000 +0100" stop="20261230112000 +0100">
+    <title lang="fr">Les femmes d'ici</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230112000 +0100" stop="20261230113500 +0100">
+    <title lang="fr">Les femmes d'ici</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230113500 +0100" stop="20261230115500 +0100">
+    <title lang="fr">Les femmes d'ici</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230115500 +0100" stop="20261230120000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230120000 +0100" stop="20261230122600 +0100">
+    <title lang="fr">L'effet papillon - S02E17</title>
+    <desc lang="fr">Grisé par le regard neuf que le quartier pose sur \" celui qui a gagné \", Franck rejoue en cachette. Un pronostiqueur en ligne, le \" Coach \", lui vend des coupons \" sûrs \". Une grosse mise s&amp;apos;effondre en plein dépôt ; un casier se fracasse au sol, le patron l&amp;apos;humilie devant tout le monde. Ce n&amp;apos;est plus l&amp;apos;argent que Franck poursuit, c&amp;apos;est le besoin que \" ça passe \". Pour se refaire, la nuit, il ouvre sans bruit la caisse du mariage, y prend cent mille francs et repose le carnet de Sandra exactement à sa place. Le mensonge est désormais un vol ; l&amp;apos;engrenage est enclenché.</desc>
+    <category lang="fr">Série / Série dramatique</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230122600 +0100" stop="20261230123000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230123000 +0100" stop="20261230134500 +0100">
+    <title lang="fr">Showbuzz</title>
+    <desc lang="fr">Les chroniqueurs "dépaporisent" l'actu des people sur NCI, la Nouvelle Chaine Ivoirienne.</desc>
+    <category lang="fr">Magazine / Magazine du show-biz</category>
+  </programme>
   <programme channel="NCI.af" start="20261230130000 +0100" stop="20261230160000 +0100">
     <title lang="fr">NCI</title>
     <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230134500 +0100" stop="20261230135000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230135000 +0100" stop="20261230140000 +0100">
+    <title lang="fr">NCI JT 12h50 - S05E108</title>
+    <desc lang="fr">L&amp;apos;actualité de Côte d&amp;apos;Ivoire et du monde en images sur NCI.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230140000 +0100" stop="20261230140500 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230140500 +0100" stop="20261230142500 +0100">
+    <title lang="fr">Les femmes d'ici</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230142500 +0100" stop="20261230144000 +0100">
+    <title lang="fr">Les femmes d'ici</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230144000 +0100" stop="20261230150000 +0100">
+    <title lang="fr">Les femmes d'ici</title>
+    <desc lang="fr">\" Les Femmes d'Ici \", le talk-show où Elles se racontent, débattent et se retrouvent. Toutes les voix comptent ! Société, vie, leadership : on en parle, à notre façon. Du lundi au vendredi à 13H05 sur NCI \"</desc>
+    <category lang="fr">Magazine / Magazine de la femme</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230150000 +0100" stop="20261230150500 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230150500 +0100" stop="20261230153100 +0100">
+    <title lang="fr">L'effet papillon - S02E17</title>
+    <desc lang="fr">Grisé par le regard neuf que le quartier pose sur \" celui qui a gagné \", Franck rejoue en cachette. Un pronostiqueur en ligne, le \" Coach \", lui vend des coupons \" sûrs \". Une grosse mise s&amp;apos;effondre en plein dépôt ; un casier se fracasse au sol, le patron l&amp;apos;humilie devant tout le monde. Ce n&amp;apos;est plus l&amp;apos;argent que Franck poursuit, c&amp;apos;est le besoin que \" ça passe \". Pour se refaire, la nuit, il ouvre sans bruit la caisse du mariage, y prend cent mille francs et repose le carnet de Sandra exactement à sa place. Le mensonge est désormais un vol ; l&amp;apos;engrenage est enclenché.</desc>
+    <category lang="fr">Série / Série dramatique</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230153100 +0100" stop="20261230153500 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230153500 +0100" stop="20261230162000 +0100">
+    <title lang="fr">Simplement Ana - S01E28</title>
+    <desc lang="fr">Ana Ocampo est une femme de 50 ans qui va devoir divorcer après avoir découvert que son mari, Horacio, la trompe avec une jeune femme, Adelaida Gómez. Au milieu de sa solitude, Ana découvre que la fin de son mariage est pour elle une chance de profiter enfin de la vie et devenir plus forte. Elle rencontre Joaquín Cortés, qui lui assure qu&amp;apos;elle est la femme de sa vie. Mais Horacio se rend compte que mettre fin à sa relation avec Ana était une erreur...</desc>
+    <category lang="fr">Série / Série dramatique</category>
   </programme>
   <programme channel="NCI.af" start="20261230160000 +0100" stop="20261230190000 +0100">
     <title lang="fr">NCI</title>
     <category lang="fr">Divers / Programme indéterminé</category>
   </programme>
+  <programme channel="NCI.af" start="20261230162000 +0100" stop="20261230163000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230163000 +0100" stop="20261230165500 +0100">
+    <title lang="fr">Castes, les amours interdites - S01E13</title>
+    <desc lang="fr">Lamine découvre qu'Habsatou n'était pas malade et charge Rokhya d'enquêter sur ce complot. Paniquée, Awa supplie Driss et Alioum de l'éloigner à tout prix.</desc>
+    <category lang="fr">Série / Série dramatique</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230165500 +0100" stop="20261230172000 +0100">
+    <title lang="fr">Castes, les amours interdites - S01E14</title>
+    <desc lang="fr">Lamine charge Awa de proposer une alliance stratégique aux Gouby pour conclure l'achat de leur cimenterie. Madame Gouby accepte et met sur la table le nom d'Aïcha, l'une de ses six filles. Driss, flairant le danger, manœuvre en douce pour échapper à ce mariage arrangé. Alioum, qui vient de promettre à Marie de rendre leur amour officiel, est pris au dépourvu. Le deal familial tourne au casse-tête sentimental.</desc>
+    <category lang="fr">Série / Série dramatique</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230172000 +0100" stop="20261230175000 +0100">
+    <title lang="fr">Showbuzz</title>
+    <desc lang="fr">Du lundi au vendredi, Dj Mulukuku, Ozone, Carina Style et Mymy Blonde \" dépaporisent \" l'actu des people à 11H30 sur NCI, la Nouvelle Chaine Ivoirienne.</desc>
+    <category lang="fr">Magazine / Magazine du show-biz</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230175000 +0100" stop="20261230181000 +0100">
+    <title lang="fr">Showbuzz</title>
+    <desc lang="fr">Du lundi au vendredi, Dj Mulukuku, Ozone, Carina Style et Mymy Blonde \" dépaporisent \" l'actu des people à 11H30 sur NCI, la Nouvelle Chaine Ivoirienne.</desc>
+    <category lang="fr">Magazine / Magazine du show-biz</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230181000 +0100" stop="20261230183000 +0100">
+    <title lang="fr">Showbuzz</title>
+    <desc lang="fr">Du lundi au vendredi, Dj Mulukuku, Ozone, Carina Style et Mymy Blonde \" dépaporisent \" l'actu des people à 11H30 sur NCI, la Nouvelle Chaine Ivoirienne.</desc>
+    <category lang="fr">Magazine / Magazine du show-biz</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230183000 +0100" stop="20261230185000 +0100">
+    <title lang="fr">Le coffre magic - S03E822</title>
+    <desc lang="fr">Un jeu télévisé de culture générale qui mêle connaissances et chance. Les candidats doivent répondre à des questions et ouvrir des coffres dans l'espoir de décrocher le grand prix</desc>
+    <category lang="fr">Divers / Jeu</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230185000 +0100" stop="20261230191000 +0100">
+    <title lang="fr">Le coffre magic - S03E823</title>
+    <desc lang="fr">Un jeu télévisé de culture générale qui mêle connaissances et chance. Les candidats doivent répondre à des questions et ouvrir des coffres dans l'espoir de décrocher le grand prix</desc>
+    <category lang="fr">Divers / Jeu</category>
+  </programme>
   <programme channel="NCI.af" start="20261230190000 +0100" stop="20261230220000 +0100">
     <title lang="fr">NCI</title>
     <category lang="fr">Divers / Programme indéterminé</category>
   </programme>
+  <programme channel="NCI.af" start="20261230191000 +0100" stop="20261230193000 +0100">
+    <title lang="fr">Le coffre magic - S03E824</title>
+    <desc lang="fr">Un jeu télévisé de culture générale qui mêle connaissances et chance. Les candidats doivent répondre à des questions et ouvrir des coffres dans l'espoir de décrocher le grand prix</desc>
+    <category lang="fr">Divers / Jeu</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230193000 +0100" stop="20261230195000 +0100">
+    <title lang="fr">La télé d'ici</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230195000 +0100" stop="20261230200500 +0100">
+    <title lang="fr">La télé d'ici</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230200500 +0100" stop="20261230202000 +0100">
+    <title lang="fr">La télé d'ici</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230202000 +0100" stop="20261230203000 +0100">
+    <title lang="fr">La télé d'ici</title>
+    <desc lang="fr">Autour de Cheick Yvhane et ses chroniqueurs, les acteurs majeurs de la société ivoirienne et d&amp;apos;Afrique se succèdent et se prononcent sur les sujets d&amp;apos;intérêt général dans une ambiance bon enfant</desc>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230203000 +0100" stop="20261230205000 +0100">
+    <title lang="fr">La quotidienne info</title>
+    <desc lang="fr">L'essentiel de l'actualité du jour, les grands sujets qui font débat, des invités qui répondent aux questions et des duels d'opinions francs et sans filtre.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230205000 +0100" stop="20261230211000 +0100">
+    <title lang="fr">NCI News</title>
+    <desc lang="fr">Le point sur l'actualité de la journée dans un format facilement accessible.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230211000 +0100" stop="20261230215800 +0100">
+    <title lang="fr">La quotidienne info</title>
+    <desc lang="fr">L'essentiel de l'actualité du jour, les grands sujets qui font débat, des invités qui répondent aux questions et des duels d'opinions francs et sans filtre.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230215800 +0100" stop="20261230220000 +0100">
+    <title lang="fr">Météo - S06E108</title>
+    <desc lang="fr">Les prévisions météorologiques sur la Côte d'Ivoire présentée par Maïmouna Hébrard</desc>
+    <category lang="fr">Divers / Météo</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230220000 +0100" stop="20261230222600 +0100">
+    <title lang="fr">L'effet papillon - S02E18</title>
+    <desc lang="fr">En façade, tout va bien: Franck paie le tissu de la robe, l&amp;apos;acompte de la couturière, joue les grands seigneurs \" Monsieur Je-gère \". En vérité, la caisse se vide, les coupons cassent, et il se tourne vers Vié Moussa, l&amp;apos;usurier du quartier, pour continuer à jouer et colmater les trous. Les dettes s&amp;apos;empilent ; une nuit, dans une ruelle, les hommes de Moussa le corrigent et lui accordent \" une semaine \". Pris entre les échéances et les mensonges à Sandra, à sa mère, à son patron Franck s&amp;apos;enfonce : chaque solution creuse un trou plus grand que celui qu&amp;apos;elle bouche.</desc>
+    <category lang="fr">Série / Série dramatique</category>
+  </programme>
   <programme channel="NCI.af" start="20261230220000 +0100" stop="20261231010000 +0100">
     <title lang="fr">NCI</title>
     <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230222600 +0100" stop="20261230223000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230223000 +0100" stop="20261230224500 +0100">
+    <title lang="fr">Focus faits divers</title>
+    <desc lang="fr">Retour sur ces histoires fortes qui ont marqué l'actualité et les mémoires de la société ivoirienne : faits insolites, témoignages, drames et histoires heureuses.</desc>
+    <category lang="fr">Magazine / Magazine de société</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230224500 +0100" stop="20261230231000 +0100">
+    <title lang="fr">Une note d'espoir</title>
+    <desc lang="fr">Sol, une femme dévouée à sa famille, se retrouve endettée. Un jour, une occasion inimaginable de gagner de l'argent se présente. Elle est invitée à travailler par un vieil ami, ce qui lui vaut bien des ennuis.</desc>
+    <category lang="fr">Feuilleton / Feuilleton sentimental</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230231000 +0100" stop="20261230233500 +0100">
+    <title lang="fr">Une note d'espoir</title>
+    <desc lang="fr">Sol, une femme dévouée à sa famille, se retrouve endettée. Un jour, une occasion inimaginable de gagner de l'argent se présente. Elle est invitée à travailler par un vieil ami, ce qui lui vaut bien des ennuis.</desc>
+    <category lang="fr">Feuilleton / Feuilleton sentimental</category>
+  </programme>
+  <programme channel="NCI.af" start="20261230233500 +0100" stop="20261231000000 +0100">
+    <title lang="fr">Comblage</title>
+    <desc lang="fr">De courts moments présentés entre deux programmes.</desc>
+    <category lang="fr">Divers / Divertissement</category>
   </programme>
   <programme channel="NOVO19.fr" start="20261230003900 +0100" stop="20261230021700 +0100">
     <title lang="fr">Amis publics</title>
@@ -83850,7 +84408,7 @@ Réalisateur(s) : Laurence Thiriat
   </programme>
   <programme channel="NT1.fr" start="20261230115000 +0100" stop="20261230122000 +0100">
     <title lang="fr">Clap, le magazine culturel</title>
-    <desc lang="fr">Chaque semaine, un magazine consacré à l'actualité du cinéma, des séries américaines et de la fiction française.</desc>
+    <desc lang="fr">Best of - Noël 2026</desc>
     <category lang="fr">Magazine / Magazine culturel</category>
   </programme>
   <programme channel="NT1.fr" start="20261230122000 +0100" stop="20261230122500 +0100">
@@ -87069,7 +87627,7 @@ Réalisateur(s) : Laurence Thiriat
   </programme>
   <programme channel="NickelodeonJunior.fr" start="20261230170000 +0100" stop="20261230172400 +0100">
     <title lang="fr">Les véto-sorciers et les animaux magiques - S01E19</title>
-    <desc lang="fr">Annette et Clarion font équipe avec l'apprenti Mage Forestier. Thaddeus demande de l'aide aux véto-sorciers, mais Annette pense qu'elle est trop petite.</desc>
+    <desc lang="fr">Les apprentis se rendent dans les Bois Ensorcelés et rencontrent Thaddeus, l'apprenti Mage Forestier. Lorsqu'Emilios est en danger, ils font équipe avec Thaddeus pour le sauver. // Annette a peur d'être trop petite pour devenir véto-sorcière. En observant le grand-père de Clarion, elle comprend qu'une petite solution peut parfois avoir de grands résultats. Le Dr Talon la félicite.</desc>
     <category lang="fr">Série / Série d'animation</category>
   </programme>
   <programme channel="NickelodeonJunior.fr" start="20261230170300 +0100" stop="20261230172500 +0100">
@@ -106601,9 +107159,8 @@ Réalisateur(s) : Sophie Peyrard
   </programme>
   <programme channel="TCM.fr" start="20261230044500 +0100" stop="20261230070500 +0100">
     <title lang="fr">Tendresse</title>
-    <desc lang="fr">La saga d'une famille d'émigrants originaire de Norvège vivant dans une petite maison à San Francisco, en Californie, au début du XXe siècle.</desc>
-    <category lang="fr">Comédie</category>
-    <icon src="https://images.voomotion.be/Events/2025/11/24/16/2618163_A.jpg"/>
+    <desc lang="fr">En 1910, aux Etats-Unis. Un couple d'émigrants d'origine norvégienne a fait souche sur la côte Ouest. Trois filles et un garçon sont nés. Tous habitent une vieille maison à San Francisco et joignent péniblement les deux bouts. Malgré tout, la vie sous le ciel californien reste supportable, pour ne pas dire relativement agréable. L'oncle Chris prodigue ses conseils à la famille, tandis que le propriétaire, un vieux gentleman très "britannique", lit des histoires, le soir, à la veillée...</desc>
+    <category lang="fr">Film / Comédie dramatique</category>
   </programme>
   <programme channel="TCM.fr" start="20261230070500 +0100" stop="20261230083000 +0100">
     <title lang="fr">The Extra Day</title>
@@ -107999,17 +108556,17 @@ Réalisateur(s) : Sophie Peyrard
   <programme channel="TL7SaintEtienne.fr" start="20261230051400 +0100" stop="20261230052900 +0100">
     <title lang="fr">Grand tourisme</title>
     <desc lang="fr">Reportage touristique, sur les meilleurs destinations à découvrir.</desc>
-    <category lang="fr">Magazine / Magazine du tourisme</category>
+    <category lang="fr">Magazine</category>
   </programme>
   <programme channel="TL7SaintEtienne.fr" start="20261230052900 +0100" stop="20261230054400 +0100">
     <title lang="fr">JT TL7</title>
     <desc lang="fr">Le JT dédié à l'actualités de la Loire.</desc>
-    <category lang="fr">Divers / Journal</category>
+    <category lang="fr">Divers</category>
   </programme>
   <programme channel="TL7SaintEtienne.fr" start="20261230054400 +0100" stop="20261230060100 +0100">
     <title lang="fr">JT des autres</title>
     <desc lang="fr">Journal télévisé d'informations nationales et internationales.</desc>
-    <category lang="fr">Divers / Journal</category>
+    <category lang="fr">Divers</category>
   </programme>
   <programme channel="TL7SaintEtienne.fr" start="20261230060100 +0100" stop="20261230062100 +0100">
     <title lang="fr">Après match</title>
@@ -114262,12 +114819,13 @@ Les meilleurs plongeurs au monde se livrent une chaude compétition au Bali.
   <programme channel="TVMonaco.fr" start="20261230050500 +0100" stop="20261230054000 +0100">
     <title lang="fr">Panique Satanique : L'affaire Peter Ellis - S01E06</title>
     <desc lang="fr">Plongez dans l'affaire Peter Ellis, l'un des scandales criminels les plus controversés des années 90. À Christchurch, en 1991, une hystérie collective autour de rituels sataniques et d'abus d'enfants a conduit à l'emprisonnement injustifié de cet éducateur. À travers des archives inédites et des interviews poignantes, cette série dévoile comment préjugés et panique médiatique ont engendré une erreur judiciaire qui a mis 30 ans à être réparée.</desc>
-    <category lang="fr">Documentaire / Documentaire société</category>
+    <category lang="fr">Documentaire</category>
+    <icon src="https://img1.oqee.net/pictures/6949228/wide_generic/h1080"/>
   </programme>
   <programme channel="TVMonaco.fr" start="20261230054000 +0100" stop="20261230061000 +0100">
     <title lang="fr">La science en vrai !</title>
     <desc lang="fr">La Méditerranée se réchauffe près de 20 % plus vite que la moyenne mondiale, bouleversant ses écosystèmes et sa biodiversité. Corail rouge, posidonie et espèces marines sont directement touchés par ces transformations. Trois reportages explorent cette \" tropicalisation \" de la Méditerranée et les solutions pour préserver ses écosystèmes.</desc>
-    <category lang="fr">Magazine / Magazine scientifique</category>
+    <category lang="fr">Magazine</category>
   </programme>
   <programme channel="TVMonaco.fr" start="20261230061000 +0100" stop="20261230064500 +0100">
     <title lang="fr">Noël en rouge et blanc</title>
@@ -120168,32 +120726,32 @@ Les meilleurs plongeurs au monde se livrent une chaude compétition au Bali.
   </programme>
   <programme channel="Telenantes.fr" start="20261230050100 +0100" stop="20261230050700 +0100">
     <title lang="fr">Nantes soir</title>
-    <category lang="fr">Divers / Journal</category>
+    <category lang="fr">Autre</category>
   </programme>
   <programme channel="Telenantes.fr" start="20261230050700 +0100" stop="20261230052000 +0100">
     <title lang="fr">Grand Format</title>
-    <desc lang="fr">Une couverture "grand format" pour les grands événements d'actualité en Loire-Atlantique.</desc>
-    <category lang="fr">Magazine / Magazine d'information</category>
+    <desc lang="fr">A chaque grand événement d'actualité en Loire-Atlantique, Télénantes se mobilise et vous propose une couverture "grand format".</desc>
+    <category lang="fr">Culture Infos</category>
   </programme>
   <programme channel="Telenantes.fr" start="20261230052000 +0100" stop="20261230053200 +0100">
     <title lang="fr">Nantes matin</title>
-    <category lang="fr">Divers / Journal</category>
+    <category lang="fr">Autre</category>
   </programme>
   <programme channel="Telenantes.fr" start="20261230053200 +0100" stop="20261230053800 +0100">
     <title lang="fr">Nantes soir</title>
-    <category lang="fr">Divers / Journal</category>
+    <category lang="fr">Autre</category>
   </programme>
   <programme channel="Telenantes.fr" start="20261230053800 +0100" stop="20261230055000 +0100">
     <title lang="fr">Nantes matin</title>
-    <category lang="fr">Divers / Journal</category>
+    <category lang="fr">Autre</category>
   </programme>
   <programme channel="Telenantes.fr" start="20261230055000 +0100" stop="20261230055600 +0100">
     <title lang="fr">Nantes soir</title>
-    <category lang="fr">Divers / Journal</category>
+    <category lang="fr">Autre</category>
   </programme>
   <programme channel="Telenantes.fr" start="20261230055600 +0100" stop="20261230060000 +0100">
     <title lang="fr">Bon à savoir</title>
-    <category lang="fr">Magazine / Magazine d'information</category>
+    <category lang="fr">Culture Infos</category>
   </programme>
   <programme channel="Telenantes.fr" start="20261230060000 +0100" stop="20261230060200 +0100">
     <title lang="fr">Météo</title>
@@ -144985,6 +145543,38 @@ Pour s’échapper de sa routine, Pauline, 34 ans a démissionné de son poste c
     <title lang="fr">Shelters. Eight Stories</title>
     <category lang="fr">Série / Série Autre</category>
   </programme>
+  <programme channel="oqee.1335" start="20261230010000 +0100" stop="20261230040000 +0100">
+    <title lang="fr">Lutte TV</title>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="oqee.1335" start="20261230040000 +0100" stop="20261230070000 +0100">
+    <title lang="fr">Lutte TV</title>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="oqee.1335" start="20261230070000 +0100" stop="20261230100000 +0100">
+    <title lang="fr">Lutte TV</title>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="oqee.1335" start="20261230100000 +0100" stop="20261230130000 +0100">
+    <title lang="fr">Lutte TV</title>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="oqee.1335" start="20261230130000 +0100" stop="20261230160000 +0100">
+    <title lang="fr">Lutte TV</title>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="oqee.1335" start="20261230160000 +0100" stop="20261230190000 +0100">
+    <title lang="fr">Lutte TV</title>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="oqee.1335" start="20261230190000 +0100" stop="20261230220000 +0100">
+    <title lang="fr">Lutte TV</title>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="oqee.1335" start="20261230220000 +0100" stop="20261231010000 +0100">
+    <title lang="fr">Lutte TV</title>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
   <programme channel="oqee.1338" start="20261230013400 +0100" stop="20261230013900 +0100">
     <title lang="fr">Les temps forts</title>
     <category lang="fr">Magazine sportif / Arts martiaux</category>
@@ -147928,6 +148518,38 @@ Il raconte son histoire depuis sa prison en Ukraine?</desc>
     <title lang="fr">Under Siege</title>
     <desc lang="fr">Lorsqu'un agent de la CIA renégat et ses mercenaires s'emparent d'un cuirassé américain pour récupérer ses ogives nucléaires, la seule personne à bord qui puisse sauver la mise est le chef cuisinier, qui se trouve être un ancien Navy SEAL.</desc>
   </programme>
+  <programme channel="oqee.1373" start="20261230081252 +0100" stop="20261230103329 +0100">
+    <title lang="fr">USS Indianapolis</title>
+    <desc lang="fr">Juillet 1945. Le navire américain USS INDIANAPOLIS, commandé par le capitaine McVay (Nicolas Cage), est en mission secrète. Parti livrer des composants de la bombe atomique larguée sur Hiroshima, il est torpillé à son retour par les japonais et sombre dans l’Océan Pacifique.</desc>
+  </programme>
+  <programme channel="oqee.1373" start="20261230103330 +0100" stop="20261230123618 +0100">
+    <title lang="fr">Never back down</title>
+    <desc lang="fr">Nouveau venu à Orlando, Jake, jeune garçon au passé trouble, est humilié aux poings par Ryan, gros dur du campus qui appartient à une ligue de combats illégaux. Un ami le présente alors à un coach charismatique qui va lui enseigner une discipline mélangeant divers arts martiaux...</desc>
+  </programme>
+  <programme channel="oqee.1373" start="20261230123619 +0100" stop="20261230143102 +0100">
+    <title lang="fr">The Adventurers</title>
+    <desc lang="fr">Les plus grands voleurs du monde unissent leurs forces pour réaliser le casse de leur vie. Mais lorsqu'ils sont poursuivis à travers toute l'Europe par un détective français de légende, ils vont devoir passer à la vitesse supérieure.</desc>
+  </programme>
+  <programme channel="oqee.1373" start="20261230143103 +0100" stop="20261230165202 +0100">
+    <title lang="fr">Manipulation criminelle</title>
+    <desc lang="fr">Un ancien pompier du Cap est obligé de se battre pour sa vie après avoir été accusé du meurtre de sa femme.</desc>
+  </programme>
+  <programme channel="oqee.1373" start="20261230165203 +0100" stop="20261230183445 +0100">
+    <title lang="fr">Stratton</title>
+    <desc lang="fr">Stratton, agent du MI6, s’infiltre avec son coéquipier Marty dans un laboratoire iranien pour intercepter le vol de molécules chimiques mortelles. Mais à leur arrivée, celles-ci ont déjà disparu et la mission tourne mal…</desc>
+  </programme>
+  <programme channel="oqee.1373" start="20261230183446 +0100" stop="20261230201657 +0100">
+    <title lang="fr">Empire State</title>
+    <desc lang="fr">L'histoire vraie d'un braquage de fourgons blindés survenu à New York en 1982, et considéré, à l'époque, comme le plus important de toute l'histoire des États-Unis.</desc>
+  </programme>
+  <programme channel="oqee.1373" start="20261230201658 +0100" stop="20261230222512 +0100">
+    <title lang="fr">A better tomorrow</title>
+    <desc lang="fr">Un ancien contrebandier chinois tente de recommencer sa vie et de renouer avec son frère policier après sa sortie de prison, mais son passé criminel le rattrape lorsque ses anciens associés le forcent à revenir dans le trafic.</desc>
+  </programme>
+  <programme channel="oqee.1373" start="20261230222513 +0100" stop="20261231000608 +0100">
+    <title lang="fr">Turbo Kid</title>
+    <desc lang="fr">La civilisation a été détruite et les rares survivants tentent de s'organiser. Le Kid erre, se construisant des armes avec ce qui lui tombe sous la main. Il finit par devenir ami avec Apple, une jeune femme dynamique et un peu envahissante.</desc>
+  </programme>
   <programme channel="oqee.1375" start="20261230001310 +0100" stop="20261230021508 +0100">
     <title lang="fr">Spectacles - S01E04</title>
     <desc lang="fr">Sur la scène du Zenith de Paris, Franck Dubosc revient avec un nouveau spectacle rempli d’anecdotes personnelles, de confidences hilarantes et de souvenirs (presque) vrais. Entre nostalgie, autodérision et improvisation, il raconte sa vie à sa façon : décalée, touchante et toujours irrésistiblement drôle.</desc>
@@ -148161,6 +148783,46 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
     <title lang="fr">Haute couture</title>
     <desc lang="fr">Alors qu'elle est encore une enfant, Tilly quitte l'Australie profonde à la poursuite de sa passion: la mode. Vingt ans plus tard, après avoir voyagé aux quatre coins du monde, elle revient dans sa ville natale. Les choses ont depuis bien changé ...</desc>
   </programme>
+  <programme channel="oqee.1385" start="20261230072442 +0100" stop="20261230090150 +0100">
+    <title lang="fr">La mecanique de l'ombre</title>
+    <desc lang="fr">Deux ans après un «burn-out», Duval est toujours au chômage. Contacté par un homme d’affaire énigmatique, il se voit proposer un travail simple: retranscrire des écoutes téléphoniques. Aux abois financièrement, Duval accepte sans s’interroger sur la finalité de l’organisation qui l’emploie.</desc>
+  </programme>
+  <programme channel="oqee.1385" start="20261230090151 +0100" stop="20261230105143 +0100">
+    <title lang="fr">Un hologramme pour le roi</title>
+    <desc lang="fr">Un homme d'affaires américain en faillite accepte le job de sa vie et se rend en Arabie saoudite dans le but de vendre une technologie d'hologramme à un puissant monarque.</desc>
+  </programme>
+  <programme channel="oqee.1385" start="20261230105144 +0100" stop="20261230123342 +0100">
+    <title lang="fr">Altamira</title>
+    <desc lang="fr">1878, près de Santander. Marcelino Sanz, un paléontologue amateur, découvre dans une grotte des peintures rupestres. Mais sa découverte agite le clergé ; Monseigneur tente de manipuler sa femme, Conchita, et sa fille, en tentant de les éloigner de l'influence rationaliste de Marcelino.</desc>
+  </programme>
+  <programme channel="oqee.1385" start="20261230123343 +0100" stop="20261230141206 +0100">
+    <title lang="fr">Bus 657</title>
+    <desc lang="fr">Luke Vaughn (Jeffrey Dean Morgan), un père désespéré, braque le casino du chef de la mafia Pope Silva (Robert De Niro) pour sauver sa fille malade. Le braquage tourne mal, obligeant Vaughn et son équipe à détourner un bus pour s’échapper.</desc>
+  </programme>
+  <programme channel="oqee.1385" start="20261230141207 +0100" stop="20261230162856 +0100">
+    <title lang="fr">Stella, une vie allemande</title>
+    <desc lang="fr">Stella, grandit à Berlin sous le régime nazi. Elle rêve d'une carrière de chanteuse de jazz, malgré toutes les mesures répressives. Finalement contrainte de se cacher avec ses parents en 1944, sa vie se transforme en une tragédie coupable.</desc>
+  </programme>
+  <programme channel="oqee.1385" start="20261230162857 +0100" stop="20261230181001 +0100">
+    <title lang="fr">Evelyn</title>
+    <desc lang="fr">Depuis que sa femme a déserté le foyer, Desmond Doyle se débrouille tant bien que mal pour élever seul ses trois jeunes enfants, mais dans l'Irlande puritaine des années Cinquante, cette situation est inacceptable. L'Etat décide de placer les petits en institution religieuse.</desc>
+  </programme>
+  <programme channel="oqee.1385" start="20261230181002 +0100" stop="20261230200208 +0100">
+    <title lang="fr">The United States of Leland</title>
+    <desc lang="fr">Leland Fitzgerald, un frêle adolescent de seize ans, poignarde à mort un jeune garçon et se retrouve dans un centre de détention pour mineur. Il y fait la connaissance du professeur Pearl Madison avec lequel il développe une relation privilégiée.</desc>
+  </programme>
+  <programme channel="oqee.1385" start="20261230200209 +0100" stop="20261230220410 +0100">
+    <title lang="fr">Une famille sur le ring</title>
+    <desc lang="fr">L’ancien catcheur Ricky et sa femme Julia vivent de leurs représentations avec leurs enfants, Saraya et Zak. Lorsque le frère et la sœur ont l’opportunité de passer des auditions pour la WWE, ils apprennent que devenir une Superstar WWE est bien plus exigeant qu’ils ne l’auraient imaginé.</desc>
+  </programme>
+  <programme channel="oqee.1385" start="20261230220411 +0100" stop="20261230234828 +0100">
+    <title lang="fr">Kill the Gringo</title>
+    <desc lang="fr">Un chauffeur de fuite, arrêté au Mexique avec de l'argent volé, est emprisonné à El Pueblito, une prison chaotique dirigée par un gang. Connu sous le nom de « le Gringo », il découvre un complot du chef du crime Javi visant à prélever le foie d’un garçon pour une greffe.</desc>
+  </programme>
+  <programme channel="oqee.1385" start="20261230234829 +0100" stop="20261231015320 +0100">
+    <title lang="fr">Le Prix de la Rédemption</title>
+    <desc lang="fr">Après seize ans de prison pour meurtre, Adam retrouve son quartier avec l’espoir de rencontrer le fils qu’il n’a jamais connu. Mais le frère de sa victime rôde. Mike, lui, veut échapper au trafic de son oncle. Quand leurs destins se croisent, une spirale de violence s’enclenche.</desc>
+  </programme>
   <programme channel="oqee.1386" start="20261230012349 +0100" stop="20261230025556 +0100">
     <title lang="fr">Le carrefour du parc</title>
     <desc lang="fr">10 personnes, 5 voitures, 1 jour… seulement à Los Angeles.  « Park » se déroule en une journée, dans un parc public de Los Angeles, alors que 11 résidents mécontents trouvent à la fois l'amour et la perte de façon inattendue.</desc>
@@ -148176,6 +148838,42 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
   <programme channel="oqee.1386" start="20261230060837 +0100" stop="20261230074701 +0100">
     <title lang="fr">Une famille 2 en 1</title>
     <desc lang="fr">Veuf, Frank se rend à une réunion d'anciens étudiants et y retrouve Helen, son ex-petite amie, elle aussi restée seule après le décès de son mari. Le courant passe immédiatement et le couple décide rapidement de s'installer ensemble.</desc>
+  </programme>
+  <programme channel="oqee.1386" start="20261230074702 +0100" stop="20261230094621 +0100">
+    <title lang="fr">Big Mommas: Like Father, Like Son</title>
+    <desc lang="fr">L'agent du FBI Malcolm Turner et son beau-fils Trent s'infiltrent dans une école d'arts du spectacle pour filles après que Trent ait été témoin d'un meurtre.</desc>
+  </programme>
+  <programme channel="oqee.1386" start="20261230094622 +0100" stop="20261230115144 +0100">
+    <title lang="fr">Bogus</title>
+    <desc lang="fr">A la mort de sa mère, Albert, quitte Las Vegas et son monde de paillettes, de clowns et magiciens pour trouver une nouvelle maman, la meilleure amie d'enfance de sa mère.</desc>
+  </programme>
+  <programme channel="oqee.1386" start="20261230115145 +0100" stop="20261230132855 +0100">
+    <title lang="fr">Détestables Nous</title>
+    <desc lang="fr">Trois amis d'enfance organisent un complot afin de trouver une copine pour Barry, leur ami d'enfance insupportable, vulgaire et désagréable. Leur plan se retourne contre eux quand sa nouvelle petite amie se révèle tout aussi détestable que lui.</desc>
+  </programme>
+  <programme channel="oqee.1386" start="20261230132856 +0100" stop="20261230151117 +0100">
+    <title lang="fr">Appelez-moi Dave</title>
+    <desc lang="fr">Des mini extra-terrestres débarquent sur Terre dans un vaisseau leur permettant de passer inaperçus : la réplique parfaite d'un homme. Mais se comporter en humain s'avère bien compliqué.</desc>
+  </programme>
+  <programme channel="oqee.1386" start="20261230151118 +0100" stop="20261230170242 +0100">
+    <title lang="fr">Life or Something Like It</title>
+    <desc lang="fr">Lanie est une journaliste télé ambitieuse, convaincue qu'avoir la plus parfaite des coiffures, le plus beau des amants et le plus luxueux des appartements est ce qui rend véritablement heureux...</desc>
+  </programme>
+  <programme channel="oqee.1386" start="20261230170243 +0100" stop="20261230190444 +0100">
+    <title lang="fr">Une famille sur le ring</title>
+    <desc lang="fr">L’ancien catcheur Ricky et sa femme Julia vivent de leurs représentations avec leurs enfants, Saraya et Zak. Lorsque le frère et la sœur ont l’opportunité de passer des auditions pour la WWE, ils apprennent que devenir une Superstar WWE est bien plus exigeant qu’ils ne l’auraient imaginé.</desc>
+  </programme>
+  <programme channel="oqee.1386" start="20261230190445 +0100" stop="20261230203342 +0100">
+    <title lang="fr">Vampires suck - Mords-moi sans hésitation</title>
+    <desc lang="fr">Becca se retrouve partagée entre deux garçons, Edward et Jacob.</desc>
+  </programme>
+  <programme channel="oqee.1386" start="20261230203343 +0100" stop="20261230225022 +0100">
+    <title lang="fr">Le Songe d'une nuit d'été</title>
+    <desc lang="fr">Des amoureux passionnés, un roi et une reine des fées qui se disputent, un lutin et une troupe de comédiens amateurs : une nuit d'été magique et ensorcelante qui a tout d’un rêve.</desc>
+  </programme>
+  <programme channel="oqee.1386" start="20261230225023 +0100" stop="20261231004728 +0100">
+    <title lang="fr">Hot School 2</title>
+    <desc lang="fr">Les adolescents sans cervelle de Brain Drain sont de retour et cette fois-ci, ils iront à la faculté de médecine vétérinaire de l'université de Harvard.</desc>
   </programme>
   <programme channel="oqee.1387" start="20261230012220 +0100" stop="20261230031457 +0100">
     <title lang="fr">The People We Hate at the Wedding</title>
@@ -148193,41 +148891,137 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
     <title lang="fr">Love's Kitchen</title>
     <desc lang="fr">Rob Haley, chef talentueux de Londres, est en deuil quand il perd sa femme. Avec les encouragements de son célèbre ami et Chef, Gordon Ramsay, Rob se lance un nouveau défi : transformer un vieux pub à la dérive en restaurant gastronomique.</desc>
   </programme>
+  <programme channel="oqee.1387" start="20261230082021 +0100" stop="20261230095321 +0100">
+    <title lang="fr">L'Amour à la dérive</title>
+    <desc lang="fr">Lors d'une croisière dans les Caraïbes, Jenny est abandonnée sur une plage avec son idole du rock and roll. Délireusement amoureuse de l'idée de passer du temps seule avec lui, elle parvient à cacher le fait qu'ils sont à deux pas de leur station balnéaire.</desc>
+  </programme>
+  <programme channel="oqee.1387" start="20261230095322 +0100" stop="20261230115432 +0100">
+    <title lang="fr">Puppy Love</title>
+    <desc lang="fr">Malgré un premier rendez-vous désastreux, pour leurs chiens, deux propriétaires sont forcés de se revoir.</desc>
+  </programme>
+  <programme channel="oqee.1387" start="20261230115433 +0100" stop="20261230134016 +0100">
+    <title lang="fr">Ainsi va la vie</title>
+    <desc lang="fr">Oren Little, agent immobilier bourru et égoïste, voit sa vie chamboulée lorsque son fils lui confie sa fille de 9 ans dont il ne soupçonnait pas l'existence. Oren tente alors de s'en débarrasser en l'imposant à sa voisine. Mais les choses ne sont pas toujours aussi simples.</desc>
+  </programme>
+  <programme channel="oqee.1387" start="20261230134017 +0100" stop="20261230152549 +0100">
+    <title lang="fr">Sexy Therapy</title>
+    <desc lang="fr">L’histoire de Nathan Fisher, la trentaine, écrivain vivant à Brooklyn et dont la carrière est au point mort. Sa petite amie vient de le quitter et il apprend que son père est hospitalisé. Il décide alors de retourner en Floride pour s’occuper de sa famille.</desc>
+  </programme>
+  <programme channel="oqee.1387" start="20261230152550 +0100" stop="20261230173312 +0100">
+    <title lang="fr">Sommersby</title>
+    <desc lang="fr">Après six années en tant que prisonnier de guerre, un soldat confédéré devenu prévenant retourne à sa ferme et sa femme qui le croyait mort. Un soupirant déçu révèle que le soldat est un imposteur et que le vrai Sommersby est recherché pour meurtre.</desc>
+  </programme>
+  <programme channel="oqee.1387" start="20261230173313 +0100" stop="20261230195618 +0100">
+    <title lang="fr">L’Exception à la Règle</title>
+    <desc lang="fr">Hollywood, 1958. Une jeune actrice prometteuse et son jeune chauffeur ambitieux se confrontent aux excentricités de l’imprévisible milliardaire pour lequel ils travaillent. Ils finissent par tomber amoureux à l’encontre des règles.</desc>
+  </programme>
+  <programme channel="oqee.1387" start="20261230195619 +0100" stop="20261230214201 +0100">
+    <title lang="fr">Legend (1985)</title>
+    <desc lang="fr">Dans un pays où la beauté est préservée par l'innocence de ceux qui y vivent, deux jeunes gens se retrouvent entraînés dans la bataille perpétuelle entre le bien et le mal.</desc>
+  </programme>
+  <programme channel="oqee.1387" start="20261230214202 +0100" stop="20261230234341 +0100">
+    <title lang="fr">Sex Therapy</title>
+    <desc lang="fr">A New York, de nos jours, Adam (MARK RUFFALO) vient de rencontrer Phoebe (GWYNETH PALTROW), qui pourrait bien être la femme de sa vie, mais il est accro au sexe.</desc>
+  </programme>
+  <programme channel="oqee.1387" start="20261230234342 +0100" stop="20261231012246 +0100">
+    <title lang="fr">Breaking Up</title>
+    <desc lang="fr">Steve, un photographe, et Monica, une institutrice, découvrent le grand amour dont tout le monde rêve et qui n'arrive qu'une fois dans une vie.</desc>
+  </programme>
   <programme channel="oqee.1388" start="20261230003530 +0100" stop="20261230021704 +0100">
     <title lang="fr">Une femme d'honneur</title>
-    <desc lang="fr">Trois jeunes gens provoquent un accident mortel dans lequel une jeune femme, Hélène, trouve la mort. Tragédie banale du samedi soir ? Pas pour Isabelle Florent, qui découvre rapidement que la jeune femme n'a pas succombé dans l'accident mais a été assassinée juste après celui-ci.</desc>
+    <desc lang="fr">Isabelle Florent se rend au mariage de Davia, une Roumaine qu'elle a sauvée de la délinquance. Mais elle est loin d'imaginer qu'elle va se retrouver au coeur d'un drame qui prend ses racines en Roumanie.</desc>
   </programme>
   <programme channel="oqee.1388" start="20261230021705 +0100" stop="20261230031109 +0100">
     <title lang="fr">Cold Blood</title>
-    <desc lang="fr">Le 25 novembre 2001, un village gallois est horrifié lorsque Mabel Leyshon, 90 ans, est retrouvée morte dans sa maison. Alors que les enquêteurs passent la scène de crime au peigne fin, ils sont déconcertés par les preuves macabres d'un meurtre rituel.</desc>
+    <desc lang="fr">Cheryl Miller est une jeune étudiante belle et populaire de Saginaw, dans le Michigan. Mais le 15 juin 1974, elle est brutalement violée, étranglée et laissée pour morte sur le sol de sa chambre.</desc>
   </programme>
   <programme channel="oqee.1388" start="20261230031110 +0100" stop="20261230040514 +0100">
     <title lang="fr">Cold Blood</title>
-    <desc lang="fr">Le 25 novembre 2001, un village gallois est horrifié lorsque Mabel Leyshon, 90 ans, est retrouvée morte dans sa maison. Alors que les enquêteurs passent la scène de crime au peigne fin, ils sont déconcertés par les preuves macabres d'un meurtre rituel.</desc>
+    <desc lang="fr">Cheryl Miller est une jeune étudiante belle et populaire de Saginaw, dans le Michigan. Mais le 15 juin 1974, elle est brutalement violée, étranglée et laissée pour morte sur le sol de sa chambre.</desc>
   </programme>
   <programme channel="oqee.1388" start="20261230040515 +0100" stop="20261230045918 +0100">
     <title lang="fr">Cold Blood</title>
-    <desc lang="fr">Le 25 novembre 2001, un village gallois est horrifié lorsque Mabel Leyshon, 90 ans, est retrouvée morte dans sa maison. Alors que les enquêteurs passent la scène de crime au peigne fin, ils sont déconcertés par les preuves macabres d'un meurtre rituel.</desc>
+    <desc lang="fr">Cheryl Miller est une jeune étudiante belle et populaire de Saginaw, dans le Michigan. Mais le 15 juin 1974, elle est brutalement violée, étranglée et laissée pour morte sur le sol de sa chambre.</desc>
   </programme>
   <programme channel="oqee.1388" start="20261230045919 +0100" stop="20261230052804 +0100">
     <title lang="fr">Bizarre Murders</title>
-    <desc lang="fr">Un homme engage un tueur pour éliminer sa femme, mais au lieu de cela, il tue une autre femme portant exactement le même nom.</desc>
+    <desc lang="fr">Un homme est assassiné par l'amant de sa femme infidèle, qui vivait dans leur placard.</desc>
   </programme>
   <programme channel="oqee.1388" start="20261230052805 +0100" stop="20261230055628 +0100">
     <title lang="fr">Bizarre Murders</title>
-    <desc lang="fr">Un homme engage un tueur pour éliminer sa femme, mais au lieu de cela, il tue une autre femme portant exactement le même nom.</desc>
+    <desc lang="fr">Un homme est assassiné par l'amant de sa femme infidèle, qui vivait dans leur placard.</desc>
   </programme>
   <programme channel="oqee.1388" start="20261230055629 +0100" stop="20261230062400 +0100">
     <title lang="fr">Bizarre Murders</title>
-    <desc lang="fr">Un homme engage un tueur pour éliminer sa femme, mais au lieu de cela, il tue une autre femme portant exactement le même nom.</desc>
+    <desc lang="fr">Un homme est assassiné par l'amant de sa femme infidèle, qui vivait dans leur placard.</desc>
   </programme>
   <programme channel="oqee.1388" start="20261230062401 +0100" stop="20261230065610 +0100">
     <title lang="fr">Expert Witness</title>
-    <desc lang="fr">Le dernier épisode de la série qui raconte l'histoire interne des experts, une armée de scientifiques légistes qui aident les détectives à résoudre certains des crimes majeurs les plus complexes du Royaume-Uni.</desc>
+    <desc lang="fr">Ce programme se rend à Édimbourg pour examiner l'histoire fascinante de l'une des plus longues enquêtes d'Écosse, les meurtres du "World's End", un double meurtre de 1977.</desc>
   </programme>
   <programme channel="oqee.1388" start="20261230065611 +0100" stop="20261230072816 +0100">
     <title lang="fr">Expert Witness</title>
-    <desc lang="fr">Le dernier épisode de la série qui raconte l'histoire interne des experts, une armée de scientifiques légistes qui aident les détectives à résoudre certains des crimes majeurs les plus complexes du Royaume-Uni.</desc>
+    <desc lang="fr">Ce programme se rend à Édimbourg pour examiner l'histoire fascinante de l'une des plus longues enquêtes d'Écosse, les meurtres du "World's End", un double meurtre de 1977.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261230072817 +0100" stop="20261230081832 +0100">
+    <title lang="fr">Robocop : La Série</title>
+    <desc lang="fr">La police de Delta City doit s'occuper d'un homme d'affaires russe, spécialiste du caviar de contrebande. Robocop est alors chargé de le neutraliser...</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261230081833 +0100" stop="20261230090847 +0100">
+    <title lang="fr">Robocop : La Série</title>
+    <desc lang="fr">La police de Delta City doit s'occuper d'un homme d'affaires russe, spécialiste du caviar de contrebande. Robocop est alors chargé de le neutraliser...</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261230090848 +0100" stop="20261230095903 +0100">
+    <title lang="fr">Robocop : La Série</title>
+    <desc lang="fr">La police de Delta City doit s'occuper d'un homme d'affaires russe, spécialiste du caviar de contrebande. Robocop est alors chargé de le neutraliser...</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261230095904 +0100" stop="20261230114300 +0100">
+    <title lang="fr">Une femme d'honneur</title>
+    <desc lang="fr">Isabelle Florent se rend au mariage de Davia, une Roumaine qu'elle a sauvée de la délinquance. Mais elle est loin d'imaginer qu'elle va se retrouver au coeur d'un drame qui prend ses racines en Roumanie.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261230114301 +0100" stop="20261230133328 +0100">
+    <title lang="fr">Une femme d'honneur</title>
+    <desc lang="fr">Isabelle Florent se rend au mariage de Davia, une Roumaine qu'elle a sauvée de la délinquance. Mais elle est loin d'imaginer qu'elle va se retrouver au coeur d'un drame qui prend ses racines en Roumanie.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261230133329 +0100" stop="20261230152301 +0100">
+    <title lang="fr">Une femme d'honneur</title>
+    <desc lang="fr">Isabelle Florent se rend au mariage de Davia, une Roumaine qu'elle a sauvée de la délinquance. Mais elle est loin d'imaginer qu'elle va se retrouver au coeur d'un drame qui prend ses racines en Roumanie.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261230152302 +0100" stop="20261230161351 +0100">
+    <title lang="fr">Pacific Blue</title>
+    <desc lang="fr">Elvis a mis au point un logiciel pour un joueur de loto, qui, selon lui, aidera à rapporter le gros lot. Scoot Kremer, une nouvelle recrue, arrive à la caserne. Il prend des risques inconsidérés et cause bien des soucis ê ses coéquipiers.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261230161352 +0100" stop="20261230170451 +0100">
+    <title lang="fr">Pacific Blue</title>
+    <desc lang="fr">Elvis a mis au point un logiciel pour un joueur de loto, qui, selon lui, aidera à rapporter le gros lot. Scoot Kremer, une nouvelle recrue, arrive à la caserne. Il prend des risques inconsidérés et cause bien des soucis ê ses coéquipiers.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261230170452 +0100" stop="20261230175550 +0100">
+    <title lang="fr">Pacific Blue</title>
+    <desc lang="fr">Elvis a mis au point un logiciel pour un joueur de loto, qui, selon lui, aidera à rapporter le gros lot. Scoot Kremer, une nouvelle recrue, arrive à la caserne. Il prend des risques inconsidérés et cause bien des soucis ê ses coéquipiers.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261230175551 +0100" stop="20261230184701 +0100">
+    <title lang="fr">Rex, chien flic</title>
+    <desc lang="fr">Des meurtres ont lieu dans un parc. Depuis quelques jours, on entend également le hurlement d'un chien aux alentours du parc, ce qui inquiète les riverains.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261230184702 +0100" stop="20261230193830 +0100">
+    <title lang="fr">Rex, chien flic</title>
+    <desc lang="fr">Des meurtres ont lieu dans un parc. Depuis quelques jours, on entend également le hurlement d'un chien aux alentours du parc, ce qui inquiète les riverains.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261230193831 +0100" stop="20261230202957 +0100">
+    <title lang="fr">Rex, chien flic</title>
+    <desc lang="fr">Des meurtres ont lieu dans un parc. Depuis quelques jours, on entend également le hurlement d'un chien aux alentours du parc, ce qui inquiète les riverains.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261230202958 +0100" stop="20261230212210 +0100">
+    <title lang="fr">Rex, chien flic</title>
+    <desc lang="fr">Des meurtres ont lieu dans un parc. Depuis quelques jours, on entend également le hurlement d'un chien aux alentours du parc, ce qui inquiète les riverains.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261230212211 +0100" stop="20261230230659 +0100">
+    <title lang="fr">Une femme d'honneur</title>
+    <desc lang="fr">Isabelle Florent se rend au mariage de Davia, une Roumaine qu'elle a sauvée de la délinquance. Mais elle est loin d'imaginer qu'elle va se retrouver au coeur d'un drame qui prend ses racines en Roumanie.</desc>
+  </programme>
+  <programme channel="oqee.1388" start="20261230230700 +0100" stop="20261231004319 +0100">
+    <title lang="fr">Une femme d'honneur</title>
+    <desc lang="fr">Isabelle Florent se rend au mariage de Davia, une Roumaine qu'elle a sauvée de la délinquance. Mais elle est loin d'imaginer qu'elle va se retrouver au coeur d'un drame qui prend ses racines en Roumanie.</desc>
   </programme>
   <programme channel="oqee.1389" start="20261230000200 +0100" stop="20261230000800 +0100">
     <title lang="fr">Alfred &amp; Wilfred</title>
@@ -163272,6 +164066,7 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
   </programme>
   <programme channel="oqee.382" start="20261230120000 +0100" stop="20261230130000 +0100">
     <title lang="fr">CNN This Morning</title>
+    <desc lang="fr">Magazino. The latest news and information from around the world. Don Lemon, Poppy Harlow, and Kaitlan Collins host.</desc>
     <category lang="fr">Magazine / Magazine d'actualité</category>
   </programme>
   <programme channel="oqee.382" start="20261230130000 +0100" stop="20261230140000 +0100">
@@ -163504,22 +164299,22 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
   </programme>
   <programme channel="oqee.396" start="20261230180000 +0100" stop="20261230183000 +0100">
     <title lang="fr">The News Hour</title>
-    <desc lang="fr">A comprehensive round-up of the days biggest news stories, including analysis and insight from Sky News correspondents.</desc>
+    <desc lang="fr">A comprehensive round-up of all the key new stories of the day, plus the latest breaking news and sports bulletin.</desc>
     <category lang="fr">Divers / Journal</category>
   </programme>
   <programme channel="oqee.396" start="20261230183000 +0100" stop="20261230190000 +0100">
     <title lang="fr">The News Hour</title>
-    <desc lang="fr">A comprehensive round-up of the days biggest news stories, including analysis and insight from Sky News correspondents.</desc>
+    <desc lang="fr">A comprehensive round-up of all the key new stories of the day, plus the latest breaking news and sports bulletin.</desc>
     <category lang="fr">Divers / Journal</category>
   </programme>
   <programme channel="oqee.396" start="20261230190000 +0100" stop="20261230193000 +0100">
     <title lang="fr">The News Hour</title>
-    <desc lang="fr">A comprehensive round-up of the days biggest news stories, including analysis and insight from Sky News correspondents.</desc>
+    <desc lang="fr">A comprehensive round-up of all the key new stories of the day, plus the latest breaking news and sports bulletin.</desc>
     <category lang="fr">Divers / Journal</category>
   </programme>
   <programme channel="oqee.396" start="20261230193000 +0100" stop="20261230200000 +0100">
     <title lang="fr">The News Hour</title>
-    <desc lang="fr">A comprehensive round-up of the days biggest news stories, including analysis and insight from Sky News correspondents.</desc>
+    <desc lang="fr">A comprehensive round-up of all the key new stories of the day, plus the latest breaking news and sports bulletin.</desc>
     <category lang="fr">Divers / Journal</category>
   </programme>
   <programme channel="oqee.396" start="20261230200000 +0100" stop="20261230203000 +0100">
@@ -164444,7 +165239,7 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
   </programme>
   <programme channel="oqee.422" start="20261230053000 +0100" stop="20261230063000 +0100">
     <title lang="fr">Sociedade civil - S22E195</title>
-    <desc lang="fr">Sociedade Civil traz-lhe gente que se dedica a melhorar a nossa vida, pessoas de mais de 40 organizações mobilizadas para Soluções nas mais diversas áreas.</desc>
+    <desc lang="fr">O que mudou em Portugal em 2026? Da política à economia, da habitação ao futuro da sociedade, um ano marcado por desafios e transformações que importa analisar... No próximo Sociedade Civil, fazemos o balanço de Portugal este ano.</desc>
     <category lang="fr">Magazine / Magazine d'actualité</category>
   </programme>
   <programme channel="oqee.422" start="20261230062600 +0100" stop="20261230070000 +0100">
@@ -164497,7 +165292,7 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
     <category lang="fr">Série / Série humoristique</category>
   </programme>
   <programme channel="oqee.422" start="20261230163000 +0100" stop="20261230173000 +0100">
-    <title lang="fr">Negócio Fechado - S01E99</title>
+    <title lang="fr">Negócio Fechado - S01E100</title>
     <desc lang="fr">"Negócio Fechado" revela histórias escondidas por detrás de antiguidades, peças de arte e objetos de coleção que podem valer muito mais do que alguém poderia imaginar. Objetos que guardam memórias e histórias surpreendentes e que podem, quem sabe, transformar-se num verdadeiro negócio.</desc>
     <category lang="fr">Documentaire / Documentaire téléréalité</category>
   </programme>
@@ -173540,6 +174335,11 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
     <desc lang="fr">Ataman'la Devri Alem, dünyanın farklı bölgelerini keşfetmeyi seven izleyiciler için hazırlanan kapsamlı bir gezi programı. Programda doğa harikaları, tarihi eserler, kültürel yaşam ve farklı coğrafyaların kendine has atmosferi detaylı bir anlatımla izleyiciye sunuluyor. Eğitici yönü güçlü olan program, hem belgesel hem de seyahat içeriklerini bir araya getirerek bilgi ve keşif dolu bir ekran deneyimi yaşatıyor.</desc>
     <category lang="fr">Divers / Divertissement</category>
   </programme>
+  <programme channel="oqee.772" start="20261230033000 +0100" stop="20261230064500 +0100">
+    <title lang="fr">Lezzet Peşinde</title>
+    <desc lang="fr">Lezzet Peşinde, Türkiye'nin farklı yörelerinde keşfedilen özgün tatların ve mutfak sırlarının peşine düşen yaşam programıdır. Bölümlerde usta isimlerin hayat hikayeleri ve başarı öyküleriyle birlikte çeşitli lezzet durakları ziyaret edilir. Program izleyiciyi gastronomi kültürünün içine çeker.</desc>
+    <category lang="fr">Magazine / Magazine culinaire</category>
+  </programme>
   <programme channel="oqee.772" start="20261230033000 +0100" stop="20261230034500 +0100">
     <title lang="fr">Lezzet Peşinde</title>
     <desc lang="fr">Lezzet Peşinde, Türkiye'nin farklı yörelerinde keşfedilen özgün tatların ve mutfak sırlarının peşine düşen yaşam programıdır. Bölümlerde usta isimlerin hayat hikayeleri ve başarı öyküleriyle birlikte çeşitli lezzet durakları ziyaret edilir. Program izleyiciyi gastronomi kültürünün içine çeker.</desc>
@@ -173553,6 +174353,11 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
     <title lang="fr">Film</title>
     <category lang="fr">Film / Comédie dramatique</category>
   </programme>
+  <programme channel="oqee.772" start="20261230064500 +0100" stop="20261230103000 +0100">
+    <title lang="fr">Zamanı Geldi</title>
+    <desc lang="fr">Zamanı Geldi, Kanal 360'ta hafta içi sabah saatlerinde yayınlanan güncel haber programıdır. Program, Türkiye ve dünyadan yaşanan son gelişmeleri, siyaset, ekonomi ve toplum gündemini kapsamlı şekilde ele alır. Günün öne çıkan haberleri, sosyal medyada öne çıkan başlıklar ve kamuoyunu ilgilendiren konular yorum ve analizlerle izleyiciye aktarılır. Bilgilendirici ve dinamik yapısıyla Zamanı Geldi, güne gündemi yakalayarak başlamak isteyen izleyiciler için hazırlanmıştır.</desc>
+    <category lang="fr">Magazine / Magazine d'information</category>
+  </programme>
   <programme channel="oqee.772" start="20261230064500 +0100" stop="20261230084500 +0100">
     <title lang="fr">Zamanı Geldi</title>
     <desc lang="fr">Zamanı Geldi, Kanal 360'ta hafta içi sabah saatlerinde yayınlanan güncel haber programıdır. Program, Türkiye ve dünyadan yaşanan son gelişmeleri, siyaset, ekonomi ve toplum gündemini kapsamlı şekilde ele alır. Günün öne çıkan haberleri, sosyal medyada öne çıkan başlıklar ve kamuoyunu ilgilendiren konular yorum ve analizlerle izleyiciye aktarılır. Bilgilendirici ve dinamik yapısıyla Zamanı Geldi, güne gündemi yakalayarak başlamak isteyen izleyiciler için hazırlanmıştır.</desc>
@@ -173561,6 +174366,11 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
   <programme channel="oqee.772" start="20261230084500 +0100" stop="20261230103000 +0100">
     <title lang="fr">Film</title>
     <category lang="fr">Film / Comédie dramatique</category>
+  </programme>
+  <programme channel="oqee.772" start="20261230103000 +0100" stop="20261230153000 +0100">
+    <title lang="fr">Seksenler</title>
+    <desc lang="fr">Unutulmaz dönem dizisi "Seksenler", izleyiciyi zaman yolculuğuna çıkararak 1980'lerin samimi mahalle yaşamını ekrana taşıyor. Aile sıcaklığını, komşuluk ilişkilerini, o dönemin müziklerini, modasını ve gündelik yaşamını nostaljik bir atmosferde yeniden yaşatıyor. Her karakter, Türkiye'nin yakın geçmişinden bir kesit sunarken; dostluk, sevgi, dayanışma ve mahalle kültürü gibi değerleri hatırlatıyor. Eğlenceli hikâyeleri, duygusal sahneleri ve dönem detaylarıyla "Seksenler", her yaştan izleyiciye hem tebessüm ettiriyor hem de geçmişe özlem dolu bir yolculuk yaşatıyor. Unutulmaz karakterleriyle Türk televizyon tarihine kazınan "Seksenler", nostaljinin en içten hali!</desc>
+    <category lang="fr">Série / Série humoristique</category>
   </programme>
   <programme channel="oqee.772" start="20261230103000 +0100" stop="20261230120000 +0100">
     <title lang="fr">Seksenler</title>
@@ -173580,6 +174390,11 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
     <desc lang="fr">Unutulmaz dönem dizisi "Seksenler", izleyiciyi zaman yolculuğuna çıkararak 1980'lerin samimi mahalle yaşamını ekrana taşıyor. Aile sıcaklığını, komşuluk ilişkilerini, o dönemin müziklerini, modasını ve gündelik yaşamını nostaljik bir atmosferde yeniden yaşatıyor. Her karakter, Türkiye'nin yakın geçmişinden bir kesit sunarken; dostluk, sevgi, dayanışma ve mahalle kültürü gibi değerleri hatırlatıyor. Eğlenceli hikâyeleri, duygusal sahneleri ve dönem detaylarıyla "Seksenler", her yaştan izleyiciye hem tebessüm ettiriyor hem de geçmişe özlem dolu bir yolculuk yaşatıyor. Unutulmaz karakterleriyle Türk televizyon tarihine kazınan "Seksenler", nostaljinin en içten hali!</desc>
     <category lang="fr">Série / Série humoristique</category>
   </programme>
+  <programme channel="oqee.772" start="20261230170000 +0100" stop="20261230224500 +0100">
+    <title lang="fr">Ben Bilirim</title>
+    <desc lang="fr">Genel kültür, hızlı düşünme ve dikkat gerektiren sorular üzerinden yarışmacıların bilgi düzeyi test edilir. Farklı alanlardan gelen sorular sayesinde hem eğlenceli hem de öğretici bir rekabet ortamı oluşur. Yarışmacılar zamanla yarışırken aynı zamanda strateji ve odaklanma becerilerini de kullanmak zorunda kalır. Program, izleyiciye hem bilgi kazandıran hem de eğlenceli vakit geçirmeyi sağlayan dinamik bir format sunar.</desc>
+    <category lang="fr">Divers / Jeu</category>
+  </programme>
   <programme channel="oqee.772" start="20261230170000 +0100" stop="20261230190000 +0100">
     <title lang="fr">Ben Bilirim</title>
     <desc lang="fr">Genel kültür, hızlı düşünme ve dikkat gerektiren sorular üzerinden yarışmacıların bilgi düzeyi test edilir. Farklı alanlardan gelen sorular sayesinde hem eğlenceli hem de öğretici bir rekabet ortamı oluşur. Yarışmacılar zamanla yarışırken aynı zamanda strateji ve odaklanma becerilerini de kullanmak zorunda kalır. Program, izleyiciye hem bilgi kazandıran hem de eğlenceli vakit geçirmeyi sağlayan dinamik bir format sunar.</desc>
@@ -173592,6 +174407,11 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
   <programme channel="oqee.772" start="20261230210000 +0100" stop="20261230224500 +0100">
     <title lang="fr">Film</title>
     <category lang="fr">Film / Comédie dramatique</category>
+  </programme>
+  <programme channel="oqee.772" start="20261230224500 +0100" stop="20261231030000 +0100">
+    <title lang="fr">Ben Bilirim</title>
+    <desc lang="fr">Genel kültür, hızlı düşünme ve dikkat gerektiren sorular üzerinden yarışmacıların bilgi düzeyi test edilir. Farklı alanlardan gelen sorular sayesinde hem eğlenceli hem de öğretici bir rekabet ortamı oluşur. Yarışmacılar zamanla yarışırken aynı zamanda strateji ve odaklanma becerilerini de kullanmak zorunda kalır. Program, izleyiciye hem bilgi kazandıran hem de eğlenceli vakit geçirmeyi sağlayan dinamik bir format sunar.</desc>
+    <category lang="fr">Divers / Jeu</category>
   </programme>
   <programme channel="oqee.772" start="20261230224500 +0100" stop="20261231000000 +0100">
     <title lang="fr">Ben Bilirim</title>
@@ -176401,6 +177221,16 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
     <desc lang="fr">Yazar, seslendirme sanatçısı ve sunucu Yekta Kopan sinema, tiyatro ve dizi sektörünün en deneyimli, saygın ve merak edilen isimlerini ağırlıyor.</desc>
     <category lang="fr">Divers / Talk-show</category>
   </programme>
+  <programme channel="oqee.945" start="20261230003000 +0100" stop="20261230021500 +0100">
+    <title lang="fr">Olaylar ve Görüşler</title>
+    <desc lang="fr">Olaylar ve Görüşler, Türkiye ve dünyadaki önemli gelişmeleri kapsamlı bir şekilde ele alıyor. Program, güncel haberleri, analizleri ve uzman yorumlarını izleyiciye aktarırken olayların arka planını da gözler önüne seriyor. Toplumsal ve siyasi konular, net ve anlaşılır bir dil ile aktarılıyor. Farklı bakış açıları ve detaylı bilgiler, izleyicinin olayları daha iyi anlamasını sağlıyor. Her bölüm, güncel olayları değerlendiren ve yorumlayan bir perspektif sunuyor.</desc>
+    <category lang="fr">Magazine / Magazine politique</category>
+  </programme>
+  <programme channel="oqee.945" start="20261230021500 +0100" stop="20261230030000 +0100">
+    <title lang="fr">Habertürk Manşet</title>
+    <desc lang="fr">Programda, Türkiye ve dünya gündemindeki sıcak gelişmeler, satır arasında kalan mesajlar ve perde arkasındaki olaylar mercek altına alınıyor. Zülfikar Ali Aydın, doğru sorular ve uzman analizleriyle olayların özünü sorguluyor; izleyiciye yalnızca haber değil, bilginin ve gerçeğin değerini aktarıyor. Böylece her bölüm, izleyiciye güncel gelişmeleri derinlemesine ve güvenilir bir perspektifle sunuyor.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
   <programme channel="oqee.947" start="20261230000000 +0100" stop="20261230020000 +0100">
     <title lang="fr">Ekonomi Dünyası</title>
     <desc lang="fr">12 yıldır her sektörden küçük ve orta ölçekli firmaları konuk eden Ekonomi Dünyası, yeni yayın döneminde de sektörlerin sesini duyurmaya devam ediyor. Yapımcılığını Hakan Şancı ve Sekiz Medya Grup'un üstlendiği program, iş dünyası ve STK'ların nabzını tutuyor. Değişik sektörlerden farklı konu ve konukları her hafta sonu izleyiciyle buluşturuyor.</desc>
@@ -176455,6 +177285,91 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
     <title lang="fr">Menekşe</title>
     <desc lang="fr">Bir zamanlar birbirlerine çocukluk sevgisiyle bağlanan iki insanın arasına yıllar, ayrılıklar ve kırgınlıklar girer. Geçmişin yeniden gündeme gelmesiyle eski duygular canlanırken Menekşe'ye yönelik tehditler de giderek artar. Yıllardır kapanmayan hesaplar açıldıkça aşk, yerini öfkeye bırakma tehlikesiyle karşı karşıya kalır. İntikam isteğinin körüklediği gerilim, ertelenen yüzleşmeleri kaçınılmaz kılar.</desc>
     <category lang="fr">Série / Série dramatique</category>
+  </programme>
+  <programme channel="oqee.948" start="20261230000000 +0100" stop="20261230020000 +0100">
+    <title lang="fr">Transfer Raporu</title>
+    <desc lang="fr">Transfer Raporu, futbol dünyasında transfer döneminin tüm sıcak gelişmelerini ve kulis bilgilerini detaylı şekilde izleyiciye aktaran bir programdır. Yıldız oyuncuların transferleri, sürpriz imzalar, kulüplerin stratejik planları ve alanında uzman yorumcuların değerlendirmeleriyle futbol gündeminin perde arkası ekrana taşınıyor. Sporseverler için transfer döneminin kaçırılmayacak detaylarını sunan güvenilir bir yayın.</desc>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
+  <programme channel="oqee.948" start="20261230020000 +0100" stop="20261230030000 +0100">
+    <title lang="fr">Avrupa'da Türk Takımları</title>
+    <desc lang="fr">Avrupa'da Türk Takımları, Türk temsilcilerimizin Avrupa kupalarındaki maçlarını, performanslarını ve yolculuklarını ayrıntılarıyla ele alıyor. Maç analizleri, kadro değerlendirmeleri, teknik yorumlar ve Avrupa futbolu içindeki Türk izi bu programda izleyiciyle buluşuyor.</desc>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
+  <programme channel="oqee.948" start="20261230030000 +0100" stop="20261230040000 +0100">
+    <title lang="fr">Bir Zamanlar Futbol</title>
+    <desc lang="fr">Bir Zamanlar Futbol, futbol tarihinin unutulmaz anlarını, efsaneleşmiş maçları ve önemli oyuncu hikâyelerini izleyiciye detaylı ve anlaşılır şekilde sunan bir spor programıdır. Program, geçmiş büyük karşılaşmaları ve futbolun dönüm noktalarını ele alır, nostaljik bir deneyim sunar.</desc>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
+  <programme channel="oqee.948" start="20261230040000 +0100" stop="20261230060000 +0100">
+    <title lang="fr">Avrupa'dan Futbol</title>
+    <desc lang="fr">Avrupa'dan Futbol, Avrupa liglerinde yaşanan maçlar, takımların performansları, transfer haberleri ve futbolun nabzını tutan tüm gelişmeleri derinlemesine aktarır. Premier League'den La Liga'ya, Bundesliga'dan Serie A'ya uzanan geniş bir futbol panoraması sunan program, kıtadaki futbol heyecanını ekranlara taşır.</desc>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
+  <programme channel="oqee.948" start="20261230060000 +0100" stop="20261230090000 +0100">
+    <title lang="fr">Sabah Sporu</title>
+    <desc lang="fr">Spor dünyasından en sıcak son dakika gelişmeleri, heyecan dolu transfer iddiaları, liglerdeki güncel puan tabloları, haftalık fikstür bilgileri ve anlık canlı skor bildirimleriyle sahadaki tüm heyecan, sporun güvenilir ve dinamik adresi A Spor ekranlarında anbean futbolseverlerle buluşmaya devam ediyor!</desc>
+    <category lang="fr">Divers / JT sport</category>
+  </programme>
+  <programme channel="oqee.948" start="20261230090000 +0100" stop="20261230120000 +0100">
+    <title lang="fr">Spor Ajansı</title>
+    <desc lang="fr">Spor Ajansı, spor gündemini anbean takip eden izleyiciler için hazırlandı. Futbol, basketbol, voleybol ve daha birçok branştaki son dakika haberleri; transfer söylentileri, istatistik analizleri ve özel röportajlar Spor Ajansı'nda. Deneyimli ekibin yorumları ve geniş haber ağıyla Spor Ajansı, sporseverlere günün en doğru ve hızlı spor bilgilerini ulaştırıyor.</desc>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
+  <programme channel="oqee.948" start="20261230120000 +0100" stop="20261230130000 +0100">
+    <title lang="fr">Gün Ortası</title>
+    <desc lang="fr">Gün Ortası, spor dünyasında yaşanan güncel gelişmeleri öğle saatlerinde izleyiciye aktaran kapsamlı bir spor programıdır. Futbol, basketbol, voleybol ve diğer branşlardaki önemli haberler, ilk yarıda yaşananlar ve ikinci yarıya dair beklentiler uzman yorumlarla detaylı şekilde analiz ediliyor. Canlı bağlantılar, geniş arşiv görüntüleri ve anlık gelişmelerle Gün Ortası, sporseverler için güvenilir ve bilgilendirici bir referans noktası sunuyor.</desc>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
+  <programme channel="oqee.948" start="20261230130000 +0100" stop="20261230160000 +0100">
+    <title lang="fr">Spor Gündemi</title>
+    <desc lang="fr">Spor Gündemi, gün içerisinde spor dünyasında yaşanan tüm önemli gelişmeleri geniş bir perspektiften ele alıyor. Liglerden son durum, takımların form grafikleri, transfer dedikoduları ve maç önü analizleri bu programda. Uzman yorumcuların değerlendirmeleriyle desteklenen Spor Gündemi, izleyicilere kapsamlı ve güncel bir spor panoraması sunuyor.</desc>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
+  <programme channel="oqee.948" start="20261230160000 +0100" stop="20261230180000 +0100">
+    <title lang="fr">Ana Haber</title>
+    <desc lang="fr">Ana Haber, spor dünyasının gün boyunca yaşadığı tüm gelişmeleri en doğru ve hızlı şekilde ekranlara taşıyor. Maç sonuçları, kulüp açıklamaları, transfer haberleri ve özel röportajlar profesyonel bir sunumla izleyiciye aktarılıyor. Sporun tüm branşlarında güçlü bir haber akışı sunan Ana Haber, a spor'un en güvenilir bilgi kaynağı olmaya devam ediyor.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.948" start="20261230180000 +0100" stop="20261230190000 +0100">
+    <title lang="fr">Avrupa'dan Futbol</title>
+    <desc lang="fr">Avrupa'dan Futbol, Avrupa liglerinde yaşanan maçlar, takımların performansları, transfer haberleri ve futbolun nabzını tutan tüm gelişmeleri derinlemesine aktarır. Premier League'den La Liga'ya, Bundesliga'dan Serie A'ya uzanan geniş bir futbol panoraması sunan program, kıtadaki futbol heyecanını ekranlara taşır.</desc>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
+  <programme channel="oqee.948" start="20261230190000 +0100" stop="20261230210000 +0100">
+    <title lang="fr">Transfer Raporu</title>
+    <desc lang="fr">Transfer Raporu, futbol dünyasında transfer döneminin tüm sıcak gelişmelerini ve kulis bilgilerini detaylı şekilde izleyiciye aktaran bir programdır. Yıldız oyuncuların transferleri, sürpriz imzalar, kulüplerin stratejik planları ve alanında uzman yorumcuların değerlendirmeleriyle futbol gündeminin perde arkası ekrana taşınıyor. Sporseverler için transfer döneminin kaçırılmayacak detaylarını sunan güvenilir bir yayın.</desc>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
+  <programme channel="oqee.948" start="20261230210000 +0100" stop="20261231000000 +0100">
+    <title lang="fr">Son Sayfa</title>
+    <desc lang="fr">Futbol ve diğer spor dallarındaki güncel gelişmeleri, maç özetlerini ve öne çıkan haberleri izleyiciye anlaşılır bir dille sunan bir spor programıdır. İzleyiciyi spor dünyasındaki önemli gelişmelerden haberdar ederken, takım ve oyuncu performanslarını da analiz ederek spor gündemini takip etme imkânı sağlar.</desc>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
+  <programme channel="oqee.951" start="20261230002000 +0100" stop="20261230004500 +0100">
+    <title lang="fr">Girişimcilik Dünyası</title>
+    <desc lang="fr">Girişimcilik Dünyası programı, Türkiye'nin girişimcilik ekosistemini enine boyuna inceliyor. Melek yatırımcılar, mentorlar ve kurucularla yapılan sohbetler sayesinde girişimcilerin fikir aşamasından yatırım süreçlerine kadar yolculukları anlatılıyor. Başarı hikayeleri ve çarpıcı örneklerle izleyicilere ilham veriyor.</desc>
+    <category lang="fr">Magazine / Magazine de l'économie</category>
+  </programme>
+  <programme channel="oqee.951" start="20261230004500 +0100" stop="20261230011000 +0100">
+    <title lang="fr">Akıllı Tarım</title>
+    <desc lang="fr">Akıllı Tarım, modern tarım tekniklerini, yeni teknolojileri ve sektördeki yenilikçi projeleri detaylı biçimde izleyiciye aktaran kapsamlı bir programdır. Programda verimli üretim yöntemleri, akıllı sulama sistemleri, tarımda dijital dönüşüm ve ekonomik fırsatlar açık ve anlaşılır bir şekilde sunuluyor. Akıllı Tarım, izleyicinin tarım sektöründeki gelişmeleri takip etmesini sağlarken, sürdürülebilir üretim ve ekonomik planlama konularında da bilinç kazandırıyor.</desc>
+    <category lang="fr">Magazine / Magazine scientifique</category>
+  </programme>
+  <programme channel="oqee.951" start="20261230011000 +0100" stop="20261230023000 +0100">
+    <title lang="fr">Dört Kadın Bir Dünya</title>
+    <desc lang="fr">Sanat, moda, kültür ve yaşamın estetik kodlarını mercek altına alan programda dört farklı bakış hayatın içindeki estetik hikâyelerle izleyiciye aktarılıyor. Kırmızı halıdan sokak kültürüne, bienallerden mimariye ve moda haftalarına kadar güncel etkinlikler, yaratıcı yaklaşımlar ve her stilin arkasındaki düşünceler ele alınıyor.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="oqee.951" start="20261230023000 +0100" stop="20261230025500 +0100">
+    <title lang="fr">Maden Dünyası</title>
+    <desc lang="fr">Madencilik sektörüne odaklanan bu programda yer altı kaynaklarından üretim teknolojilerine, iş güvenliğinden çevresel etkilere kadar pek çok konu ele alınıyor. Alanında uzman konuklar ve saha örnekleriyle sektörün bugünü ve yarını samimi bir anlatımla izleyiciye aktarılıyor.</desc>
+    <category lang="fr">Magazine / Magazine de l'emploi</category>
+  </programme>
+  <programme channel="oqee.951" start="20261230025500 +0100" stop="20261230032000 +0100">
+    <title lang="fr">Akıllı Tarım</title>
+    <desc lang="fr">Akıllı Tarım, modern tarım tekniklerini, yeni teknolojileri ve sektördeki yenilikçi projeleri detaylı biçimde izleyiciye aktaran kapsamlı bir programdır. Programda verimli üretim yöntemleri, akıllı sulama sistemleri, tarımda dijital dönüşüm ve ekonomik fırsatlar açık ve anlaşılır bir şekilde sunuluyor. Akıllı Tarım, izleyicinin tarım sektöründeki gelişmeleri takip etmesini sağlarken, sürdürülebilir üretim ve ekonomik planlama konularında da bilinç kazandırıyor.</desc>
+    <category lang="fr">Magazine / Magazine scientifique</category>
   </programme>
   <programme channel="oqee.953" start="20261230000000 +0100" stop="20261230003500 +0100">
     <title lang="fr">Büyük Sevkiyat</title>
@@ -176831,25 +177746,50 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
     <desc lang="fr">Fatih Akın'ın bir filminden ilham alarak Almanya'dan Türkiye'ye göç eden macera tutkunu Franziska ile birlikte farklı seyahat tarzlarını deneyimleyerek dünyanın çeşitli rotalarını keşfe çıkıyoruz.</desc>
     <category lang="fr">Documentaire / Documentaire culture</category>
   </programme>
+  <programme channel="oqee.954" start="20261230062500 +0100" stop="20261230065500 +0100">
+    <title lang="fr">İki Teker Üzerinde: Güney Afrika - S01E01</title>
+    <desc lang="fr">Motosikletin özgür ruhu, Küba'nın sıcak kalbiyle buluşuyor! Motosiklet sevdalısı Haluk Nayman, Cem Akgül ve belgesel yapımcısı Vedat Atasoy birlikte, devrimci lider Che Guevara'nın oğlu Ernesto Guevara rehberliğinde Küba'yı keşfe çıkıyor.</desc>
+    <category lang="fr">Documentaire / Documentaire découvertes</category>
+  </programme>
   <programme channel="oqee.954" start="20261230062500 +0100" stop="20261230070000 +0100">
     <title lang="fr">İki Teker Üzerinde: Güney Afrika - S01E01</title>
     <desc lang="fr">Motosikletin özgür ruhu, Küba'nın sıcak kalbiyle buluşuyor! Motosiklet sevdalısı Haluk Nayman, Cem Akgül ve belgesel yapımcısı Vedat Atasoy birlikte, devrimci lider Che Guevara'nın oğlu Ernesto Guevara rehberliğinde Küba'yı keşfe çıkıyor.</desc>
     <category lang="fr">Documentaire / Documentaire découvertes</category>
+  </programme>
+  <programme channel="oqee.954" start="20261230065500 +0100" stop="20261230074500 +0100">
+    <title lang="fr">Sudaki İzler - S01E125</title>
+    <desc lang="fr">Malezya'nın Sipadan Adası, dünyanın en iyi beş dalış noktasından biri... 1984 yılında deniz koruma alanı ilan edilen tropik adayı Savaş Karakaş sizin için ziyaret ediyor.</desc>
+    <category lang="fr">Documentaire / Documentaire histoire</category>
   </programme>
   <programme channel="oqee.954" start="20261230070000 +0100" stop="20261230075000 +0100">
     <title lang="fr">Sudaki İzler - S01E125</title>
     <desc lang="fr">Malezya'nın Sipadan Adası, dünyanın en iyi beş dalış noktasından biri... 1984 yılında deniz koruma alanı ilan edilen tropik adayı Savaş Karakaş sizin için ziyaret ediyor.</desc>
     <category lang="fr">Documentaire / Documentaire histoire</category>
   </programme>
+  <programme channel="oqee.954" start="20261230074500 +0100" stop="20261230082000 +0100">
+    <title lang="fr">Özel Gösterim - S01E460</title>
+    <desc lang="fr">İndus vadisi'nin kayip uygarliği, bir grup gezgin eşliğinde keşfediliyor. Unesco dünya mirasi listesi'ndeki takşaşila antik kenti, lahor kalesi ve şalimar bahçeleri, mohenco daro antik kenti ile makli tarihi anitlari, uygarliğin görkemini gözler önüne seriyor.</desc>
+    <category lang="fr">Documentaire / Documentaire nature</category>
+  </programme>
   <programme channel="oqee.954" start="20261230075000 +0100" stop="20261230082500 +0100">
     <title lang="fr">Özel Gösterim - S01E460</title>
     <desc lang="fr">İndus vadisi'nin kayip uygarliği, bir grup gezgin eşliğinde keşfediliyor. Unesco dünya mirasi listesi'ndeki takşaşila antik kenti, lahor kalesi ve şalimar bahçeleri, mohenco daro antik kenti ile makli tarihi anitlari, uygarliğin görkemini gözler önüne seriyor.</desc>
     <category lang="fr">Documentaire / Documentaire nature</category>
   </programme>
+  <programme channel="oqee.954" start="20261230082000 +0100" stop="20261230085500 +0100">
+    <title lang="fr">Limonata - S01E52</title>
+    <desc lang="fr">Ayhan Sicimoğlu, Dünya'daki ve Türkiye'deki birbirinden renkli ve farklı coğrafyaları, ilginç yaşamları ''Limonata'' belgesel serisi ile ekranlara getiriyor.</desc>
+    <category lang="fr">Documentaire / Documentaire découvertes</category>
+  </programme>
   <programme channel="oqee.954" start="20261230082500 +0100" stop="20261230090000 +0100">
     <title lang="fr">Limonata - S01E52</title>
     <desc lang="fr">Ayhan Sicimoğlu, Dünya'daki ve Türkiye'deki birbirinden renkli ve farklı coğrafyaları, ilginç yaşamları ''Limonata'' belgesel serisi ile ekranlara getiriyor.</desc>
     <category lang="fr">Documentaire / Documentaire découvertes</category>
+  </programme>
+  <programme channel="oqee.954" start="20261230085500 +0100" stop="20261230094000 +0100">
+    <title lang="fr">Sudaki Izler: Masmavi - S01E06</title>
+    <desc lang="fr">Bugüne kadar denizden hep aldık, şimdi sıra vermekte... İzmit Büyükşehir Belediyesi'nin balık salım töreninde Körfez'e yavru balıklar bırakıyor ve onların yolculuklarını izliyoruz.</desc>
+    <category lang="fr">Documentaire / Documentaire nature</category>
   </programme>
   <programme channel="oqee.954" start="20261230090000 +0100" stop="20261230094000 +0100">
     <title lang="fr">Sudaki Izler: Masmavi - S01E06</title>
@@ -176935,6 +177875,11 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
     <desc lang="fr">Denizlerin ve okyanusların gizemli dünyasını ekrana taşıyan bir belgesel serisi. Sualtı yaşamı, mercan resifleri, derin deniz canlıları ve ekosistemlerin birbirine bağlı yapısı izleyiciye hem bilgi veriyor hem görsel bir şölen sunuyor. Her bölüm, denizin derinliklerinde keşfedilmeyi bekleyen güzellikleri ve bilinmeyen yaşam alanlarını ortaya çıkararak izleyiciyi büyülüyor.</desc>
     <category lang="fr">Documentaire / Documentaire nature</category>
   </programme>
+  <programme channel="oqee.954" start="20261230143000 +0100" stop="20261230150500 +0100">
+    <title lang="fr">Özel Gösterim - S01E460</title>
+    <desc lang="fr">İndus vadisi'nin kayip uygarliği, bir grup gezgin eşliğinde keşfediliyor. Unesco dünya mirasi listesi'ndeki takşaşila antik kenti, lahor kalesi ve şalimar bahçeleri, mohenco daro antik kenti ile makli tarihi anitlari, uygarliğin görkemini gözler önüne seriyor.</desc>
+    <category lang="fr">Documentaire / Documentaire nature</category>
+  </programme>
   <programme channel="oqee.954" start="20261230143000 +0100" stop="20261230150000 +0100">
     <title lang="fr">Özel Gösterim - S01E460</title>
     <desc lang="fr">İndus vadisi'nin kayip uygarliği, bir grup gezgin eşliğinde keşfediliyor. Unesco dünya mirasi listesi'ndeki takşaşila antik kenti, lahor kalesi ve şalimar bahçeleri, mohenco daro antik kenti ile makli tarihi anitlari, uygarliğin görkemini gözler önüne seriyor.</desc>
@@ -176950,10 +177895,20 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
     <desc lang="fr">Malezya'nın Sipadan Adası, dünyanın en iyi beş dalış noktasından biri... 1984 yılında deniz koruma alanı ilan edilen tropik adayı Savaş Karakaş sizin için ziyaret ediyor.</desc>
     <category lang="fr">Documentaire / Documentaire histoire</category>
   </programme>
+  <programme channel="oqee.954" start="20261230150500 +0100" stop="20261230155500 +0100">
+    <title lang="fr">Sudaki İzler - S01E125</title>
+    <desc lang="fr">Malezya'nın Sipadan Adası, dünyanın en iyi beş dalış noktasından biri... 1984 yılında deniz koruma alanı ilan edilen tropik adayı Savaş Karakaş sizin için ziyaret ediyor.</desc>
+    <category lang="fr">Documentaire / Documentaire histoire</category>
+  </programme>
   <programme channel="oqee.954" start="20261230153500 +0100" stop="20261230162000 +0100">
     <title lang="fr">Istanbul'un Müzeleri</title>
     <desc lang="fr">İstanbul'un müzeleri, binlerce yıllık tarihi ve kültürel mirası bir araya getiren önemli yapılardır. Bizans, Osmanlı ve modern dönemlere ait eserler, arkeoloji, sanat ve günlük yaşam örnekleriyle birlikte sergilenir. Her müze, şehrin farklı bir dönemine ışık tutar ve ziyaretçiye zengin bir tarihsel yolculuk sunar. Bu çeşitlilik, İstanbul'un çok katmanlı yapısını anlamayı kolaylaştırır ve kültürel keşfi derinleştirir.</desc>
     <category lang="fr">Documentaire / Documentaire culture</category>
+  </programme>
+  <programme channel="oqee.954" start="20261230155500 +0100" stop="20261230163500 +0100">
+    <title lang="fr">Limonata - S01E52</title>
+    <desc lang="fr">Ayhan Sicimoğlu, Dünya'daki ve Türkiye'deki birbirinden renkli ve farklı coğrafyaları, ilginç yaşamları ''Limonata'' belgesel serisi ile ekranlara getiriyor.</desc>
+    <category lang="fr">Documentaire / Documentaire découvertes</category>
   </programme>
   <programme channel="oqee.954" start="20261230155500 +0100" stop="20261230164000 +0100">
     <title lang="fr">Limonata - S01E52</title>
@@ -176965,6 +177920,11 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
     <desc lang="fr">Kent belleğini oluşturan mekanları merkezine alan bu belgesel serisi, İstanbul'un tarihsel ve kültürel katmanlarını mimari yapılar, tanık anlatımları, uzman görüşleri ve arşiv görüntüleriyle araştırır. Otellerden köşklere, okullardan müzelere uzanan geniş bir yelpazede her bölüm farklı bir yapının hafızadaki yerini inceler. Mekân ve insan ilişkisi üzerinden şehrin değişen yüzü ve toplumsal hafızanın sürekliliği kapsamlı bir şekilde ele alınır.</desc>
     <category lang="fr">Documentaire / Documentaire histoire</category>
   </programme>
+  <programme channel="oqee.954" start="20261230163500 +0100" stop="20261230171000 +0100">
+    <title lang="fr">Şimdi Ya Da Asla - S01E08</title>
+    <desc lang="fr">Öncelikle kendi yaşadiğin coğrafyayi deneyimlemek fikrinden yola çikarak türkiye'nin deneyim rotasini oluşturmayi hedefleyen "şimdi ya da asla" belgesel serisi, farkli coğrafi bölgelerde bulunan 13 farkli şehri 13 farkli gezginin gözünden ekranlara getiriyor.</desc>
+    <category lang="fr">Documentaire / Documentaire aventures</category>
+  </programme>
   <programme channel="oqee.954" start="20261230164000 +0100" stop="20261230171500 +0100">
     <title lang="fr">Şimdi Ya Da Asla - S01E08</title>
     <desc lang="fr">Öncelikle kendi yaşadiğin coğrafyayi deneyimlemek fikrinden yola çikarak türkiye'nin deneyim rotasini oluşturmayi hedefleyen "şimdi ya da asla" belgesel serisi, farkli coğrafi bölgelerde bulunan 13 farkli şehri 13 farkli gezginin gözünden ekranlara getiriyor.</desc>
@@ -176973,6 +177933,11 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
   <programme channel="oqee.954" start="20261230170000 +0100" stop="20261230173500 +0100">
     <title lang="fr">Karavanın Seyir Defteri</title>
     <desc lang="fr">Muhteşem Karadeniz rotasını Artvin Şavşat'ta noktalayan çiftimiz, hep hayalini kurdukları karavan hayatının onlara kattıklarını bizlerle paylaşıyor.</desc>
+    <category lang="fr">Documentaire / Documentaire nature</category>
+  </programme>
+  <programme channel="oqee.954" start="20261230171000 +0100" stop="20261230174500 +0100">
+    <title lang="fr">Karavanın Seyir Defteri - S01E10</title>
+    <desc lang="fr">Karavanda konaklamaya ara veren çiftimiz, Rize Çamlıhemşin'de çay tarlalarının içinde bir yayla evinde güne uyanıyor.</desc>
     <category lang="fr">Documentaire / Documentaire nature</category>
   </programme>
   <programme channel="oqee.954" start="20261230171500 +0100" stop="20261230175000 +0100">
@@ -176985,6 +177950,11 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
     <desc lang="fr">Ayhan Sicimoğlu'nun enerjik ve renkli anlatımıyla dünyanın ve Türkiye'nin farklı coğrafyaları, kültürleri ve yaşam biçimleri ekrana taşınıyor. Her bölümde yerel hikâyeler, günlük yaşamdan detaylar ve özgün karakterler üzerinden kültürel çeşitlilik keşfediliyor. Belgesel serisi, yalnızca bir gezi anlatımı değil, aynı zamanda yaşamın farklı ritimlerini tanıtan samimi ve eğlenceli bir keşif deneyimi sunuyor.</desc>
     <category lang="fr">Documentaire / Documentaire découvertes</category>
   </programme>
+  <programme channel="oqee.954" start="20261230174500 +0100" stop="20261230182000 +0100">
+    <title lang="fr">İki Teker Üzerinde: Güney Afrika - S01E02</title>
+    <desc lang="fr">Motosikletin özgür ruhu, Küba'nın sıcak kalbiyle buluşuyor! Motosiklet sevdalısı Haluk Nayman, Cem Akgül ve belgesel yapımcısı Vedat Atasoy birlikte, devrimci lider Che Guevara'nın oğlu Ernesto Guevara rehberliğinde Küba'yı keşfe çıkıyor.</desc>
+    <category lang="fr">Documentaire / Documentaire découvertes</category>
+  </programme>
   <programme channel="oqee.954" start="20261230175000 +0100" stop="20261230182500 +0100">
     <title lang="fr">İki Teker Üzerinde: Güney Afrika - S01E02</title>
     <desc lang="fr">Motosikletin özgür ruhu, Küba'nın sıcak kalbiyle buluşuyor! Motosiklet sevdalısı Haluk Nayman, Cem Akgül ve belgesel yapımcısı Vedat Atasoy birlikte, devrimci lider Che Guevara'nın oğlu Ernesto Guevara rehberliğinde Küba'yı keşfe çıkıyor.</desc>
@@ -176995,30 +177965,60 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
     <desc lang="fr">Farklı coğrafyaların tarihinden mimarisine, yemek kültüründen moda alışkanlıklarına kadar uzanan bir kültürel yolculuğu ekrana taşıyan belgesel serisi. Aynaz Deedra'nın kendine özgü eğlenceli anlatımıyla, gezip gördüğü yerlerin kültürel özellikleri izleyiciye aktarılıyor. Her bölüm, farklı yaşam biçimlerini, gelenekleri ve şehirlerin karakterini keşfederek izleyiciye hem bilgi dolu hem görsel bir deneyim sunuyor.</desc>
     <category lang="fr">Documentaire / Documentaire culture</category>
   </programme>
+  <programme channel="oqee.954" start="20261230182000 +0100" stop="20261230185500 +0100">
+    <title lang="fr">İstikamet Ege - S01E18</title>
+    <desc lang="fr">İstikametimiz ege. Bu kez ildiri'da şefimiz osman serdaroğlu önce enginar topluyor. Sonra balikçi teknesi ile bizi kimsenin yaşamadiği bir adaya götürüyor.</desc>
+    <category lang="fr">Divers / Divertissement</category>
+  </programme>
   <programme channel="oqee.954" start="20261230182500 +0100" stop="20261230190000 +0100">
     <title lang="fr">İstikamet Ege - S01E18</title>
     <desc lang="fr">İstikametimiz ege. Bu kez ildiri'da şefimiz osman serdaroğlu önce enginar topluyor. Sonra balikçi teknesi ile bizi kimsenin yaşamadiği bir adaya götürüyor.</desc>
     <category lang="fr">Divers / Divertissement</category>
+  </programme>
+  <programme channel="oqee.954" start="20261230185500 +0100" stop="20261230193500 +0100">
+    <title lang="fr">Şehirde Tarım - S01E07</title>
+    <desc lang="fr">Kentleşme ve iklim değişikliğiyle birlikte şehirlerde gıda üretimi nasıl mümkün olabilir? ''Şehirde Tarım'' belgesel serisi, sürdürülebilir kent tarımı modellerini inceleyerek, teras bahçelerinden bostanlara, dikey tarımdan arıcılığa kadar farklı üretim pratiklerini mercek altına alıyor.</desc>
+    <category lang="fr">Documentaire / Documentaire nature</category>
   </programme>
   <programme channel="oqee.954" start="20261230190000 +0100" stop="20261230194000 +0100">
     <title lang="fr">Şehirde Tarım - S01E07</title>
     <desc lang="fr">Kentleşme ve iklim değişikliğiyle birlikte şehirlerde gıda üretimi nasıl mümkün olabilir? ''Şehirde Tarım'' belgesel serisi, sürdürülebilir kent tarımı modellerini inceleyerek, teras bahçelerinden bostanlara, dikey tarımdan arıcılığa kadar farklı üretim pratiklerini mercek altına alıyor.</desc>
     <category lang="fr">Documentaire / Documentaire nature</category>
   </programme>
+  <programme channel="oqee.954" start="20261230193500 +0100" stop="20261230201000 +0100">
+    <title lang="fr">Yolun Bittiği Yer - S01E10</title>
+    <desc lang="fr">''Yolun Bittiği Yer'', her bölümde Umut Kurt'un arkadaşlarıyla bir araya gelerek bambaşka bir ekstrem spor deneyimine atıldığı, eğlenceli ve sürprizlerle dolu bir yolculuk sunuyor.</desc>
+    <category lang="fr">Documentaire / Documentaire autre</category>
+  </programme>
   <programme channel="oqee.954" start="20261230194000 +0100" stop="20261230201500 +0100">
     <title lang="fr">Yolun Bittiği Yer - S01E10</title>
     <desc lang="fr">''Yolun Bittiği Yer'', her bölümde Umut Kurt'un arkadaşlarıyla bir araya gelerek bambaşka bir ekstrem spor deneyimine atıldığı, eğlenceli ve sürprizlerle dolu bir yolculuk sunuyor.</desc>
     <category lang="fr">Documentaire / Documentaire autre</category>
+  </programme>
+  <programme channel="oqee.954" start="20261230201000 +0100" stop="20261230204500 +0100">
+    <title lang="fr">Şehirli Köylüler - S04E06</title>
+    <desc lang="fr">Şehir hayatının karmaşasını geride bırakarak rotasını doğaya çevirenlerin ilham verici yolculuğu ve gerçek yaşam mücadeleleri ekrana geliyor.</desc>
+    <category lang="fr">Documentaire / Documentaire découvertes</category>
   </programme>
   <programme channel="oqee.954" start="20261230201500 +0100" stop="20261230205000 +0100">
     <title lang="fr">Şehirli Köylüler - S04E06</title>
     <desc lang="fr">Şehir hayatının karmaşasını geride bırakarak rotasını doğaya çevirenlerin ilham verici yolculuğu ve gerçek yaşam mücadeleleri ekrana geliyor.</desc>
     <category lang="fr">Documentaire / Documentaire découvertes</category>
   </programme>
+  <programme channel="oqee.954" start="20261230204500 +0100" stop="20261230212500 +0100">
+    <title lang="fr">Cenk &amp; Mike - S02E05</title>
+    <desc lang="fr">Oslob kıyılarında balina köpekbalıklarıyla yüzülerek denizle kurulan bağın izi sürülüyor ve ardından Filipinler'in bambaşka bir coğrafyası olan Zamboanga keşfe açılıyoruz.</desc>
+    <category lang="fr">Documentaire / Documentaire voyage</category>
+  </programme>
   <programme channel="oqee.954" start="20261230205000 +0100" stop="20261230213000 +0100">
     <title lang="fr">Cenk &amp; Mike - S02E05</title>
     <desc lang="fr">Oslob kıyılarında balina köpekbalıklarıyla yüzülerek denizle kurulan bağın izi sürülüyor ve ardından Filipinler'in bambaşka bir coğrafyası olan Zamboanga keşfe açılıyoruz.</desc>
     <category lang="fr">Documentaire / Documentaire voyage</category>
+  </programme>
+  <programme channel="oqee.954" start="20261230212500 +0100" stop="20261230220500 +0100">
+    <title lang="fr">Gerçek Tarihin İzinde - S03E09</title>
+    <desc lang="fr">''Türkiye Bir Arkeoloji Ülkesidir'' mottosuyla yola çıkan Gerçek Tarihin İzinde, dünyanın dört bir yanından milyonlarca ziyaretçiyi ağırlayan Türkiye'nin arkeolojik alanlarını ve keşiflerini anlatmaya devam ediyor.</desc>
+    <category lang="fr">Documentaire / Documentaire histoire</category>
   </programme>
   <programme channel="oqee.954" start="20261230213000 +0100" stop="20261230220500 +0100">
     <title lang="fr">Gerçek Tarihin İzinde - S03E09</title>
@@ -177035,6 +178035,11 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
     <desc lang="fr">Uzak yolların son durağına yapılan keşifleri, kültürel dokuları ve insan hikâyelerini ekrana taşıyan bir belgesel serisi. Her bölüm, bilinmeyen köşeleri, doğal güzellikleri ve sıradışı yaşamları izleyiciye sunarken, yolculuğun hem fiziksel hem de duygusal boyutunu keşfetmesini sağlıyor. Görsel ve anlatısal açıdan zengin içerikler, izleyiciyi ekran başına kilitleyen sürükleyici bir deneyim sunuyor.</desc>
     <category lang="fr">Documentaire / Documentaire autre</category>
   </programme>
+  <programme channel="oqee.954" start="20261230231000 +0100" stop="20261230234500 +0100">
+    <title lang="fr">Şehirli Köylüler - S04E06</title>
+    <desc lang="fr">Şehir hayatının karmaşasını geride bırakarak rotasını doğaya çevirenlerin ilham verici yolculuğu ve gerçek yaşam mücadeleleri ekrana geliyor.</desc>
+    <category lang="fr">Documentaire / Documentaire découvertes</category>
+  </programme>
   <programme channel="oqee.954" start="20261230231000 +0100" stop="20261230234000 +0100">
     <title lang="fr">Şehirli Köylüler - S04E06</title>
     <desc lang="fr">Şehir hayatının karmaşasını geride bırakarak rotasını doğaya çevirenlerin ilham verici yolculuğu ve gerçek yaşam mücadeleleri ekrana geliyor.</desc>
@@ -177050,155 +178055,135 @@ Avec une photographie léchée, dirigée par Rui Poças, un des chefs opérateur
     <desc lang="fr">Oslob kıyılarında balina köpekbalıklarıyla yüzülerek denizle kurulan bağın izi sürülüyor ve ardından Filipinler'in bambaşka bir coğrafyası olan Zamboanga keşfe açılıyoruz.</desc>
     <category lang="fr">Documentaire / Documentaire voyage</category>
   </programme>
+  <programme channel="oqee.954" start="20261230234500 +0100" stop="20261231002000 +0100">
+    <title lang="fr">Cenk &amp; Mike - S02E05</title>
+    <desc lang="fr">Oslob kıyılarında balina köpekbalıklarıyla yüzülerek denizle kurulan bağın izi sürülüyor ve ardından Filipinler'in bambaşka bir coğrafyası olan Zamboanga keşfe açılıyoruz.</desc>
+    <category lang="fr">Documentaire / Documentaire voyage</category>
+  </programme>
   <programme channel="oqee.97" start="20261230010300 +0100" stop="20261230020800 +0100">
     <title lang="fr">Jungle By Night</title>
     <desc lang="fr">Jazz in Duketown est le plus important festival de jazz extérieur gratuit aux Pays-Bas. Ce rassemblement attire les grands amateurs de jazz ainsi que les artistes de renommée internationale. En 2019, le collectif instrumental d'Amsterdam Jungle By Night a livré une performance spectaculaire. Fort d'une grande expérience dans plusieurs festivals et d'un premier album paru en 2010, le groupe néerlandais a interprété un mélange de styles en s'inspirant notamment du funk, du jazz, du dub et du rock. En 2010 à Paris, avec d'anciens collaborateurs du fondateur de l'afrobeat Fela Kuti, ils ont offert un concert qui leur a valu le titre de " l'avenir de l'afrobeat ".</desc>
-    <category lang="fr">Concert</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7f2d89b3050a435c87f47a88ed18420c/version/0/width/640/height/360"/>
+    <category lang="fr">Concert / Jazz</category>
   </programme>
   <programme channel="oqee.97" start="20261230020800 +0100" stop="20261230025000 +0100">
     <title lang="fr">WOMEX 2018</title>
     <desc lang="fr">Depuis 1994, la World Music Expo (Womex) attire des musiciens, des imprésarios, des agences de presse ainsi que des entreprises médiatiques du monde entier. Son événement principal se déroule chaque année dans une ville européenne différente : Berlin, Bruxelles, Marseille, Stockholm, Séville, Cardiff et Budapest, pour n'en citer que quelques-unes. L'édition 2018 du festival Womex s'est déroulée à Las Palmas, dans les îles Canari. </desc>
-    <category lang="fr">Musique</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7412734b277f45c48294d6e465b331ef/version/0/width/640/height/360"/>
+    <category lang="fr">Divers / Emission musicale</category>
   </programme>
   <programme channel="oqee.97" start="20261230025000 +0100" stop="20261230030000 +0100">
     <title lang="fr">Most Amazing 4K Clips</title>
     <desc lang="fr">Stunning 4K clips from the world of pop, rock, jazz, classical music, dance, and theater</desc>
-    <category lang="fr">Musique</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/40b8b615455f477d928284c27ce85e77/version/0/width/640/height/360"/>
+    <category lang="fr">Divers / Clips</category>
   </programme>
   <programme channel="oqee.97" start="20261230030000 +0100" stop="20261230040500 +0100">
     <title lang="fr">Caixa Cubo - Da Pá Virada Sessions</title>
     <desc lang="fr">La série Da Pá Virada Sessions présente les meilleurs musiciens de la scène jazz contemporaine du Brésil et d'ailleurs. Filmées à São Paulo, ces séances proposent une expérience unique en apportant un éclairage nouveau sur la scène musicale brésilienne. Tous les artistes qui y prennent part ont été sélectionnés en collaboration avec l'éditeur musical de Stingray DJAZZ. Les Da Pá Virada Sessions mettent notamment en scène la chanteuse, instrumentiste et compositrice Martina Marana. Utilisant le pourvoir de l'ironie pour les défaire les préjugés à l'égard musiciennes, Marana s'affranchit des étiquettes sexistes et se réapproprie ses propres pouvoirs en tant que musicienne et compositrice. Parolière de talent, Marana produit une musique unique et sans compromis.</desc>
-    <category lang="fr">Concert</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/39578e75bcc8403f9843b4be3a0548a3/version/0/width/640/height/360"/>
+    <category lang="fr">Concert / Jazz</category>
   </programme>
   <programme channel="oqee.97" start="20261230040500 +0100" stop="20261230054100 +0100">
     <title lang="fr">Alfa Jazz Festival Lviv, Ukraine</title>
     <desc lang="fr">La performance inoubliable livrée le 27 juin 2019 par le pianiste Kenny Barron à l'Alfa Jazz Festival de Lviv, en Ukraine, était une véritable célébration de la virtuosité jazz. La légende du piano était accompagnée de son trio habituel, composé de Kiyoshi Kitagawa (basse) et de Jonathan Blake (batterie), bonifié par le jazzman phénoménal Marcus Strickland (saxophone ténor) et l'étoile montante Riley Mulherkar (trompette). Captivant le public ukrainien, la formation propose un mélange unique de be-bop classique, d'explorations modernes et d'improvisations lyriques qui témoigne d'une connexion profonde et émotive à chaque note.</desc>
-    <category lang="fr">Concert</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a1a0e198ef0949fbb5ed38f784188375/version/0/width/640/height/360"/>
+    <category lang="fr">Concert / Jazz</category>
   </programme>
   <programme channel="oqee.97" start="20261230054100 +0100" stop="20261230062800 +0100">
     <title lang="fr">WOMEX 2018</title>
     <desc lang="fr">L'édition 2018 du festival Womex s'est déroulée à Las Palmas, dans les îles Canari. Ladama, l'un des groupes en vedette, est un quintette de femmes multi-instrumentistes issues du Venezuela, du Brésil, de Colombie et des États-Unis.</desc>
-    <category lang="fr">Musique</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7412734b277f45c48294d6e465b331ef/version/0/width/640/height/360"/>
+    <category lang="fr">Divers / Emission musicale</category>
   </programme>
   <programme channel="oqee.97" start="20261230062800 +0100" stop="20261230071000 +0100">
     <title lang="fr">Nelida Karr : Womex 2018</title>
     <desc lang="fr">Depuis 1994, la World Music Expo (Womex) attire des musiciens, des imprésarios, des agences de presse ainsi que des entreprises médiatiques du monde entier. Son événement principal se déroule chaque année dans une ville européenne différente : Berlin, Bruxelles, Marseille, Stockholm, Séville, Cardiff et Budapest, pour n'en citer que quelques-unes. L'édition 2018 du festival Womex s'est déroulée à Las Palmas, dans les îles Canari. Nelida Karr, l'une des artistes en vedette, chante et joue de la guitare, du piano, du violoncelle et des percussions. On sent dans ses compositions l'influence de sa jeunesse passée à Malabo, en Guinée équatoriale, le seul pays hispanophone d'Afrique. En résulte un mélange musical éclectique qui lui est propre.</desc>
-    <category lang="fr">Concert</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7412734b277f45c48294d6e465b331ef/version/0/width/640/height/360"/>
+    <category lang="fr">Concert / Jazz</category>
   </programme>
   <programme channel="oqee.97" start="20261230071000 +0100" stop="20261230080900 +0100">
     <title lang="fr">MPB Sessions</title>
     <desc lang="fr">Natif de São Paulo, l'auteur-compositeur-interprète et pianiste Joaquim s'est fait connaître grâce à la parution de l'album Varanda dos Palpites en 2025.</desc>
-    <category lang="fr">Concert</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/5c176e11bbf34642814d5bd261c198d7/version/0/width/640/height/360"/>
+    <category lang="fr">Concert / Variétés</category>
   </programme>
   <programme channel="oqee.97" start="20261230080900 +0100" stop="20261230090000 +0100">
     <title lang="fr">Invisible World : WOMEX 2018</title>
     <desc lang="fr">L'édition 2018 du festival Womex s'est déroulée à Las Palmas, dans les îles Canari. Invisible World, l'un des groupes en vedette, offre une proposition musicale unique qui marie jazz et influences de l'Europe de l'Est et de la Méditerranée.</desc>
-    <category lang="fr">Musique</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7412734b277f45c48294d6e465b331ef/version/0/width/640/height/360"/>
+    <category lang="fr">Divers / Emission musicale</category>
   </programme>
   <programme channel="oqee.97" start="20261230090000 +0100" stop="20261230103000 +0100">
     <title lang="fr">Alfa Jazz Festival Lviv, Oekraïne</title>
     <desc lang="fr">Le 24 juin 2017, le trio formé du contrebassiste Avishai Cohen, du batteur Noam David et du pianiste Omri Mor est monté sur les planches de l'Alfa Jazz Festival de Lviv, en Ukraine, aux côtés de l'orchestre symphonique international INSO-Lviv, dirigé par Christian Schumann. Ensemble, ils ont donné vie à l'amalgame d'influences d'Europe de l'Est, de jazz américain et de rythmes du Moyen-Orient signature de Cohen. Ce dernier, qui chante également en ladino, un dialecte judéo-espagnol, s'est fait connaître sur la scène internationale dans les années 1990, lorsque la légende du jazz Chick Corea lui a offert une place au sein de son trio et un contrat d'enregistrement. Trente ans plus tard, Cohen est lui-même devenu une référence, et subjugue ici le public ukrainien grâce au langage universel de la musique.</desc>
-    <category lang="fr">Concert</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/c63bdfdf504c4cad84bab011acf1ef76/version/0/width/640/height/360"/>
+    <category lang="fr">Concert / Jazz</category>
   </programme>
   <programme channel="oqee.97" start="20261230103000 +0100" stop="20261230113300 +0100">
     <title lang="fr">GusGus : Live at Sónar Reykjavik</title>
     <desc lang="fr">Icelandic artists GusGus were performing at Sónar Reykjavik and our cameras were there to record the whole show!</desc>
-    <category lang="fr">Concert</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/5c176e11bbf34642814d5bd261c198d7/version/0/width/640/height/360"/>
+    <category lang="fr">Concert / Variétés</category>
   </programme>
   <programme channel="oqee.97" start="20261230113300 +0100" stop="20261230121600 +0100">
     <title lang="fr">Null + Void</title>
     <desc lang="fr">Null + Void - While few people are familiar with the Null + Void project, many have already heard Kurt Uenala's music. After making his debut under the pseudonym Kap10Kurt in 2003, Uenala caught the attention of the world with the play "Die Sleeping". This critical and popular success has led to collaborations with several big names in music, including Moby, The Kills, and Dave Gahan, singer of Depeche Mode, for whom Uenala has subsequently signed plays. Spending more and more time in his Manhattan studio, Uenala developed a unique sound made of angular beats and dark soundscapes, which gave rise to a new melancholy solo project called Null + Void. Cryosleep, Uenala's first album under this new banner, includes several titles inspired by retro science fiction, new wave and electronic innovators.</desc>
-    <category lang="fr">Concert</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a599e4be8f024310932a514ac74dc97b/version/0/width/640/height/360"/>
+    <category lang="fr">Concert / Pop &amp; Rock</category>
   </programme>
   <programme channel="oqee.97" start="20261230121600 +0100" stop="20261230132300 +0100">
     <title lang="fr">Caixa Cubo - Da Pá Virada Sessions</title>
     <desc lang="fr">La série Da Pá Virada Sessions présente les meilleurs musiciens de la scène jazz contemporaine du Brésil et d'ailleurs. Filmées à São Paulo, ces séances proposent une expérience unique en apportant un éclairage nouveau sur la scène musicale brésilienne. Tous les artistes qui y prennent part ont été sélectionnés par le metteur en scène et présentateur Dani Gurgel et le producteur et ingénieur Thiago Rabello, en collaboration avec l'éditrice musicale de Stingray DJAZZ. S'inspirant tant du passé que du présent, le collectif Samba pros Orixás fait le pont entre tradition et modernité. Naturellement, son répertoire fait la part belle à la samba, mais propose également une variété de rythmes brésiliens contagieux : ijexás, jongos, samba de roda et plusieurs autres. Ne manquez pas ce véritable tour de force musical!</desc>
-    <category lang="fr">Concert</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/39578e75bcc8403f9843b4be3a0548a3/version/0/width/640/height/360"/>
+    <category lang="fr">Concert / Jazz</category>
   </programme>
   <programme channel="oqee.97" start="20261230132300 +0100" stop="20261230135200 +0100">
     <title lang="fr">WOMEX 2018</title>
     <desc lang="fr">L'édition 2018 du festival Womex s'est déroulée à Las Palmas, dans les îles Canari. Mario Batkovic, l'un des artistes en vedette, y explore les possibilités sonores de l'accordéon.</desc>
-    <category lang="fr">Musique</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7412734b277f45c48294d6e465b331ef/version/0/width/640/height/360"/>
+    <category lang="fr">Divers / Emission musicale</category>
   </programme>
   <programme channel="oqee.97" start="20261230135200 +0100" stop="20261230150000 +0100">
     <title lang="fr">MPB Sessions</title>
     <desc lang="fr">Verônica Ferriani est une auteure-compositrice-interprète brésilienne réputée pour sa voix puissante, son identité musicale unique et l'intensité émotive incomparable de ses prestations.</desc>
-    <category lang="fr">Concert</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/5c176e11bbf34642814d5bd261c198d7/version/0/width/640/height/360"/>
+    <category lang="fr">Concert / Variétés</category>
   </programme>
   <programme channel="oqee.97" start="20261230150000 +0100" stop="20261230160500 +0100">
     <title lang="fr">Caixa Cubo - Da Pá Virada Sessions</title>
     <desc lang="fr">La série Da Pá Virada Sessions met en scène les meilleurs musiciens de la scène jazz contemporaine du Brésil. Filmées à São Paulo, ces séances proposent une expérience unique en apportant un éclairage nouveau sur la scène musicale brésilienne. Tous les artistes qui y prennent part ont été sélectionnés en collaboration avec l'éditeur musical de Stingray DJAZZ. Les Da Pá Virada Sessions mettent notamment en scène le pianiste Amilton Godoy. À titre de soliste, Godoy est non seulement une figure bien connue dans son Brésil natal, mais également l'un des pianistes les plus talentueux de la scène internationale actuelle. Il est fréquemment l'invité de marque d'ensembles dirigés par de grands chefs d'orchestre, et enseigne des ateliers au Brésil et à l'international.</desc>
-    <category lang="fr">Concert</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/39578e75bcc8403f9843b4be3a0548a3/version/0/width/640/height/360"/>
+    <category lang="fr">Concert / Jazz</category>
   </programme>
   <programme channel="oqee.97" start="20261230160500 +0100" stop="20261230172400 +0100">
     <title lang="fr">This is Me</title>
     <desc lang="fr">This is Me - An up close and personal registration of the "This is me" solo shows by Armin that took place in Amsterdam June 22. After a period of reflecting and producing new music during the pandemic, Armin van Buuren returned to the stage in a magnificent way. Unique concert footage combined with an indepth interview and backstage material.</desc>
-    <category lang="fr">Concert</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/0a29f71ca5374f938728f0091c164c7e/version/0/width/640/height/360"/>
+    <category lang="fr">Concert / Contemporain</category>
   </programme>
   <programme channel="oqee.97" start="20261230172400 +0100" stop="20261230183700 +0100">
     <title lang="fr">Live at Vieilles Charrues</title>
     <desc lang="fr">Live aux Vieilles Charrues - French singer Héloïse Létissier, aka Christine and the Queens, originates from Nantes, France. Her debut album Chaleur Humaine earned her a Victories of Music award in 2015, paving the way for future success. A versatile artist skilled in music and dance, she surrounds herself with the best. Among others, she collaborated with dancer and choreographer Marion Motin, who accompanied Madonna. In 2018, Christine and the Queens shortened her name to Chris and hit the international scene with a self-titled album. Her artistic work opens up a new perspective on femininity and masculinity, a hot topic today. In this concert, she inspires her audience at Les Vieilles Charrues in Carhaix, France, to dance all night long.</desc>
-    <category lang="fr">Concert</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/5c176e11bbf34642814d5bd261c198d7/version/0/width/640/height/360"/>
+    <category lang="fr">Concert / Variétés</category>
   </programme>
   <programme channel="oqee.97" start="20261230183700 +0100" stop="20261230192400 +0100">
     <title lang="fr">Etenesh Wassie Trio : WOMEX 2018</title>
     <desc lang="fr">L'édition 2018 du festival Womex s'est déroulée à Las Palmas, dans les îles Canari. La diva éthiopienne Etenesh Wassie, l'une des artistes en vedette, fusionne avec son trio l'énergie contemporaine du jazz et du punk au répertoire traditionnel éthiopien.</desc>
-    <category lang="fr">Musique</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7412734b277f45c48294d6e465b331ef/version/0/width/640/height/360"/>
+    <category lang="fr">Divers / Emission musicale</category>
   </programme>
   <programme channel="oqee.97" start="20261230192400 +0100" stop="20261230201300 +0100">
     <title lang="fr">WOMEX 2018</title>
     <desc lang="fr">L'édition 2018 du festival Womex s'est déroulée à Las Palmas, dans les îles Canari. Lucibela, l'une des artistes en vedette, est originaire de l'île de São Nicolau. On sent dans sa voix chaleureuse et assurée l'influence de la morna et de la coladera.</desc>
-    <category lang="fr">Musique</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7412734b277f45c48294d6e465b331ef/version/0/width/640/height/360"/>
+    <category lang="fr">Divers / Emission musicale</category>
   </programme>
   <programme channel="oqee.97" start="20261230201300 +0100" stop="20261230205500 +0100">
     <title lang="fr">WOMEX 2018</title>
     <desc lang="fr">Depuis 1994, la World Music Expo (Womex) attire des musiciens, des imprésarios, des agences de presse ainsi que des entreprises médiatiques du monde entier. Son événement principal se déroule chaque année dans une ville européenne différente : Berlin, Bruxelles, Marseille, Stockholm, Séville, Cardiff et Budapest, pour n'en citer que quelques-unes. L'édition 2018 du festival Womex s'est déroulée à Las Palmas, dans les îles Canari. </desc>
-    <category lang="fr">Musique</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7412734b277f45c48294d6e465b331ef/version/0/width/640/height/360"/>
+    <category lang="fr">Divers / Emission musicale</category>
   </programme>
   <programme channel="oqee.97" start="20261230205500 +0100" stop="20261230210300 +0100">
     <title lang="fr">Most Amazing 4K Clips</title>
     <desc lang="fr">Stunning 4K clips from the world of pop, rock, jazz, classical music, dance, and theater</desc>
-    <category lang="fr">Musique</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/40b8b615455f477d928284c27ce85e77/version/0/width/640/height/360"/>
+    <category lang="fr">Divers / Clips</category>
   </programme>
   <programme channel="oqee.97" start="20261230210300 +0100" stop="20261230223500 +0100">
     <title lang="fr">Live at A to JazZ Festival, Sofia</title>
     <desc lang="fr">En 2019, la ville dynamique de Sofia, en Bulgarie, a accueilli le trompettiste jazz visionnaire Christian Scott aTunde Adjuah dans le cadre de l'International A to JazZ Festival. Cet artiste iconoclaste a su captiver le public avec son \" stretch music \", un style riche et éclectique inspiré du canon américain qui intègre éléments hip-hop et percussions africaines. Accompagné du batteur Corey Fonville, du percussionniste Weedie Braimah, du pianiste Lawrence Fields et du bassiste Max Mucha, Adjuah a livré une performance qui a fracassé les frontières stylistiques ainsi que les attentes du public.</desc>
-    <category lang="fr">Concert</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/a86f8df1ddf943e6805a5fbffbfc2e63/version/0/width/640/height/360"/>
+    <category lang="fr">Concert / Jazz</category>
   </programme>
   <programme channel="oqee.97" start="20261230223500 +0100" stop="20261230234000 +0100">
     <title lang="fr">Jungle By Night</title>
     <desc lang="fr">Jazz in Duketown est le plus important festival de jazz extérieur gratuit aux Pays-Bas. Ce rassemblement attire les grands amateurs de jazz ainsi que les artistes de renommée internationale. En 2019, le collectif instrumental d'Amsterdam Jungle By Night a livré une performance spectaculaire. Fort d'une grande expérience dans plusieurs festivals et d'un premier album paru en 2010, le groupe néerlandais a interprété un mélange de styles en s'inspirant notamment du funk, du jazz, du dub et du rock. En 2010 à Paris, avec d'anciens collaborateurs du fondateur de l'afrobeat Fela Kuti, ils ont offert un concert qui leur a valu le titre de " l'avenir de l'afrobeat ".</desc>
-    <category lang="fr">Concert</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7f2d89b3050a435c87f47a88ed18420c/version/0/width/640/height/360"/>
+    <category lang="fr">Concert / Jazz</category>
   </programme>
   <programme channel="oqee.97" start="20261230234000 +0100" stop="20261231002400 +0100">
     <title lang="fr">Moonlight Benjamin : WOMEX 2018</title>
     <desc lang="fr">L'édition 2018 du festival Womex s'est déroulée à Las Palmas, dans les îles Canari. Moonlight Benjamin, l'une des artistes en vedette, marie blues vaudou, rock haïtien et musique créole en un amalgame sonore groovy qui repose sur sa voix puissante.</desc>
-    <category lang="fr">Musique</category>
-    <icon src="https://images.bgp1.ott.kaltura.com/service.svc/GetImage/p/3199/entry_id/7412734b277f45c48294d6e465b331ef/version/0/width/640/height/360"/>
+    <category lang="fr">Divers / Emission musicale</category>
   </programme>
   <programme channel="oqee.972" start="20261230003100 +0100" stop="20261230011600 +0100">
     <title lang="fr">Fitness - S01E01</title>
