@@ -1351,6 +1351,10 @@
     <display-name>Investigation</display-name>
     <icon src="https://cdn.tvpassport.com/image/station/640x480/v2/s87899_h15_ac.png"/>
   </channel>
+  <channel id="KANAALZ.be">
+    <display-name>KANAALZ</display-name>
+    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzjOkiRSrN9WtxQwS_yfc0YilHxDl3dLqmE0TDHp57ayGsGX25e1pT4fwuyg&amp;amp;s"/>
+  </channel>
   <channel id="KIKA.de">
     <display-name>KIKA</display-name>
     <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDXZBr6zWiObQ4iCya4aKLvrm92Yomy-qCJ0WLpSIcjSoAjLGmyh5dePVpHw&amp;amp;s"/>
@@ -2788,6 +2792,10 @@
     <display-name>Journal du Golf</display-name>
     <icon src="https://img2.oqee.net/pictures/6581073/w256"/>
   </channel>
+  <channel id="oqee.1108">
+    <display-name>Telemadrid</display-name>
+    <icon src="https://img2.oqee.net/pictures/6581075/w256"/>
+  </channel>
   <channel id="oqee.1113">
     <display-name>Pitchoun Kids Music</display-name>
     <icon src="https://img2.oqee.net/pictures/6581081/w256"/>
@@ -2847,6 +2855,10 @@
   <channel id="oqee.1153">
     <display-name>Chada TV</display-name>
     <icon src="https://img2.oqee.net/pictures/6581137/w256"/>
+  </channel>
+  <channel id="oqee.1154">
+    <display-name>ETV Guadeloupe</display-name>
+    <icon src="https://img1.oqee.net/pictures/6581138/w256"/>
   </channel>
   <channel id="oqee.1162">
     <display-name>Le Média TV</display-name>
@@ -3232,6 +3244,10 @@
     <display-name>TVE Internacional</display-name>
     <icon src="https://img1.oqee.net/pictures/6580372/w256"/>
   </channel>
+  <channel id="oqee.366">
+    <display-name>Canal 24 Horas</display-name>
+    <icon src="https://img2.oqee.net/pictures/6580373/w256"/>
+  </channel>
   <channel id="oqee.368">
     <display-name>Rai Uno</display-name>
     <icon src="https://img1.oqee.net/pictures/6580376/w256"/>
@@ -3379,6 +3395,10 @@
   <channel id="oqee.67">
     <display-name>Antena 3</display-name>
     <icon src="https://img1.oqee.net/pictures/6580006/w256"/>
+  </channel>
+  <channel id="oqee.679">
+    <display-name>Bénin TV</display-name>
+    <icon src="https://img2.oqee.net/pictures/6580655/w256"/>
   </channel>
   <channel id="oqee.68">
     <display-name>Atres Series</display-name>
@@ -34224,7 +34244,8 @@ Acteurs : Mariel-Louise Compain, Galiam Bruno Henry, Edouard Montoute, Vincent V
   <programme channel="CanalPlusSport.ch" start="20270101034500 +0100" stop="20270101073000 +0100">
     <title lang="fr">Fin des programmes</title>
     <desc lang="fr">Fermeture de l'antenne à la fin des diffusions de la journée.</desc>
-    <category lang="fr">Divers / Fin</category>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://thumb.canalplus.pro/http/unsafe/640x360/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/plmws/images.media-press.cloud/6585/658573a2e946467c866f8acaa4cbfeae"/>
   </programme>
   <programme channel="CanalPlusSport.ch" start="20270101034700 +0100" stop="20270101073000 +0100">
     <title lang="fr">Fin des programmes</title>
@@ -64645,6 +64666,39 @@ Acteurs : Yon González (Alberto Márquez), Carolina Miranda (Cristina Otegui), 
     <episode-num>6.4.</episode-num>
     <icon src="https://tv.virginplus.ca/api/artwork/v3/artworks/artworkSelection/ASSET/TMS/EP052441210025/SHOWCARD_BACKGROUND/2048x1024"/>
   </programme>
+  <programme channel="KANAALZ.be" start="20270101000300 +0100" stop="20270101001000 +0100">
+    <title lang="fr">Herhalingslus S14</title>
+    <desc lang="fr">Herhalingslus.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://images.voomotion.be/Events/2026/04/28/22/2622449_A.jpg"/>
+  </programme>
+  <programme channel="KANAALZ.be" start="20270101001000 +0100" stop="20270101002000 +0100">
+    <title lang="fr">Car Upd8te S2</title>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2025/11/25/58/2622515_A.jpg"/>
+  </programme>
+  <programme channel="KANAALZ.be" start="20270101002000 +0100" stop="20270101002400 +0100">
+    <title lang="fr">Z-Beleggen S1</title>
+    <category lang="fr">Magazine</category>
+  </programme>
+  <programme channel="KANAALZ.be" start="20270101002400 +0100" stop="20270101005700 +0100">
+    <title lang="fr">Vodcast WOW Money Talks S1</title>
+    <desc lang="fr">WOW Vodcast brengt inspirerende gesprekken met experten en ondernemende vrouwen uit de generation WOW community over geld.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://images.voomotion.be/Events/2026/11/29/14/2619526_A.jpg"/>
+  </programme>
+  <programme channel="KANAALZ.be" start="20270101005700 +0100" stop="20270101010200 +0100">
+    <title lang="fr">Z-Best Managed Companies S7</title>
+    <desc lang="fr">Als ontwikkelaar en producent van hoogwaardige zwembadbedekking groeide Coverseal uit tot een Belgisch bedrijf met internationale allure. De kmo, die een sterke focus heeft op menselijk kapitaal, werd door Deloitte Private, Econopolis en KU Leuven uitgeroepen tot Best Managed Company.</desc>
+    <category lang="fr">Magazine</category>
+    <icon src="https://images.voomotion.be/Events/2026/06/10/30/2620560_A.jpg"/>
+  </programme>
+  <programme channel="KANAALZ.be" start="20270101010200 +0100" stop="20270101011200 +0100">
+    <title lang="fr">Herhalingslus S14</title>
+    <desc lang="fr">Herhalingslus.</desc>
+    <category lang="fr">Divertissement</category>
+    <icon src="https://images.voomotion.be/Events/2026/04/28/22/2622449_A.jpg"/>
+  </programme>
   <programme channel="KIKA.de" start="20270101060000 +0100" stop="20270101060500 +0100">
     <title lang="fr">Kikaninchen Schnipselwelt</title>
     <desc lang="fr">"Komm, lass uns spielen! Heute ist ein schöner Tag. Einer von ganz vielen. Ein Tag, den ich mag!" Kikaninchen startet mit seinen Freunden von ARD und ZDF gut gelaunt in einen neuen Tag.</desc>
@@ -65972,8 +66026,7 @@ Acteurs : Yon González (Alberto Márquez), Carolina Miranda (Cristina Otegui), 
   </programme>
   <programme channel="LEquipe21.fr" start="20270101050000 +0100" stop="20270101070000 +0100">
     <title lang="fr">Programmes de la nuit</title>
-    <category lang="fr">Autres émissions</category>
-    <icon src="https://tv7j.cdnartwhere.eu/cache/i3/05/b4/BcFRDsIgDADQu_TbATI6A2fhp0A7pyMSOxMT49333g8KKUOC-3EMTdlmu3VaWU3nttE03qw6qe6m7q9Py5bKjVAwsAsltBpJUGKdl8jomshiHmOFC3TSJyS4ovt67-F_Ag.jpg"/>
+    <category lang="fr">Divers / Programme indéterminé</category>
   </programme>
   <programme channel="LEquipe21.fr" start="20270101070000 +0100" stop="20270101101000 +0100">
     <title lang="fr">V6</title>
@@ -78629,8 +78682,9 @@ Acteurs : Yon González (Alberto Márquez), Carolina Miranda (Cristina Otegui), 
   </programme>
   <programme channel="NT1.fr" start="20270101014700 +0100" stop="20270101065500 +0100">
     <title lang="fr">Programmes de la nuit</title>
-    <desc lang="fr">A suivre, des rediffusions des émissions de la chaîne, ainsi que des documentaires et autres reportages destinés à divertir les couche-tard comme les lève-tôt.</desc>
-    <category lang="fr">Divers / Programme indéterminé</category>
+    <desc lang="fr">Retrouvez tous vos programmes de nuit.</desc>
+    <category lang="fr">Autre</category>
+    <icon src="https://www.programme-tv.net/imgre/fit/~2~program~ecdd9b764479b6a8.jpeg/640x360/quality/80/programmes-de-la-nuit.jpg"/>
   </programme>
   <programme channel="NT1.fr" start="20270101065500 +0100" stop="20270101100000 +0100">
     <title lang="fr">TFou</title>
@@ -84626,24 +84680,74 @@ Réalisateur(s) : Sam Caro
     <desc lang="fr">Retour sur les moments les plus marquants de la télévision avec ce numéro consacré aux fous rires, aux côtés de Jeanfi Janssens et des Chevaliers du Fiel, invités pour l'occasion. Ensemble, ils revisitent les séquences les plus drôles et les moments de rire qui ont marqué le petit écran. Des situations improbables aux éclats de rire incontrôlables, cette soirée promet de faire revivre les moments les plus hilarants de la télévision.</desc>
     <category lang="fr">Divers / Divertissement-humour</category>
   </programme>
+  <programme channel="OLTV.fr" start="20270101000000 +0100" stop="20270101020000 +0100">
+    <title lang="fr">Football : Coupe de France - Lyon / Nancy</title>
+    <desc lang="fr">Revivez la rencontre entre l'OL et l'AS Nancy lors dès 64ème de finale de la Coupe de France 2026/2027.</desc>
+    <category lang="fr">Emission sportive / Football</category>
+  </programme>
   <programme channel="OLTV.fr" start="20270101000000 +0100" stop="20270101060000 +0100">
     <title lang="fr">Football : Coupe de France - Lyon / Nancy</title>
     <desc lang="fr">Revivez la rencontre entre l'OL et l'AS Nancy lors dès 64ème de finale de la Coupe de France 2026/2027.</desc>
     <category lang="fr">Emission sportive / Football</category>
+  </programme>
+  <programme channel="OLTV.fr" start="20270101020000 +0100" stop="20270101040000 +0100">
+    <title lang="fr">Football : Arkema Première Ligue - Lyon / Fleury 91</title>
+    <desc lang="fr">Vivez la rencontre entre OL Lyonnes et Fleury lors de la 12ème journée d'Arkema Première Ligue 2026/2027.</desc>
+    <category lang="fr">Emission sportive / Football</category>
+  </programme>
+  <programme channel="OLTV.fr" start="20270101040000 +0100" stop="20270101060000 +0100">
+    <title lang="fr">Football : Coupe de France - Lyon / Nancy</title>
+    <desc lang="fr">Revivez la rencontre entre l'OL et l'AS Nancy lors dès 64ème de finale de la Coupe de France 2026/2027.</desc>
+    <category lang="fr">Emission sportive / Football</category>
+  </programme>
+  <programme channel="OLTV.fr" start="20270101060000 +0100" stop="20270101063000 +0100">
+    <title lang="fr">La chaîne officielle de l'Olympique Lyonnais</title>
+    <desc lang="fr">Retrouvez tous les programmes phares d'OLPLAY.</desc>
+    <category lang="fr">Magazine sportif / Football</category>
   </programme>
   <programme channel="OLTV.fr" start="20270101060000 +0100" stop="20270101090000 +0100">
     <title lang="fr">La chaîne officielle de l'Olympique Lyonnais</title>
     <desc lang="fr">Consultez la grille des programmes pour suivre la chaîne officielle de l'Olympique Lyonnais.</desc>
     <category lang="fr">Magazine sportif / Football</category>
   </programme>
+  <programme channel="OLTV.fr" start="20270101063000 +0100" stop="20270101083000 +0100">
+    <title lang="fr">Football : Arkema Première Ligue - Lyon / Fleury 91</title>
+    <desc lang="fr">Vivez la rencontre entre OL Lyonnes et Fleury lors de la 12ème journée d'Arkema Première Ligue 2026/2027.</desc>
+    <category lang="fr">Emission sportive / Football</category>
+  </programme>
+  <programme channel="OLTV.fr" start="20270101083000 +0100" stop="20270101090000 +0100">
+    <title lang="fr">La chaîne officielle de l'Olympique Lyonnais</title>
+    <desc lang="fr">Retrouvez tous les programmes phares d'OLPLAY.</desc>
+    <category lang="fr">Magazine sportif / Football</category>
+  </programme>
+  <programme channel="OLTV.fr" start="20270101090000 +0100" stop="20270101110000 +0100">
+    <title lang="fr">Football : Coupe Gambardella - Pontarlier - OL</title>
+    <desc lang="fr">Revivez le match du premier tour du championnat national Gambardella opposant le CA Pontarlier à l'Olympique Lyonnais.</desc>
+    <category lang="fr">Emission sportive / Football</category>
+  </programme>
   <programme channel="OLTV.fr" start="20270101090000 +0100" stop="20270101120000 +0100">
     <title lang="fr">La chaîne officielle de l'Olympique Lyonnais</title>
     <desc lang="fr">Consultez la grille des programmes pour suivre la chaîne officielle de l'Olympique Lyonnais.</desc>
     <category lang="fr">Magazine sportif / Football</category>
   </programme>
+  <programme channel="OLTV.fr" start="20270101110000 +0100" stop="20270101130000 +0100">
+    <title lang="fr">Football : Championnat de France U17 - FC Chalon - OL</title>
+    <desc lang="fr">Revivez le match de la 15ème journée du championnat national U17 opposant le FC Chalon à l'OL.</desc>
+    <category lang="fr">Emission sportive / Football</category>
+  </programme>
   <programme channel="OLTV.fr" start="20270101120000 +0100" stop="20270101150000 +0100">
     <title lang="fr">La chaîne officielle de l'Olympique Lyonnais</title>
     <desc lang="fr">Consultez la grille des programmes pour suivre la chaîne officielle de l'Olympique Lyonnais.</desc>
+    <category lang="fr">Magazine sportif / Football</category>
+  </programme>
+  <programme channel="OLTV.fr" start="20270101130000 +0100" stop="20270101150000 +0100">
+    <title lang="fr">Football : Championnat de France U19 - OL - FC Metz</title>
+    <desc lang="fr">Vivez la rencontre entre l'OL et le FC Metz lors de la 15ème journée de championnat U19 2026/2027.</desc>
+    <category lang="fr">Emission sportive / Football</category>
+  </programme>
+  <programme channel="OLTV.fr" start="20270101150000 +0100" stop="20270101154500 +0100">
+    <title lang="fr">La chaîne officielle de l'Olympique Lyonnais</title>
+    <desc lang="fr">Retrouvez tous les programmes phares d'OLPLAY.</desc>
     <category lang="fr">Magazine sportif / Football</category>
   </programme>
   <programme channel="OLTV.fr" start="20270101150000 +0100" stop="20270101180000 +0100">
@@ -84651,14 +84755,43 @@ Réalisateur(s) : Sam Caro
     <desc lang="fr">Consultez la grille des programmes pour suivre la chaîne officielle de l'Olympique Lyonnais.</desc>
     <category lang="fr">Magazine sportif / Football</category>
   </programme>
+  <programme channel="OLTV.fr" start="20270101154500 +0100" stop="20270101174500 +0100">
+    <title lang="fr">Football : Ligue des champions féminine - Juventus / Lyon</title>
+    <desc lang="fr">Vivez la rencontre lors de la 4ème journée de Women's Champions League entre la Juventus et OL Lyonnes.</desc>
+    <category lang="fr">Emission sportive / Football</category>
+  </programme>
+  <programme channel="OLTV.fr" start="20270101174500 +0100" stop="20270101180000 +0100">
+    <title lang="fr">Résumés des derniers matchs</title>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
+  <programme channel="OLTV.fr" start="20270101180000 +0100" stop="20270101200000 +0100">
+    <title lang="fr">Football : Ligue des champions féminine - Arsenal / Lyon</title>
+    <desc lang="fr">Revivez la rencontre entre Arsenal et OL Lyonnes lors de la 5ème journée de Women's Champions League 2026/2027.</desc>
+    <category lang="fr">Emission sportive / Football</category>
+  </programme>
   <programme channel="OLTV.fr" start="20270101180000 +0100" stop="20270101210000 +0100">
     <title lang="fr">La chaîne officielle de l'Olympique Lyonnais</title>
     <desc lang="fr">Consultez la grille des programmes pour suivre la chaîne officielle de l'Olympique Lyonnais.</desc>
     <category lang="fr">Magazine sportif / Football</category>
   </programme>
+  <programme channel="OLTV.fr" start="20270101200000 +0100" stop="20270101203000 +0100">
+    <title lang="fr">La chaîne officielle de l'Olympique Lyonnais</title>
+    <desc lang="fr">Retrouvez tous les programmes phares d'OLPLAY.</desc>
+    <category lang="fr">Magazine sportif / Football</category>
+  </programme>
+  <programme channel="OLTV.fr" start="20270101203000 +0100" stop="20270101223000 +0100">
+    <title lang="fr">Football : Ligue des champions féminine - Lyon / BK Hacken</title>
+    <desc lang="fr">Vivez la rencontre entre OL Lyonnes et Hacken lors de la 6ème journée de Women's Champions League 2026/2027.</desc>
+    <category lang="fr">Emission sportive / Football</category>
+  </programme>
   <programme channel="OLTV.fr" start="20270101210000 +0100" stop="20270102060000 +0100">
     <title lang="fr">La chaîne officielle de l'Olympique Lyonnais</title>
     <desc lang="fr">Consultez la grille des programmes pour suivre la chaîne officielle de l'Olympique Lyonnais.</desc>
+    <category lang="fr">Magazine sportif / Football</category>
+  </programme>
+  <programme channel="OLTV.fr" start="20270101223000 +0100" stop="20270102000000 +0100">
+    <title lang="fr">La chaîne officielle de l'Olympique Lyonnais</title>
+    <desc lang="fr">Retrouvez tous les programmes phares d'OLPLAY.</desc>
     <category lang="fr">Magazine sportif / Football</category>
   </programme>
   <programme channel="ONETV.ch" start="20270101003500 +0100" stop="20270101004500 +0100">
@@ -86957,6 +87090,129 @@ Réalisateur(s) : Sam Caro
     <category lang="fr">Documentary</category>
     <episode-num>0.7.</episode-num>
     <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_2EF0069DA56627405E9B277965EC929C.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101012000 +0100" stop="20270101021000 +0100">
+    <title lang="fr">Celine Dion - That's Just The Woman In Me</title>
+    <desc lang="fr">(USA, 2008) - That's Just the Woman in Me est une émission de télévision américaine spéciale de la chanteuse canadienne Céline Dion qui a été diffusée sur CBS le 15 février 2008 et enregistrée au Wiltern Theater à Los Angeles, Californie.</desc>
+    <category lang="fr">Music</category>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_CB855613B0AC9C23AF1BF30AE04639EE.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101021000 +0100" stop="20270101032000 +0100">
+    <title lang="fr">André Rieu - Live in Bahrain 2025</title>
+    <desc lang="fr">Le violoniste et chef d'orchestre néerlandais André Rieu présente un grand concert depuis Bahreïn avec son Orchestre Johann Strauss. Dans un cadre enchanteur en plein air, il interprète une sélection de valses, de pièces classiques et de mélodies populaires. Ce spectacle allie musique, mise en scène et présence d'artistes internationaux pour une soirée festive riche en grands classiques.</desc>
+    <category lang="fr">Music</category>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_69FF9E5687D5C4D3A56CA6CC22C5764D.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101032000 +0100" stop="20270101053000 +0100">
+    <title lang="fr">Tiësto - Elements of Life - Copenhagen</title>
+    <desc lang="fr">Concert de la tournée de Tiësto enregistré en 2007 au Parken Stadium de Copenhague, Danemark.</desc>
+    <category lang="fr">Music</category>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_29B1B37D1A9EC9493B6713BEA89181BA.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101053000 +0100" stop="20270101060000 +0100">
+    <title lang="fr">YOUR Screens</title>
+    <desc lang="fr">Chaque semaine, YOUR Screens fait le point sur l'actualité de vos acteurs et actrices préférés, les dernières sorties cinéma et le meilleur du catalogue VOD de Proximus, à travers des rencontres et des interviews inédites.</desc>
+    <category lang="fr">Magazine</category>
+    <episode-num>1.46.</episode-num>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_82023CB64CF6045EB330D317478BD486.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101060000 +0100" stop="20270101063000 +0100">
+    <title lang="fr">YOUR Music</title>
+    <desc lang="fr">Chaque semaine, YOUR Music revient sur les toutes dernières sorties musicales et l'actualité de vos artistes préférés, à travers des rencontres et des interviews inédites.</desc>
+    <category lang="fr">Music</category>
+    <episode-num>1.46.</episode-num>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_1D7968F431A4279EB789DFF25A394DFB.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101063000 +0100" stop="20270101070500 +0100">
+    <title lang="fr">Flunk</title>
+    <desc lang="fr">Artemisia a du mal à réconcilier ses parents. Est-il trop tard pour elle et Daisy? Kerri réalise à quel point Beth tient à elle.</desc>
+    <category lang="fr">Serie</category>
+    <episode-num>5.5.</episode-num>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_D60B7ECC6D9B87EF7124E87A3F0AC2DA.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101070500 +0100" stop="20270101074000 +0100">
+    <title lang="fr">Ocean Warriors: Mission Ready</title>
+    <desc lang="fr">Après une longue patrouille, l'équipe de Quatsino reçoit un appel urgent: deux kayakistes ont disparu. La nuit tombe et les températures chutent. Les recherches se transforment en une course contre la montre. Chaque minute compte alors que les sauveteurs passent au peigne fin le vaste littoral.</desc>
+    <category lang="fr">Documentary</category>
+    <episode-num>0.4.</episode-num>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_651475BCE24A79295DB4895D42E5BB56.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101074000 +0100" stop="20270101092500 +0100">
+    <title lang="fr">Axelle Red in Club Concert 2026</title>
+    <desc lang="fr">Axelle Red revient à ses racines en 2026 avec une série de concerts en club. Intimes, chaleureux et intenses, ils proposeront une sélection de ses titres les plus soul et les plus rythmés. On y retrouvera notamment "Sensualité", "Kennedy Boulevard" et "Elle danse seule".</desc>
+    <category lang="fr">Music</category>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_5FC50E7652AA5BEE8D058E8E604E0548.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101092500 +0100" stop="20270101105000 +0100">
+    <title lang="fr">Between a Smile and a Tear</title>
+    <desc lang="fr">Toots Thielemans (1922-2016) est une icône. Sa personnalité chaleureuse, son absence d'ego et son talent pour rassembler autour de sa musique lui ont donné la capacité de toucher le cœur de chacun de manière directe et puissante. Bien que le monde lui ait dit adieu en 2016, son influence n'a pas diminué. Dix ans plus tard, Between a Smile and a Tear célèbre la vie et la musique de ce maître de la mélodie avec une affiche impressionnante: Le Brussels Jazz Orchestra, le Brussels Philharmonic, Grégoire Maret (harmonica), Kenny Werner (piano et arrangements) et Miho Hazama (direction d'orchestre) vous invitent à découvrir la musique de Toots d'une manière fraîche et inédite.</desc>
+    <category lang="fr">Music</category>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_574A24B66938DB78C571DCABB1F0F8FA.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101105000 +0100" stop="20270101114500 +0100">
+    <title lang="fr">Cerebrum</title>
+    <desc lang="fr">Simone détient désormais les informations cruciales concernant la vie privée d'Anne. Cependant, elle aura besoin de l'aide d'Henri pour confirmer cette nouvelle piste, ce qui lui brisera le coeur. Toujours obsédé par Marine, Jules se rapproche peu à peu d'elle. L'adolescente est en danger.</desc>
+    <category lang="fr">Serie</category>
+    <episode-num>0.8.</episode-num>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_9A32C58838163AC1E9CADA1C0DA92543.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101114500 +0100" stop="20270101123500 +0100">
+    <title lang="fr">19-2</title>
+    <desc lang="fr">La ville réduit les pensions du secteur public, ce qui oppose l'équipe à ses propres membres.</desc>
+    <category lang="fr">Serie</category>
+    <episode-num>2.4.</episode-num>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_FC8AD534A17BCC4E6970642D92447219.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101123500 +0100" stop="20270101142500 +0100">
+    <title lang="fr">Micmacs à tire-larigot</title>
+    <desc lang="fr">Bazil n'a vraiment pas de chance avec les armes: une mine a fait de lui un orphelin et bien des années plus tard, il est atteint par une balle perdue qui reste logée dans son crâne... À sa sortie de l'hôpital, Bazil se retrouve à la rue, sans emploi, mais a la chance d'être recueilli par une bande de chiffonniers. Un groupe d'hurluberlus qui vont accepter de l'aider à se venger des marchands d'armes auxquels il doit tous ses malheurs.</desc>
+    <category lang="fr">Movies</category>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_E65A0DFE201C24B41BAB2C47005076A6.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101142500 +0100" stop="20270101161500 +0100">
+    <title lang="fr">Rapaces</title>
+    <desc lang="fr">Samuel, un journaliste, et Ava, sa fille qui est aussi sa stagiaire, couvrent le meurtre d'une jeune fille attaquée à l'acide, pour leur magazine. Frappé par la brutalité de ce meurtre, ainsi que par l'intérêt de sa fille pour l'affaire, Samuel décide de mener une enquête indépendante, à l'insu de sa rédaction afin de protéger sa famille. Il découvre des similitudes troublantes entre ce meurtre et le meurtre d'une autre femme.</desc>
+    <category lang="fr">Movies</category>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_395D579D31836538BC2BCD935D14EDFE.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101161500 +0100" stop="20270101170500 +0100">
+    <title lang="fr">Frankie Drake Mysteries</title>
+    <desc lang="fr">Frankie concocte une ruse effrayante pour exposer un escroc qui prétend pouvoir parler aux morts.</desc>
+    <category lang="fr">Serie</category>
+    <episode-num>2.4.</episode-num>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_BC4306C230A4F6E907316CA0ACE288F9.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101170500 +0100" stop="20270101191000 +0100">
+    <title lang="fr">La trilogie d'Oslo: Désir</title>
+    <desc lang="fr">Deux amis hétérosexuels commencent à remettre en question leurs certitudes quant à leur sexualité après deux événements qui bouleversent leur vie. L'un confie à l'autre que, bien que ne se considérant pas comme gay, il a eu une relation sexuelle sans lendemain avec un autre homme. Son ami, quant à lui, se sent depuis longtemps comme une femme, dans des rêves récurrents où elle est séduite par David Bowie.</desc>
+    <category lang="fr">Movies</category>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_1EF5F4AE81AF3EEAF00251BEFBAA129B.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101191000 +0100" stop="20270101200000 +0100">
+    <title lang="fr">Love Me</title>
+    <desc lang="fr">Trois membres d'une même famille vivent des expériences amoureuses à la fois bouleversantes, joyeuses et réconfortantes, confrontés à la complexité de leurs relations personnelles.</desc>
+    <category lang="fr">Serie</category>
+    <episode-num>0.0.</episode-num>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_ACA73973B226417271346CC30FBA5607.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101200000 +0100" stop="20270101210000 +0100">
+    <title lang="fr">Game of Wool: Britain's best knitter</title>
+    <desc lang="fr">C'est la semaine des « icônes » : les tricoteurs réalisent des tenues élégantes pour chiens et revisitent des modèles de pulls emblématiques des années 80. Quelle création sera saluée ? Et quel pull inspiré des années 80 fera un carton ?</desc>
+    <category lang="fr">Documentary</category>
+    <episode-num>0.1.</episode-num>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_787495AEE4251523F2928B48A964FCFA.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101210000 +0100" stop="20270101225000 +0100">
+    <title lang="fr">Eiffel</title>
+    <desc lang="fr">Le gouvernement demande à Gustave Eiffel de concevoir quelque chose de spectaculaire pour l'Exposition universelle de 1889 à Paris. Eiffel veut simplement concevoir le métro. Soudain, tout bascule lorsque Eiffel croise la route d'une mystérieuse femme. Une histoire romantique sur l'amour entre deux personnes qui a changé à jamais l'horizon de Paris.</desc>
+    <category lang="fr">Movies</category>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_8ABF5CC64CDFD71A5C41B37FE3F554E8.jpg"/>
+  </programme>
+  <programme channel="PickxPlusF.be" start="20270101225000 +0100" stop="20270102012500 +0100">
+    <title lang="fr">Brimstone</title>
+    <desc lang="fr">À la fin du XIXe siècle, dans l'Ouest américain, un mystérieux prêcheur au caractère sadique fait son entrée dans une petite ville de la région. Plusieurs habitants voient leur vie chamboulée à son arrivée dont Liz, une jeune femme d'une vingtaine année qui menait jusque-là une existence paisible. Harcelée par l'homme de foi depuis l'enfance, celle-ci tente alors de prendre la fuite afin d'échapper à ses griffes.</desc>
+    <category lang="fr">Movies</category>
+    <icon src="https://experience-cache.cdi.streaming.proximustv.be/posterserver/poster/EPG/250_250_CC87314AA2C20CF256620B9EDD332CDD.jpg"/>
   </programme>
   <programme channel="PickxPlusN.be" start="20270101005500 +0100" stop="20270101024500 +0100">
     <title lang="fr">Lenny Kravitz - Live at the iTunes Festival</title>
@@ -128501,6 +128757,111 @@ Acheter une maison de 100 m2 avec vue imprenable sur la mer et la plage à deux 
     <desc lang="fr">Les replays des programmes phares de la chaîne Journal du golf TV, comme "Académie", "Sweetspot", "Carnet de parcours", ou "L'heure du Coach",</desc>
     <category lang="fr">Magazine / Magazine sportif</category>
   </programme>
+  <programme channel="oqee.1108" start="20270101000100 +0100" stop="20270101023600 +0100">
+    <title lang="fr">El análisis: el diario de la noche</title>
+    <desc lang="fr">Programa de debate político y social conducido por Antonio Naranjo y Mónica Martínez en el que participan figuras destacadas del periodismo, la política y el análisis social. Esta diversidad de perfiles permitirá abordar los acontecimientos desde múltiples perspectivas.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101023600 +0100" stop="20270101032900 +0100">
+    <title lang="fr">Nos vemos en el bar</title>
+    <desc lang="fr">Un recorrido por los bares de Madrid, por los más auténticos pero también los más modernos.</desc>
+    <category lang="fr">Magazine / Magazine des loisirs</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101032900 +0100" stop="20270101042400 +0100">
+    <title lang="fr">Nos vemos en el bar</title>
+    <desc lang="fr">Un recorrido por los bares de Madrid, por los más auténticos pero también los más modernos.</desc>
+    <category lang="fr">Magazine / Magazine des loisirs</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101042400 +0100" stop="20270101045700 +0100">
+    <title lang="fr">Madrid desde el aire</title>
+    <desc lang="fr">Las cámaras de Telemadrid vuelan por toda la región para mostrar Madrid desde las alturas y desde un punto de vista diferente, a vista de dron y helicóptero, y con la narración de una de las grandes voces del teatro y de la televisión, la del actor Carlos Hipólito.</desc>
+    <category lang="fr">Documentaire / Documentaire découvertes</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101045700 +0100" stop="20270101052700 +0100">
+    <title lang="fr">Madrid directo</title>
+    <desc lang="fr">Con Francine Galvez y Emilio Pineda. El programa de reportajes de actualidad histórico de Telemadrid. Hoy está a punto de ser un gran día y te lo vamos a contar todas las tardes en directo, porque Madrid tiene mucha vida.</desc>
+    <category lang="fr">Magazine / Magazine de société</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101052700 +0100" stop="20270101063000 +0100">
+    <title lang="fr">Telenoticias 2</title>
+    <desc lang="fr">Repaso de las noticias más destacadas del día, tanto en el ámbito local y regional, como desde el punto de vista nacional, internacional, sociedad y cultura. Da paso a un programa dedicado en exclusiva al deporte.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101063000 +0100" stop="20270101064700 +0100">
+    <title lang="fr">Telenoticias 2</title>
+    <desc lang="fr">Repaso de las noticias más destacadas del día, tanto en el ámbito local y regional, como desde el punto de vista nacional, internacional, sociedad y cultura. Da paso a un programa dedicado en exclusiva al deporte.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101064700 +0100" stop="20270101065300 +0100">
+    <title lang="fr">Deportes 1</title>
+    <desc lang="fr">Se resume la información deportiva más sobresaliente del día: con entrevistas, reportajes, análisis de las noticias, debates, humor y las intervenciones de personajes famosos.</desc>
+    <category lang="fr">Divers / JT sport</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101065300 +0100" stop="20270101070000 +0100">
+    <title lang="fr">El tiempo 1</title>
+    <desc lang="fr">Victoria Palma se encarga de elaborar y presentar la información del tiempo en Televisión Canaria, con un espacio diferenciado en cada bloque informativo.</desc>
+    <category lang="fr">Divers / Météo</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101070000 +0100" stop="20270101110000 +0100">
+    <title lang="fr">Buenos días Madrid</title>
+    <desc lang="fr">El informativo más madrugador de Telemadrid, mantiene su esencia de información en directo con su amplio equipo de reporteros y su apuesta por la información de cercanía desde primera hora de la mañana.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101110000 +0100" stop="20270101140000 +0100">
+    <title lang="fr">120 minutos</title>
+    <desc lang="fr">Noticias, hechos y sucesos, con expertos en plató y análisis en profundidad. Hoy participan los colaboradores: Alberto D. Prieto, Jesús Morales, Antonio O,Mullony y Paloma Cervilla.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101140000 +0100" stop="20270101151000 +0100">
+    <title lang="fr">Telenoticias 1</title>
+    <desc lang="fr">Ofrece una primera parte, más amplia, dedicada a la información regional y de Madrid, y una segunda, que aborda las noticias nacionales, internacionales, cultura y sociedad.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101151000 +0100" stop="20270101153600 +0100">
+    <title lang="fr">Deportes 1</title>
+    <desc lang="fr">Se resume la información deportiva más sobresaliente del día: con entrevistas, reportajes, análisis de las noticias, debates, humor y las intervenciones de personajes famosos.</desc>
+    <category lang="fr">Divers / JT sport</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101153600 +0100" stop="20270101154400 +0100">
+    <title lang="fr">El tiempo 1</title>
+    <desc lang="fr">Victoria Palma se encarga de elaborar y presentar la información del tiempo en Televisión Canaria, con un espacio diferenciado en cada bloque informativo.</desc>
+    <category lang="fr">Divers / Météo</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101154400 +0100" stop="20270101173000 +0100">
+    <title lang="fr">La Tarde de Telemadrid</title>
+    <desc lang="fr">Mónica Martínez presenta el magazine diario con historias cargadas de emoción y superación, protagonizadas tanto por ciudadanos anónimos como por caras conocidas. Combina entrevistas, reportajes y la interacción del público en plató, e incorpora secciones prácticas sobre salud, bienestar, seguridad y economía doméstica. Además, ofrece un recorrido por la cultura madrileña, con recomendaciones de teatro, música, gastronomía y eventos locales.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101173000 +0100" stop="20270101184500 +0100">
+    <title lang="fr">Hablamos de Madrid</title>
+    <desc lang="fr">Magacín de actualidad presentado por Carlos Cuesta que examina los asuntos que marcan la vida social y pública, con especial atención a la Comunidad de Madrid. El espacio combina información, conversación y participación para acercar al espectador a la actualidad.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101184500 +0100" stop="20270101203000 +0100">
+    <title lang="fr">Madrid directo</title>
+    <desc lang="fr">Con Francine Galvez y Emilio Pineda. El programa de reportajes de actualidad histórico de Telemadrid. Hoy está a punto de ser un gran día y te lo vamos a contar todas las tardes en directo, porque Madrid tiene mucha vida.</desc>
+    <category lang="fr">Magazine / Magazine de société</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101203000 +0100" stop="20270101210600 +0100">
+    <title lang="fr">Telenoticias 2</title>
+    <desc lang="fr">Repaso de las noticias más destacadas del día, tanto en el ámbito local y regional, como desde el punto de vista nacional, internacional, sociedad y cultura. Da paso a un programa dedicado en exclusiva al deporte.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101210600 +0100" stop="20270101211700 +0100">
+    <title lang="fr">Deportes 2</title>
+    <desc lang="fr">Espacio en el que se resume la información deportiva más sobresaliente del día: con entrevistas, reportajes, análisis de las noticias, debates, humor y las intervenciones de personajes famosos</desc>
+    <category lang="fr">Divers / JT sport</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101211700 +0100" stop="20270101212300 +0100">
+    <title lang="fr">El tiempo 2</title>
+    <desc lang="fr">Información meteorológica de TelevisiónCanaria presentada por Xaila Falcón.</desc>
+    <category lang="fr">Divers / Météo</category>
+  </programme>
+  <programme channel="oqee.1108" start="20270101212300 +0100" stop="20270102000100 +0100">
+    <title lang="fr">El análisis: el diario de la noche</title>
+    <desc lang="fr">Programa de debate político y social conducido por Antonio Naranjo y Mónica Martínez en el que participan figuras destacadas del periodismo, la política y el análisis social. Esta diversidad de perfiles permitirá abordar los acontecimientos desde múltiples perspectivas.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
   <programme channel="oqee.1113" start="20270101060000 +0100" stop="20270101090000 +0100">
     <title lang="fr">1,2,3 Comptines</title>
     <desc lang="fr">Le meilleur des comptines illustrées et animées pour les enfants. Un moment calme et reposant pour un réveil matinal et un coucher tout en douceur.</desc>
@@ -132783,6 +133144,111 @@ Acheter une maison de 100 m2 avec vue imprenable sur la mer et la plage à deux 
   <programme channel="oqee.1153" start="20270101223000 +0100" stop="20270102000000 +0100">
     <title lang="fr">Clips/ Live Chat SMS/ Flux RSS Infos People</title>
     <category lang="fr">Divers / Clips</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101000000 +0100" stop="20270101010000 +0100">
+    <title lang="fr">Tranche info 2</title>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101010000 +0100" stop="20270101020000 +0100">
+    <title lang="fr">Je = MC2</title>
+    <category lang="fr">Magazine / Magazine de l'art de vivre</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101020000 +0100" stop="20270101030000 +0100">
+    <title lang="fr">Tranche info</title>
+    <category lang="fr">Magazine / Magazine d'information</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101030000 +0100" stop="20270101040000 +0100">
+    <title lang="fr">Racines</title>
+    <category lang="fr">Magazine / Magazine culturel</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101040000 +0100" stop="20270101050000 +0100">
+    <title lang="fr">ETV Services</title>
+    <desc lang="fr">Une émission dédiée aux associations et aux entreprises locales, qui offre un véritable trésor d'informations culturelles, sportives et musicales.</desc>
+    <category lang="fr">Magazine / Magazine de société</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101050000 +0100" stop="20270101060000 +0100">
+    <title lang="fr">Tranche info</title>
+    <category lang="fr">Magazine / Magazine d'information</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101060000 +0100" stop="20270101070000 +0100">
+    <title lang="fr">Le talk ETV</title>
+    <category lang="fr">Divers / Talk-show</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101070000 +0100" stop="20270101080000 +0100">
+    <title lang="fr">Tranche info</title>
+    <category lang="fr">Magazine / Magazine d'information</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101080000 +0100" stop="20270101090000 +0100">
+    <title lang="fr">Face à la presse</title>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101090000 +0100" stop="20270101100000 +0100">
+    <title lang="fr">Tranche info</title>
+    <category lang="fr">Magazine / Magazine d'information</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101100000 +0100" stop="20270101110000 +0100">
+    <title lang="fr">Racines</title>
+    <category lang="fr">Magazine / Magazine culturel</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101110000 +0100" stop="20270101120000 +0100">
+    <title lang="fr">Tranche info</title>
+    <category lang="fr">Magazine / Magazine d'information</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101120000 +0100" stop="20270101130000 +0100">
+    <title lang="fr">Je = MC2</title>
+    <category lang="fr">Magazine / Magazine de l'art de vivre</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101130000 +0100" stop="20270101140000 +0100">
+    <title lang="fr">ETV Services</title>
+    <desc lang="fr">Une émission dédiée aux associations et aux entreprises locales, qui offre un véritable trésor d'informations culturelles, sportives et musicales.</desc>
+    <category lang="fr">Magazine / Magazine de société</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101140000 +0100" stop="20270101150000 +0100">
+    <title lang="fr">Racines</title>
+    <category lang="fr">Magazine / Magazine culturel</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101150000 +0100" stop="20270101160000 +0100">
+    <title lang="fr">Tranche info</title>
+    <category lang="fr">Magazine / Magazine d'information</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101160000 +0100" stop="20270101170000 +0100">
+    <title lang="fr">Sa moun ka di</title>
+    <desc lang="fr">Une émission d'information dédiée à la démocratie participative qui va à la rencontre de la Guadeloupe profonde, donnant une voix aux habitants de la région.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101170000 +0100" stop="20270101173000 +0100">
+    <title lang="fr">Tranche info</title>
+    <category lang="fr">Magazine / Magazine d'information</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101173000 +0100" stop="20270101181500 +0100">
+    <title lang="fr">Atelier cuisine</title>
+    <desc lang="fr">Une rendez-vous qui permet de découvrir la richesse culinaire et culturelle de la Guadeloupe en proposant des recettes savoureuses et en invitant des artistes locaux.</desc>
+    <category lang="fr">Magazine / Magazine culinaire</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101181500 +0100" stop="20270101190000 +0100">
+    <title lang="fr">Je = MC2</title>
+    <category lang="fr">Magazine / Magazine de l'art de vivre</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101190000 +0100" stop="20270101200000 +0100">
+    <title lang="fr">Tranche info</title>
+    <category lang="fr">Magazine / Magazine d'information</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101200000 +0100" stop="20270101210000 +0100">
+    <title lang="fr">Racines</title>
+    <category lang="fr">Magazine / Magazine culturel</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101210000 +0100" stop="20270101220000 +0100">
+    <title lang="fr">Tranche sport</title>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101220000 +0100" stop="20270101230000 +0100">
+    <title lang="fr">ETV Services</title>
+    <desc lang="fr">Une émission dédiée aux associations et aux entreprises locales, qui offre un véritable trésor d'informations culturelles, sportives et musicales.</desc>
+    <category lang="fr">Magazine / Magazine de société</category>
+  </programme>
+  <programme channel="oqee.1154" start="20270101230000 +0100" stop="20270102000000 +0100">
+    <title lang="fr">Tranche info</title>
+    <category lang="fr">Magazine / Magazine d'information</category>
   </programme>
   <programme channel="oqee.1162" start="20270101070000 +0100" stop="20270101190000 +0100">
     <title lang="fr">L'actu du média</title>
@@ -147632,6 +148098,7 @@ Trois couples gay, à des stades divers de leurs relations, ont prévu de se ret
   </programme>
   <programme channel="oqee.1478" start="20270101213000 +0100" stop="20270101220000 +0100">
     <title lang="fr">Xplore Israël</title>
+    <desc lang="fr">Aradhana discovers the historical treasures of Tel Aviv at Neve Tzedek, the first Jewish neighborhood outside of the old port city of Jaffa.</desc>
     <category lang="fr">Documentaire / Documentaire voyage</category>
   </programme>
   <programme channel="oqee.1478" start="20270101220000 +0100" stop="20270101223000 +0100">
@@ -147780,7 +148247,15 @@ Trois couples gay, à des stades divers de leurs relations, ont prévu de se ret
     <title lang="fr">NOSTALGIE PARTY REVEILLON</title>
     <desc lang="fr">Durant 2h, retrouvez les clips des années 80 pour faire la fête de Abba à Michael Jackson, en passant par Images, Madonna, Indochine, Cyndi Lauper et plein d’autres</desc>
   </programme>
+  <programme channel="oqee.1497" start="20270101000547 +0100" stop="20270101020510 +0100">
+    <title lang="fr">NOSTALGIE PARTY REVEILLON</title>
+    <desc lang="fr">Durant 2h, retrouvez les clips des années 80 pour faire la fête de Abba à Michael Jackson, en passant par Images, Madonna, Indochine, Cyndi Lauper et plein d’autres</desc>
+  </programme>
   <programme channel="oqee.1497" start="20270101020016 +0100" stop="20270101060000 +0100">
+    <title lang="fr">Les nuits Nostalgie</title>
+    <desc lang="fr">Les meilleurs tubes des années 80</desc>
+  </programme>
+  <programme channel="oqee.1497" start="20270101020510 +0100" stop="20270101060453 +0100">
     <title lang="fr">Les nuits Nostalgie</title>
     <desc lang="fr">Les meilleurs tubes des années 80</desc>
   </programme>
@@ -147788,7 +148263,15 @@ Trois couples gay, à des stades divers de leurs relations, ont prévu de se ret
     <title lang="fr">Nostalgie Tubes</title>
     <desc lang="fr">Les meilleurs tubes des années 80 et 90</desc>
   </programme>
+  <programme channel="oqee.1497" start="20270101060453 +0100" stop="20270101120657 +0100">
+    <title lang="fr">Nostalgie Tubes</title>
+    <desc lang="fr">Les meilleurs tubes des années 80 et 90</desc>
+  </programme>
   <programme channel="oqee.1497" start="20270101120204 +0100" stop="20270101140053 +0100">
+    <title lang="fr">NOSTALGIE LEGENDES</title>
+    <desc lang="fr">Le meilleur des clips français et internationaux des années 80 et 90</desc>
+  </programme>
+  <programme channel="oqee.1497" start="20270101120657 +0100" stop="20270101140546 +0100">
     <title lang="fr">NOSTALGIE LEGENDES</title>
     <desc lang="fr">Le meilleur des clips français et internationaux des années 80 et 90</desc>
   </programme>
@@ -147796,7 +148279,15 @@ Trois couples gay, à des stades divers de leurs relations, ont prévu de se ret
     <title lang="fr">Nostalgie Tubes</title>
     <desc lang="fr">Les meilleurs tubes des années 80 et 90</desc>
   </programme>
+  <programme channel="oqee.1497" start="20270101140546 +0100" stop="20270101200439 +0100">
+    <title lang="fr">Nostalgie Tubes</title>
+    <desc lang="fr">Les meilleurs tubes des années 80 et 90</desc>
+  </programme>
   <programme channel="oqee.1497" start="20270101195946 +0100" stop="20270101220148 +0100">
+    <title lang="fr">NOSTALGIE LEGENDES</title>
+    <desc lang="fr">Le meilleur des clips français et internationaux des années 80 et 90</desc>
+  </programme>
+  <programme channel="oqee.1497" start="20270101200439 +0100" stop="20270101220642 +0100">
     <title lang="fr">NOSTALGIE LEGENDES</title>
     <desc lang="fr">Le meilleur des clips français et internationaux des années 80 et 90</desc>
   </programme>
@@ -147804,7 +148295,15 @@ Trois couples gay, à des stades divers de leurs relations, ont prévu de se ret
     <title lang="fr">Nostalgie Tubes</title>
     <desc lang="fr">Les meilleurs tubes des années 80 et 90</desc>
   </programme>
+  <programme channel="oqee.1497" start="20270101220642 +0100" stop="20270101230739 +0100">
+    <title lang="fr">Nostalgie Tubes</title>
+    <desc lang="fr">Les meilleurs tubes des années 80 et 90</desc>
+  </programme>
   <programme channel="oqee.1497" start="20270101230246 +0100" stop="20270102020245 +0100">
+    <title lang="fr">NOSTALGIE CLUB</title>
+    <desc lang="fr">Les meilleurs tubes dance des années 70 à 90</desc>
+  </programme>
+  <programme channel="oqee.1497" start="20270101230739 +0100" stop="20270102020738 +0100">
     <title lang="fr">NOSTALGIE CLUB</title>
     <desc lang="fr">Les meilleurs tubes dance des années 70 à 90</desc>
   </programme>
@@ -152358,6 +152857,161 @@ Trois couples gay, à des stades divers de leurs relations, ont prévu de se ret
     <desc lang="fr">Eduardo y su cuñado Sabonis acaban de meter la pata en uno de sus negocios y necesitan dinero. Mucho dinero. Será Sabonis quien encuentre la solución al problema secuestrando a Modesto, cuñado de Alicia Zamora, la empresaria que les engañó y dejó tirados. Solo hay un pequeño problema: Alicia no piensa pagar ni un euro por su cuñado. Pero una noche en una bodega une mucho, y va a ser el propio Modesto quien urde un nuevo plan con el que Eduardo y Sabonis puedan salvar la bodega familiar. Eduardo, Sabonis y Modesto lo tienen todo para fracasar, pero como diría Sabonis, malo será.</desc>
     <category lang="fr">Film / Comédie</category>
   </programme>
+  <programme channel="oqee.366" start="20270101003000 +0100" stop="20270101010000 +0100">
+    <title lang="fr">Noticias 24H</title>
+    <desc lang="fr">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101010000 +0100" stop="20270101013000 +0100">
+    <title lang="fr">Noticias 24H</title>
+    <desc lang="fr">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101013000 +0100" stop="20270101020000 +0100">
+    <title lang="fr">Noticias 24H</title>
+    <desc lang="fr">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101020000 +0100" stop="20270101023000 +0100">
+    <title lang="fr">TD Internacional 24 Horas</title>
+    <desc lang="fr">Un noticiario que prima la información de ámbito internacional y especialmente la que se produce o tiene relación con la América Iberoamericana. El espacio, eso sí, tampoco se olvida de la actualidad nacional española. Incluye previsión meteorológica de todo el planeta.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101023000 +0100" stop="20270101030000 +0100">
+    <title lang="fr">TD Internacional 24 Horas</title>
+    <desc lang="fr">Un noticiario que prima la información de ámbito internacional y especialmente la que se produce o tiene relación con la América Iberoamericana. El espacio, eso sí, tampoco se olvida de la actualidad nacional española. Incluye previsión meteorológica de todo el planeta.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101030000 +0100" stop="20270101033000 +0100">
+    <title lang="fr">TD Internacional 24 Horas</title>
+    <desc lang="fr">Un noticiario que prima la información de ámbito internacional y especialmente la que se produce o tiene relación con la América Iberoamericana. El espacio, eso sí, tampoco se olvida de la actualidad nacional española. Incluye previsión meteorológica de todo el planeta.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101033000 +0100" stop="20270101040000 +0100">
+    <title lang="fr">TD Internacional 24 Horas</title>
+    <desc lang="fr">Un noticiario que prima la información de ámbito internacional y especialmente la que se produce o tiene relación con la América Iberoamericana. El espacio, eso sí, tampoco se olvida de la actualidad nacional española. Incluye previsión meteorológica de todo el planeta.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101040000 +0100" stop="20270101043000 +0100">
+    <title lang="fr">TD Internacional 24 Horas</title>
+    <desc lang="fr">Un noticiario que prima la información de ámbito internacional y especialmente la que se produce o tiene relación con la América Iberoamericana. El espacio, eso sí, tampoco se olvida de la actualidad nacional española. Incluye previsión meteorológica de todo el planeta.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101043000 +0100" stop="20270101050000 +0100">
+    <title lang="fr">La hora cultural</title>
+    <desc lang="fr">Espacio que reúne a personajes del mundo del arte y la cultura españoles e internacionales.</desc>
+    <category lang="fr">Magazine / Magazine culturel</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101050000 +0100" stop="20270101053000 +0100">
+    <title lang="fr">TD Internacional 24 Horas</title>
+    <desc lang="fr">Un noticiario que prima la información de ámbito internacional y especialmente la que se produce o tiene relación con la América Iberoamericana. El espacio, eso sí, tampoco se olvida de la actualidad nacional española. Incluye previsión meteorológica de todo el planeta.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101053000 +0100" stop="20270101060000 +0100">
+    <title lang="fr">TD Internacional 24 Horas</title>
+    <desc lang="fr">Un noticiario que prima la información de ámbito internacional y especialmente la que se produce o tiene relación con la América Iberoamericana. El espacio, eso sí, tampoco se olvida de la actualidad nacional española. Incluye previsión meteorológica de todo el planeta.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101060000 +0100" stop="20270101075000 +0100">
+    <title lang="fr">Telediario Matinal</title>
+    <desc lang="fr">Sirun Demirjian y Álex Barreiro conducen este rápido y exhaustivo repaso de todas las noticias de interés general. Además, se ofrece la actualidad meteorológica de España y de Europa y el estado de la mar. Rubén Briones presenta la información deportiva.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101075000 +0100" stop="20270101103500 +0100">
+    <title lang="fr">La hora de La 1: La hora de la actualidad</title>
+    <desc lang="fr">Magazine matinal de la 1 en el que se reúne información de actualidad social. El programa cuenta con voces autorizadas que tratan temas que fomenten el pensamiento crítico y el servicio público para ayudar a los ciudadanos en su día a día.</desc>
+    <category lang="fr">Magazine / Magazine d'actualité</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101103500 +0100" stop="20270101110000 +0100">
+    <title lang="fr">Diario 24</title>
+    <desc lang="fr">Espacio de información nacional e internacional diaria.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101110000 +0100" stop="20270101140000 +0100">
+    <title lang="fr">Diario 24</title>
+    <desc lang="fr">Espacio de información nacional e internacional diaria.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101140000 +0100" stop="20270101145500 +0100">
+    <title lang="fr">Noticias 24H</title>
+    <desc lang="fr">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101145500 +0100" stop="20270101153200 +0100">
+    <title lang="fr">Telediario 1</title>
+    <desc lang="fr">El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101153200 +0100" stop="20270101153800 +0100">
+    <title lang="fr">Deportes 1</title>
+    <desc lang="fr">Actualidad deportiva diaria nacional e internacional.</desc>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101153800 +0100" stop="20270101154100 +0100">
+    <title lang="fr">El tiempo</title>
+    <desc lang="fr">Retransmisión del parte meteorológico para España en el día de hoy.</desc>
+    <category lang="fr">Divers / Météo</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101154100 +0100" stop="20270101160000 +0100">
+    <title lang="fr">Noticias 24H</title>
+    <desc lang="fr">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101160000 +0100" stop="20270101163000 +0100">
+    <title lang="fr">Noticias 24H</title>
+    <desc lang="fr">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101163000 +0100" stop="20270101170000 +0100">
+    <title lang="fr">Objetivo Planeta</title>
+    <desc lang="fr">El programa se apoya en científicos/as para profundizar en temas relevantes de naturaleza y ciencia.</desc>
+    <category lang="fr">Documentaire / Documentaire sciences et technique</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101170000 +0100" stop="20270101200000 +0100">
+    <title lang="fr">La tarde en 24H</title>
+    <desc lang="fr">Informativo en directo de noticias, entrevistas y reportajes con dedicación especial a la economía, internacional, cultura y deporte. </desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101200000 +0100" stop="20270101202700 +0100">
+    <title lang="fr">Noticias 24H</title>
+    <desc lang="fr">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101202700 +0100" stop="20270101205800 +0100">
+    <title lang="fr">Noticias 24H</title>
+    <desc lang="fr">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101205800 +0100" stop="20270101214800 +0100">
+    <title lang="fr">Telediario 2</title>
+    <desc lang="fr">Cientos de profesionales de TVE salen cada día a la calle en busca de noticias. El resultado, un completo repaso a la actualidad nacional e internacional conducido por Pepa Bueno. También hay espacio para la parcela deportiva.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101214800 +0100" stop="20270101220000 +0100">
+    <title lang="fr">Deportes 2</title>
+    <desc lang="fr">Actualidad deportiva diaria nacional e internacional.</desc>
+    <category lang="fr">Magazine / Magazine sportif</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101220000 +0100" stop="20270101223000 +0100">
+    <title lang="fr">Noticias 24H</title>
+    <desc lang="fr">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101223000 +0100" stop="20270101230000 +0100">
+    <title lang="fr">Europa</title>
+    <desc lang="fr">"Europa" tiene un formato flexible en función de la actualidad. Se tratan los asuntos más importantes de la semana en la agenda comunitaria, así como otros temas de interés que por su trascendencia puedan ser presentados de forma monográfica. Todos los programas cuentan con entrevistas.</desc>
+    <category lang="fr">Magazine / Magazine de géopolitique</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101230000 +0100" stop="20270101233000 +0100">
+    <title lang="fr">Noticias 24H</title>
+    <desc lang="fr">Noticias de los servicios informativos del Canal 24 Horas. Producido por Televisión Española, este canal está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+    <category lang="fr">Divers / Journal</category>
+  </programme>
+  <programme channel="oqee.366" start="20270101233000 +0100" stop="20270102000000 +0100">
+    <title lang="fr">La hora cultural</title>
+    <desc lang="fr">Espacio que reúne a personajes del mundo del arte y la cultura españoles e internacionales.</desc>
+    <category lang="fr">Magazine / Magazine culturel</category>
+  </programme>
   <programme channel="oqee.368" start="20270101020000 +0100" stop="20270101020500 +0100">
     <title lang="fr">Che tempo fa</title>
     <desc lang="fr">L'appuntamento con le previsioni del tempo gestito dall'Aeronautica militare.</desc>
@@ -152428,8 +153082,8 @@ Trois couples gay, à des stades divers de leurs relations, ont prévu de se ret
     <category lang="fr">Divers / Emission religieuse</category>
   </programme>
   <programme channel="oqee.368" start="20270101122000 +0100" stop="20270101133000 +0100">
-    <title lang="fr">Concerto di Capodanno</title>
-    <category lang="fr">Concert / Variétés</category>
+    <title lang="fr">Concerto di Capodanno dal Teatro La Fenice di Venezia</title>
+    <category lang="fr">Concert / Classique</category>
   </programme>
   <programme channel="oqee.368" start="20270101133000 +0100" stop="20270101140500 +0100">
     <title lang="fr">TG 1</title>
@@ -158608,6 +159262,38 @@ Trois couples gay, à des stades divers de leurs relations, ont prévu de se ret
     <title lang="fr">La Voz</title>
     <desc lang="fr">Concurso que elige, entre un grupo de concursantes, a aquellos que destaquen por sus cualidades vocales sin que su imagen influya. Este está integrado por Pablo López, Antonio Orozco, Luis Fonsi y Paulina Rubio, que competirán entre ellos por formar sus equipos.</desc>
     <category lang="fr">Spectacle / Musical</category>
+  </programme>
+  <programme channel="oqee.679" start="20270101000000 +0100" stop="20270101030000 +0100">
+    <title lang="fr">Bénin TV</title>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="oqee.679" start="20270101030000 +0100" stop="20270101060000 +0100">
+    <title lang="fr">Bénin TV</title>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="oqee.679" start="20270101060000 +0100" stop="20270101090000 +0100">
+    <title lang="fr">Bénin TV</title>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="oqee.679" start="20270101090000 +0100" stop="20270101120000 +0100">
+    <title lang="fr">Bénin TV</title>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="oqee.679" start="20270101120000 +0100" stop="20270101150000 +0100">
+    <title lang="fr">Bénin TV</title>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="oqee.679" start="20270101150000 +0100" stop="20270101180000 +0100">
+    <title lang="fr">Bénin TV</title>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="oqee.679" start="20270101180000 +0100" stop="20270101210000 +0100">
+    <title lang="fr">Bénin TV</title>
+    <category lang="fr">Divers / Programme indéterminé</category>
+  </programme>
+  <programme channel="oqee.679" start="20270101210000 +0100" stop="20270102000000 +0100">
+    <title lang="fr">Bénin TV</title>
+    <category lang="fr">Divers / Programme indéterminé</category>
   </programme>
   <programme channel="oqee.68" start="20270101010000 +0100" stop="20270101020000 +0100">
     <title lang="fr">Les mystères de Laura</title>
